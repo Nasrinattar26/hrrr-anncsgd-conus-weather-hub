@@ -183,6 +183,143 @@
       "csv_url": "runs/2026112812/verification_metrics.csv"
     },
     {
+      "initialization": "2026112712",
+      "verification_state": "COMPLETE",
+      "is_fully_verified": true,
+      "verification_coverage": {
+        "schema": "verification_coverage_v1",
+        "verification_state": "COMPLETE",
+        "forecast_window_count": 20,
+        "completed_window_count": 20,
+        "unavailable_observation_window_count": 0,
+        "pending_window_count": 0,
+        "duration_window_counts": {
+          "6": 8,
+          "12": 7,
+          "24": 5
+        },
+        "unverified_windows": [],
+        "verified_windows": [
+          {
+            "duration_hours": 6,
+            "window": "f00_f06"
+          },
+          {
+            "duration_hours": 6,
+            "window": "f06_f12"
+          },
+          {
+            "duration_hours": 6,
+            "window": "f12_f18"
+          },
+          {
+            "duration_hours": 6,
+            "window": "f18_f24"
+          },
+          {
+            "duration_hours": 6,
+            "window": "f24_f30"
+          },
+          {
+            "duration_hours": 6,
+            "window": "f30_f36"
+          },
+          {
+            "duration_hours": 6,
+            "window": "f36_f42"
+          },
+          {
+            "duration_hours": 6,
+            "window": "f42_f48"
+          },
+          {
+            "duration_hours": 12,
+            "window": "f00_f12"
+          },
+          {
+            "duration_hours": 12,
+            "window": "f06_f18"
+          },
+          {
+            "duration_hours": 12,
+            "window": "f12_f24"
+          },
+          {
+            "duration_hours": 12,
+            "window": "f18_f30"
+          },
+          {
+            "duration_hours": 12,
+            "window": "f24_f36"
+          },
+          {
+            "duration_hours": 12,
+            "window": "f30_f42"
+          },
+          {
+            "duration_hours": 12,
+            "window": "f36_f48"
+          },
+          {
+            "duration_hours": 24,
+            "window": "f00_f24"
+          },
+          {
+            "duration_hours": 24,
+            "window": "f06_f30"
+          },
+          {
+            "duration_hours": 24,
+            "window": "f12_f36"
+          },
+          {
+            "duration_hours": 24,
+            "window": "f18_f42"
+          },
+          {
+            "duration_hours": 24,
+            "window": "f24_f48"
+          }
+        ]
+      },
+      "unavailable_observation_window_count": 0,
+      "forecast_window_count": 20,
+      "completed_window_count": 20,
+      "pending_window_count": 0,
+      "threshold_row_count": 125,
+      "earliest_valid_time": "2026-11-27T18:00:00Z",
+      "latest_valid_time": "2026-11-29T12:00:00Z",
+      "duration_window_counts": {
+        "6": 8,
+        "12": 7,
+        "24": 5
+      },
+      "metric_ranges": {
+        "POD": {
+          "finite_count": 61,
+          "minimum": 0.0,
+          "maximum": 0.5155709342560554
+        },
+        "FAR": {
+          "finite_count": 24,
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "CSI": {
+          "finite_count": 61,
+          "minimum": 0.0,
+          "maximum": 0.458128078817734
+        },
+        "brier_skill_score": {
+          "finite_count": 125,
+          "minimum": -9.637626984562857,
+          "maximum": 0.9999999994049095
+        }
+      },
+      "summary_url": "runs/2026112712/verification_summary.json",
+      "csv_url": "runs/2026112712/verification_metrics.csv"
+    },
+    {
       "initialization": "2026112612",
       "verification_state": "COMPLETE",
       "is_fully_verified": true,
@@ -4017,143 +4154,6 @@
       },
       "summary_url": "runs/2026102912/verification_summary.json",
       "csv_url": "runs/2026102912/verification_metrics.csv"
-    },
-    {
-      "initialization": "2026102812",
-      "verification_state": "COMPLETE",
-      "is_fully_verified": true,
-      "verification_coverage": {
-        "schema": "verification_coverage_v1",
-        "verification_state": "COMPLETE",
-        "forecast_window_count": 20,
-        "completed_window_count": 20,
-        "unavailable_observation_window_count": 0,
-        "pending_window_count": 0,
-        "duration_window_counts": {
-          "6": 8,
-          "12": 7,
-          "24": 5
-        },
-        "unverified_windows": [],
-        "verified_windows": [
-          {
-            "duration_hours": 6,
-            "window": "f00_f06"
-          },
-          {
-            "duration_hours": 6,
-            "window": "f06_f12"
-          },
-          {
-            "duration_hours": 6,
-            "window": "f12_f18"
-          },
-          {
-            "duration_hours": 6,
-            "window": "f18_f24"
-          },
-          {
-            "duration_hours": 6,
-            "window": "f24_f30"
-          },
-          {
-            "duration_hours": 6,
-            "window": "f30_f36"
-          },
-          {
-            "duration_hours": 6,
-            "window": "f36_f42"
-          },
-          {
-            "duration_hours": 6,
-            "window": "f42_f48"
-          },
-          {
-            "duration_hours": 12,
-            "window": "f00_f12"
-          },
-          {
-            "duration_hours": 12,
-            "window": "f06_f18"
-          },
-          {
-            "duration_hours": 12,
-            "window": "f12_f24"
-          },
-          {
-            "duration_hours": 12,
-            "window": "f18_f30"
-          },
-          {
-            "duration_hours": 12,
-            "window": "f24_f36"
-          },
-          {
-            "duration_hours": 12,
-            "window": "f30_f42"
-          },
-          {
-            "duration_hours": 12,
-            "window": "f36_f48"
-          },
-          {
-            "duration_hours": 24,
-            "window": "f00_f24"
-          },
-          {
-            "duration_hours": 24,
-            "window": "f06_f30"
-          },
-          {
-            "duration_hours": 24,
-            "window": "f12_f36"
-          },
-          {
-            "duration_hours": 24,
-            "window": "f18_f42"
-          },
-          {
-            "duration_hours": 24,
-            "window": "f24_f48"
-          }
-        ]
-      },
-      "unavailable_observation_window_count": 0,
-      "forecast_window_count": 20,
-      "completed_window_count": 20,
-      "pending_window_count": 0,
-      "threshold_row_count": 125,
-      "earliest_valid_time": "2026-10-28T18:00:00Z",
-      "latest_valid_time": "2026-10-30T12:00:00Z",
-      "duration_window_counts": {
-        "6": 8,
-        "12": 7,
-        "24": 5
-      },
-      "metric_ranges": {
-        "POD": {
-          "finite_count": 77,
-          "minimum": 0.0,
-          "maximum": 0.588495575221239
-        },
-        "FAR": {
-          "finite_count": 25,
-          "minimum": 0.2857142857142857,
-          "maximum": 1.0
-        },
-        "CSI": {
-          "finite_count": 77,
-          "minimum": 0.0,
-          "maximum": 0.4666666666666667
-        },
-        "brier_skill_score": {
-          "finite_count": 125,
-          "minimum": -30.399082726153754,
-          "maximum": 0.9999829465607661
-        }
-      },
-      "summary_url": "runs/2026102812/verification_summary.json",
-      "csv_url": "runs/2026102812/verification_metrics.csv"
     }
   ]
 }
