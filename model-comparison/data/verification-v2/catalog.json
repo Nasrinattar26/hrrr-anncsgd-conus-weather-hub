@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-01T02:23:10.171661+00:00",
+  "generated_utc": "2026-12-01T08:07:21.376428+00:00",
   "operational": {
     "latest_complete_init": "2026112900",
     "runs": [
@@ -9,7 +9,7 @@
           "24": 0,
           "6": 1
         },
-        "init": "2026113018",
+        "init": "2026120100",
         "path": "operational/recent-1.json",
         "status": "PARTIAL"
       },
