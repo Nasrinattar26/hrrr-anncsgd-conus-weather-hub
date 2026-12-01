@@ -1,13 +1,13 @@
 {
-  "generated_utc": "2026-12-01T14:08:10.704857+00:00",
+  "generated_utc": "2026-12-01T20:07:12.391396+00:00",
   "operational": {
     "latest_complete_init": "2026112912",
     "runs": [
       {
         "available_windows": {
-          "12": 0,
+          "12": 1,
           "24": 0,
-          "6": 1
+          "6": 2
         },
         "init": "2026120106",
         "path": "operational/recent-1.json",
