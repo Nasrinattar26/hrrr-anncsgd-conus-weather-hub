@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-01T08:07:21.376428+00:00",
+  "generated_utc": "2026-12-01T08:52:57.092232+00:00",
   "operational": {
-    "latest_complete_init": "2026112900",
+    "latest_complete_init": "2026112906",
     "runs": [
       {
         "available_windows": {
@@ -19,7 +19,7 @@
           "24": 5,
           "6": 8
         },
-        "init": "2026112900",
+        "init": "2026112906",
         "path": "operational/recent-2.json",
         "status": "COMPLETE"
       }
