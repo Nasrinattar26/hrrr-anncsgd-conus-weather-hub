@@ -1,15 +1,15 @@
 {
-  "generated_utc": "2026-12-01T20:37:16.027915+00:00",
+  "generated_utc": "2026-12-01T20:52:08.238189+00:00",
   "operational": {
     "latest_complete_init": "2026112918",
     "runs": [
       {
         "available_windows": {
-          "12": 1,
+          "12": 0,
           "24": 0,
-          "6": 2
+          "6": 1
         },
-        "init": "2026120106",
+        "init": "2026120112",
         "path": "operational/recent-1.json",
         "status": "PARTIAL"
       },
