@@ -7,8 +7,8 @@
   "retained_run_count": 30,
   "complete_run_count": 29,
   "partial_run_count": 1,
-  "latest_initialization": "2026113012",
-  "latest_valid_time": "2026-12-01T18:00:00Z",
+  "latest_initialization": "2026120112",
+  "latest_valid_time": "2026-12-02T18:00:00Z",
   "metric_definitions": {
     "BSS": "Brier Skill Score relative to monthly historical MRMS event-frequency climatology.",
     "POD": "Hits divided by hits plus misses.",
@@ -18,7 +18,7 @@
   "categorical_forecast_definition": "ANN-CSGD expected precipitation greater than or equal to the event threshold.",
   "runs": [
     {
-      "initialization": "2026113012",
+      "initialization": "2026120112",
       "verification_state": "PARTIAL",
       "is_fully_verified": false,
       "verification_coverage": {
@@ -37,63 +37,63 @@
           {
             "duration_hours": 6,
             "window": "f30_f36",
-            "valid_time": "2026-12-02T00:00:00Z",
+            "valid_time": "2026-12-03T00:00:00Z",
             "status": "PENDING_VALID_TIME",
             "reason": "Observation availability time has not passed."
           },
           {
             "duration_hours": 6,
             "window": "f36_f42",
-            "valid_time": "2026-12-02T06:00:00Z",
+            "valid_time": "2026-12-03T06:00:00Z",
             "status": "PENDING_VALID_TIME",
             "reason": "Observation availability time has not passed."
           },
           {
             "duration_hours": 6,
             "window": "f42_f48",
-            "valid_time": "2026-12-02T12:00:00Z",
+            "valid_time": "2026-12-03T12:00:00Z",
             "status": "PENDING_VALID_TIME",
             "reason": "Observation availability time has not passed."
           },
           {
             "duration_hours": 12,
             "window": "f24_f36",
-            "valid_time": "2026-12-02T00:00:00Z",
+            "valid_time": "2026-12-03T00:00:00Z",
             "status": "PENDING_VALID_TIME",
             "reason": "Observation availability time has not passed."
           },
           {
             "duration_hours": 12,
             "window": "f30_f42",
-            "valid_time": "2026-12-02T06:00:00Z",
+            "valid_time": "2026-12-03T06:00:00Z",
             "status": "PENDING_VALID_TIME",
             "reason": "Observation availability time has not passed."
           },
           {
             "duration_hours": 12,
             "window": "f36_f48",
-            "valid_time": "2026-12-02T12:00:00Z",
+            "valid_time": "2026-12-03T12:00:00Z",
             "status": "PENDING_VALID_TIME",
             "reason": "Observation availability time has not passed."
           },
           {
             "duration_hours": 24,
             "window": "f12_f36",
-            "valid_time": "2026-12-02T00:00:00Z",
+            "valid_time": "2026-12-03T00:00:00Z",
             "status": "PENDING_VALID_TIME",
             "reason": "Observation availability time has not passed."
           },
           {
             "duration_hours": 24,
             "window": "f18_f42",
-            "valid_time": "2026-12-02T06:00:00Z",
+            "valid_time": "2026-12-03T06:00:00Z",
             "status": "PENDING_VALID_TIME",
             "reason": "Observation availability time has not passed."
           },
           {
             "duration_hours": 24,
             "window": "f24_f48",
-            "valid_time": "2026-12-02T12:00:00Z",
+            "valid_time": "2026-12-03T12:00:00Z",
             "status": "PENDING_VALID_TIME",
             "reason": "Observation availability time has not passed."
           }
@@ -150,8 +150,8 @@
       "completed_window_count": 11,
       "pending_window_count": 9,
       "threshold_row_count": 68,
-      "earliest_valid_time": "2026-11-30T18:00:00Z",
-      "latest_valid_time": "2026-12-01T18:00:00Z",
+      "earliest_valid_time": "2026-12-01T18:00:00Z",
+      "latest_valid_time": "2026-12-02T18:00:00Z",
       "duration_window_counts": {
         "6": 5,
         "12": 4,
@@ -161,26 +161,26 @@
         "POD": {
           "finite_count": 58,
           "minimum": 0.0,
-          "maximum": 0.6857142857142857
+          "maximum": 0.8560830860534124
         },
         "FAR": {
-          "finite_count": 42,
-          "minimum": 0.0,
+          "finite_count": 51,
+          "minimum": 0.04225352112676056,
           "maximum": 1.0
         },
         "CSI": {
-          "finite_count": 58,
+          "finite_count": 59,
           "minimum": 0.0,
-          "maximum": 0.6120218579234973
+          "maximum": 0.7002427184466019
         },
         "brier_skill_score": {
           "finite_count": 68,
-          "minimum": -4.745825835711893,
-          "maximum": 0.9992273955579178
+          "minimum": -161.28131121020647,
+          "maximum": 0.924089727008848
         }
       },
-      "summary_url": "runs/2026113012/verification_summary.json",
-      "csv_url": "runs/2026113012/verification_metrics.csv"
+      "summary_url": "runs/2026120112/verification_summary.json",
+      "csv_url": "runs/2026120112/verification_metrics.csv"
     },
     {
       "initialization": "2026112912",
