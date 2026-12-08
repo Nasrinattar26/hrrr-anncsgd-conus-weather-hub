@@ -2,8 +2,8 @@
   "project_name": "GEFS ANN-CSGD model",
   "description": "Independent direct 6/12/24-hour GEFS postprocessing through 192h",
   "source_model": "GEFS",
-  "latest_initialization": "2026120806",
-  "latest_initialization_display": "2026-12-08 06 UTC",
+  "latest_initialization": "2026120812",
+  "latest_initialization_display": "2026-12-08 12 UTC",
   "production_status": "PASS",
   "expected_products": 92,
   "passed_products": 92,
@@ -19,5 +19,5 @@
   "gif_count": 22,
   "grib2_file_count": 92,
   "validation_description": "Independent split and sampled test diagnostics recorded in models.json; no inherited HRRR verification claims",
-  "updated_utc": "2026-12-08T12:20:00.074046+00:00"
+  "updated_utc": "2026-12-08T18:20:21.665418+00:00"
 }
