@@ -1,0 +1,1269 @@
+{
+  "schema_version": 1,
+  "init": "2026121200",
+  "units": "inches",
+  "mm_per_inch": 25.4,
+  "generated_utc": "2026-12-12T02:19:31.399191+00:00",
+  "windows": [
+    {
+      "id": "6h_f00_f06",
+      "duration_hours": 6,
+      "window": "f00_f06",
+      "valid_start": "2026-12-12T00:00:00Z",
+      "valid_end": "2026-12-12T06:00:00Z",
+      "source_sha256": "3e714b69ab89a6c29712b1c28b501258c7a46660ff65904b725bab10950a757c",
+      "fingerprint": "f4c5b7fb379ff2c1f8dd45e95a4490f8669c3347b6a2c6c0a09aade896208405",
+      "regions": {
+        "conus": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_6h_f00_f06_conus_f4c5b7fb379f.png",
+          "sha256": "635abb399237c357fa04031af13e45cc3b5a7e50393c0b6402556884b1dcffc9",
+          "raw": {
+            "max_inches": 0.4365354447852908,
+            "max_mm": 11.088000297546387,
+            "latitude": 43.0,
+            "longitude": -76.75,
+            "other_at_max_inches": 0.14058209779694325,
+            "mean_inches": 0.004549280882283715,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          },
+          "ann": {
+            "max_inches": 0.2131829862519512,
+            "max_mm": 5.4148478507995605,
+            "latitude": 45.5,
+            "longitude": -122.0,
+            "other_at_max_inches": 0.42299214310533423,
+            "mean_inches": 0.0038396123509954784,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          }
+        },
+        "southwest_texas": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_6h_f00_f06_southwest_texas_f4c5b7fb379f.png",
+          "sha256": "5b486740dfa988bfe65715fef1cf78af436a0fe0d8c4b5e5f00a840f31ffd254",
+          "raw": {
+            "max_inches": 0.10405511367978074,
+            "max_mm": 2.6429998874664307,
+            "latitude": 26.5,
+            "longitude": -98.75,
+            "other_at_max_inches": 0.02230166919588104,
+            "mean_inches": 0.0007603833568435294,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          },
+          "ann": {
+            "max_inches": 0.039378484403054546,
+            "max_mm": 1.0002135038375854,
+            "latitude": 39.0,
+            "longitude": -107.0,
+            "other_at_max_inches": 0.0607480308202308,
+            "mean_inches": 0.0012841543377530263,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          }
+        }
+      }
+    },
+    {
+      "id": "6h_f06_f12",
+      "duration_hours": 6,
+      "window": "f06_f12",
+      "valid_start": "2026-12-12T06:00:00Z",
+      "valid_end": "2026-12-12T12:00:00Z",
+      "source_sha256": "a3ef469d5c8aa4a6949dd9aa11c71b13f6b3bc827a21aa526b22776171162b10",
+      "fingerprint": "9baa0ac79ee81e640c6b07dce29afc11eb26885fe85bc74965e99d09cfaff884",
+      "regions": {
+        "conus": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_6h_f06_f12_conus_9baa0ac79ee8.png",
+          "sha256": "e9413fa59ed417d0ad91ddc9b35f39f3b61a139b3ab5e0c53965b1f5ea33e9bf",
+          "raw": {
+            "max_inches": 0.4086614218283826,
+            "max_mm": 10.380000114440918,
+            "latitude": 45.5,
+            "longitude": -114.75,
+            "other_at_max_inches": 0.14359618735125684,
+            "mean_inches": 0.004430325188823149,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          },
+          "ann": {
+            "max_inches": 0.14359618735125684,
+            "max_mm": 3.647343158721924,
+            "latitude": 45.5,
+            "longitude": -114.75,
+            "other_at_max_inches": 0.4086614218283826,
+            "mean_inches": 0.003075787019525104,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          }
+        },
+        "southwest_texas": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_6h_f06_f12_southwest_texas_9baa0ac79ee8.png",
+          "sha256": "e96975cc2ea6498476178b1d2ae441584c7651fd052ef31f62bd689023afcff8",
+          "raw": {
+            "max_inches": 0.2453543257525587,
+            "max_mm": 6.23199987411499,
+            "latitude": 26.75,
+            "longitude": -98.0,
+            "other_at_max_inches": 0.057018732461403675,
+            "mean_inches": 0.00190484344140138,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          },
+          "ann": {
+            "max_inches": 0.07548180621440016,
+            "max_mm": 1.917237877845764,
+            "latitude": 26.75,
+            "longitude": -97.5,
+            "other_at_max_inches": 0.2160236215966893,
+            "mean_inches": 0.0021302720201020033,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          }
+        }
+      }
+    },
+    {
+      "id": "6h_f12_f18",
+      "duration_hours": 6,
+      "window": "f12_f18",
+      "valid_start": "2026-12-12T12:00:00Z",
+      "valid_end": "2026-12-12T18:00:00Z",
+      "source_sha256": "5533edc94819d9e6ffcd0ab9f5932ca8a760143e9e240af8b50f322018ce8e3f",
+      "fingerprint": "0dff27e03113f39917826378a072d4b15a022b469102d872f85adf5815d0f1ff",
+      "regions": {
+        "conus": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_6h_f12_f18_conus_0dff27e03113.png",
+          "sha256": "c2eb9d7747331c5b6b7de0adcca14daf0daabe9bf44a023e911a30d26902e18c",
+          "raw": {
+            "max_inches": 0.4990157555407427,
+            "max_mm": 12.675000190734863,
+            "latitude": 30.0,
+            "longitude": -93.0,
+            "other_at_max_inches": 0.13548145144004523,
+            "mean_inches": 0.004457456783398667,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          },
+          "ann": {
+            "max_inches": 0.2104293455289105,
+            "max_mm": 5.344905376434326,
+            "latitude": 29.75,
+            "longitude": -91.75,
+            "other_at_max_inches": 0.1435826800939605,
+            "mean_inches": 0.0038744521179959104,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          }
+        },
+        "southwest_texas": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_6h_f12_f18_southwest_texas_0dff27e03113.png",
+          "sha256": "428d37f78ef6e131eec47cd5c30ce52f7c1a6ea55c4774e6460ddaa6feef04fa",
+          "raw": {
+            "max_inches": 0.4990157555407427,
+            "max_mm": 12.675000190734863,
+            "latitude": 30.0,
+            "longitude": -93.0,
+            "other_at_max_inches": 0.13548145144004523,
+            "mean_inches": 0.003167756223471259,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          },
+          "ann": {
+            "max_inches": 0.15071179923110123,
+            "max_mm": 3.828079700469971,
+            "latitude": 30.25,
+            "longitude": -93.5,
+            "other_at_max_inches": 0.06578740172498808,
+            "mean_inches": 0.003953812150624564,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          }
+        }
+      }
+    },
+    {
+      "id": "6h_f18_f24",
+      "duration_hours": 6,
+      "window": "f18_f24",
+      "valid_start": "2026-12-12T18:00:00Z",
+      "valid_end": "2026-12-13T00:00:00Z",
+      "source_sha256": "db06427ae6102f1a6a769c74710b155712e5bed78b628b0a930a99eab5e7a5ed",
+      "fingerprint": "160b2bf129ad8b6bd8a3f92d41e25bc9bc7dd0f9c5b5f21e5b3e0cd464f3dcfc",
+      "regions": {
+        "conus": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_6h_f18_f24_conus_160b2bf129ad.png",
+          "sha256": "cab67273868fd6d12ab89241e826d483ea891789e748c26a70743985454bcdd5",
+          "raw": {
+            "max_inches": 3.550708500419076,
+            "max_mm": 90.18799591064453,
+            "latitude": 30.0,
+            "longitude": -92.5,
+            "other_at_max_inches": 0.890274348221426,
+            "mean_inches": 0.013077892903382314,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          },
+          "ann": {
+            "max_inches": 0.9532381042720766,
+            "max_mm": 24.212247848510742,
+            "latitude": 30.5,
+            "longitude": -92.5,
+            "other_at_max_inches": 0.5308661498422698,
+            "mean_inches": 0.01142730180073035,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          }
+        },
+        "southwest_texas": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_6h_f18_f24_southwest_texas_160b2bf129ad.png",
+          "sha256": "29e319afb2b63d8e379e02591fa1dd3161263007cf9c037262bc59e41e09abb1",
+          "raw": {
+            "max_inches": 2.152677070437454,
+            "max_mm": 54.67799758911132,
+            "latitude": 30.0,
+            "longitude": -93.0,
+            "other_at_max_inches": 0.6843488798366757,
+            "mean_inches": 0.005198267405975479,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          },
+          "ann": {
+            "max_inches": 0.6843488798366757,
+            "max_mm": 17.382461547851562,
+            "latitude": 30.0,
+            "longitude": -93.0,
+            "other_at_max_inches": 2.152677070437454,
+            "mean_inches": 0.005770021832271808,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          }
+        }
+      }
+    },
+    {
+      "id": "6h_f24_f30",
+      "duration_hours": 6,
+      "window": "f24_f30",
+      "valid_start": "2026-12-13T00:00:00Z",
+      "valid_end": "2026-12-13T06:00:00Z",
+      "source_sha256": "4300a41e4676177fcfc82edeb086309d12b13d891ddaab7e9aab970a37a8a6c4",
+      "fingerprint": "5a46b6296e6b75b512fa9ce3016ce84dc919cb96b92d6cb78caa5afe2291d2ab",
+      "regions": {
+        "conus": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_6h_f24_f30_conus_5a46b6296e6b.png",
+          "sha256": "dfb3a16f358914ff03c39ad3a0dd5ae1dd2682beeba3b2be948616938ac25f7a",
+          "raw": {
+            "max_inches": 5.4499997116449315,
+            "max_mm": 138.42999267578125,
+            "latitude": 29.75,
+            "longitude": -91.25,
+            "other_at_max_inches": 1.9281258170060287,
+            "mean_inches": 0.022690355680794912,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          },
+          "ann": {
+            "max_inches": 2.250758043424351,
+            "max_mm": 57.169254302978516,
+            "latitude": 29.75,
+            "longitude": -90.25,
+            "other_at_max_inches": 4.58425176425243,
+            "mean_inches": 0.019824677609310584,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          }
+        },
+        "southwest_texas": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_6h_f24_f30_southwest_texas_5a46b6296e6b.png",
+          "sha256": "3effce45a2647546ae3872300d172f5a5b41ed640dc2eb649218ede09f323f60",
+          "raw": {
+            "max_inches": 0.8106300023597057,
+            "max_mm": 20.590002059936523,
+            "latitude": 29.75,
+            "longitude": -93.0,
+            "other_at_max_inches": 0.6303956940418154,
+            "mean_inches": 0.00204962954493211,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          },
+          "ann": {
+            "max_inches": 0.6303956940418154,
+            "max_mm": 16.01205062866211,
+            "latitude": 29.75,
+            "longitude": -93.0,
+            "other_at_max_inches": 0.8106300023597057,
+            "mean_inches": 0.003660031668521939,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          }
+        }
+      }
+    },
+    {
+      "id": "6h_f30_f36",
+      "duration_hours": 6,
+      "window": "f30_f36",
+      "valid_start": "2026-12-13T06:00:00Z",
+      "valid_end": "2026-12-13T12:00:00Z",
+      "source_sha256": "3782349b7b1d3985ee7d0aea5eaf22fab35ea2a867a7cdc1c512bc378d7d468d",
+      "fingerprint": "2776ea61ec64c9691f931eb041c1a5959eaac736747badbe303cda5365779bb5",
+      "regions": {
+        "conus": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_6h_f30_f36_conus_2776ea61ec64.png",
+          "sha256": "81e6cab0ffc5843ebf778f6887751db217c9465fe548d7858b36f5dd2cc4aceb",
+          "raw": {
+            "max_inches": 2.703149750476747,
+            "max_mm": 68.66000366210938,
+            "latitude": 29.5,
+            "longitude": -89.75,
+            "other_at_max_inches": 1.2596501327875094,
+            "mean_inches": 0.021044457090464406,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          },
+          "ann": {
+            "max_inches": 1.9698057399960016,
+            "max_mm": 50.03306579589844,
+            "latitude": 29.25,
+            "longitude": -89.25,
+            "other_at_max_inches": 2.439370042695774,
+            "mean_inches": 0.021055834971798835,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          }
+        },
+        "southwest_texas": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_6h_f30_f36_southwest_texas_2776ea61ec64.png",
+          "sha256": "8e6df2cd70a44a97650086720517c574bb3116f899e63a173d2e3bdeea1de23b",
+          "raw": {
+            "max_inches": 0.716141753309355,
+            "max_mm": 18.190000534057617,
+            "latitude": 33.25,
+            "longitude": -93.0,
+            "other_at_max_inches": 0.1240284424128495,
+            "mean_inches": 0.005168060897419645,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          },
+          "ann": {
+            "max_inches": 0.29049167482871713,
+            "max_mm": 7.378488540649415,
+            "latitude": 29.75,
+            "longitude": -93.0,
+            "other_at_max_inches": 0.14448811688761073,
+            "mean_inches": 0.005697946142182873,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          }
+        }
+      }
+    },
+    {
+      "id": "6h_f36_f42",
+      "duration_hours": 6,
+      "window": "f36_f42",
+      "valid_start": "2026-12-13T12:00:00Z",
+      "valid_end": "2026-12-13T18:00:00Z",
+      "source_sha256": "9780cc0a9137207f0a5645ff3ffc5a6f9734b309984f258dad17362a9f56f430",
+      "fingerprint": "93ef7690b09407c6235d1ddd9a773c717c8015fa40ed1abee71467a49715a02c",
+      "regions": {
+        "conus": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_6h_f36_f42_conus_93ef7690b094.png",
+          "sha256": "d6da97cae8393a1d7e304a2192867e2a9ab58ff81cabc6a7c89ef19560a8d569",
+          "raw": {
+            "max_inches": 1.4051182063545768,
+            "max_mm": 35.69000244140625,
+            "latitude": 31.0,
+            "longitude": -85.75,
+            "other_at_max_inches": 0.550237265158826,
+            "mean_inches": 0.024718869542333554,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          },
+          "ann": {
+            "max_inches": 1.1234144526203786,
+            "max_mm": 28.534727096557617,
+            "latitude": 30.5,
+            "longitude": -86.25,
+            "other_at_max_inches": 0.7996062030942421,
+            "mean_inches": 0.022004575490590185,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          }
+        },
+        "southwest_texas": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_6h_f36_f42_southwest_texas_93ef7690b094.png",
+          "sha256": "0de1b05e83a10594f00b730ffd2ff114ce5ad9d4754b3fffa94cc6cd382c4626",
+          "raw": {
+            "max_inches": 0.31929136261226626,
+            "max_mm": 8.110000610351562,
+            "latitude": 29.75,
+            "longitude": -93.0,
+            "other_at_max_inches": 0.27617135385828695,
+            "mean_inches": 0.006179472830461296,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          },
+          "ann": {
+            "max_inches": 0.27617135385828695,
+            "max_mm": 7.014752388000488,
+            "latitude": 29.75,
+            "longitude": -93.0,
+            "other_at_max_inches": 0.31929136261226626,
+            "mean_inches": 0.005598094442274911,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          }
+        }
+      }
+    },
+    {
+      "id": "6h_f42_f48",
+      "duration_hours": 6,
+      "window": "f42_f48",
+      "valid_start": "2026-12-13T18:00:00Z",
+      "valid_end": "2026-12-14T00:00:00Z",
+      "source_sha256": "1d13eebd2d1221b09cbdeac52e7fb23b895910899528f90bd763dcf0bd641a53",
+      "fingerprint": "bc3c1749eac8c848e5d33ac110d1d942b9662e4aa378d09a3c3d5a2d9d05cb3f",
+      "regions": {
+        "conus": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_6h_f42_f48_conus_bc3c1749eac8.png",
+          "sha256": "23ec9671a4df1dc41a9fabb3164426adad70dbb1a307c72a71c62abe87cf68e4",
+          "raw": {
+            "max_inches": 1.6850394902266856,
+            "max_mm": 42.80000305175781,
+            "latitude": 27.5,
+            "longitude": -82.25,
+            "other_at_max_inches": 0.5870391440203809,
+            "mean_inches": 0.03223986152949367,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          },
+          "ann": {
+            "max_inches": 0.6871105554535634,
+            "max_mm": 17.452608108520508,
+            "latitude": 29.75,
+            "longitude": -83.25,
+            "other_at_max_inches": 0.4220472170612005,
+            "mean_inches": 0.027232738601239655,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          }
+        },
+        "southwest_texas": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_6h_f42_f48_southwest_texas_bc3c1749eac8.png",
+          "sha256": "f9ad3c069b80d06fab739171ae2beb36cae7a18aa192e9b75ccb60be45663473",
+          "raw": {
+            "max_inches": 1.5877953476793185,
+            "max_mm": 40.33000183105469,
+            "latitude": 31.0,
+            "longitude": -94.75,
+            "other_at_max_inches": 0.22148783751360077,
+            "mean_inches": 0.011715019235442443,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          },
+          "ann": {
+            "max_inches": 0.2353292375099002,
+            "max_mm": 5.977362632751465,
+            "latitude": 31.25,
+            "longitude": -94.5,
+            "other_at_max_inches": 0.2110236273037167,
+            "mean_inches": 0.012686241039101629,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          }
+        }
+      }
+    },
+    {
+      "id": "12h_f00_f12",
+      "duration_hours": 12,
+      "window": "f00_f12",
+      "valid_start": "2026-12-12T00:00:00Z",
+      "valid_end": "2026-12-12T12:00:00Z",
+      "source_sha256": "6d8baeefbfdb7334af22fb29946c1a376703f82454ebb6282a8e7f9001031ed1",
+      "fingerprint": "d205628113c457f8a3ee90e63b749cf75f90f2f926e7187f875b138f87386753",
+      "regions": {
+        "conus": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_12h_f00_f12_conus_d205628113c4.png",
+          "sha256": "2c832c0222edf0731264d2faf4618d62790e2d3547ab5278f0a5ed4d7bd0a52f",
+          "raw": {
+            "max_inches": 0.5531102278101163,
+            "max_mm": 14.048999786376953,
+            "latitude": 43.0,
+            "longitude": -76.75,
+            "other_at_max_inches": 0.16980387094452626,
+            "mean_inches": 0.008979606074035166,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          },
+          "ann": {
+            "max_inches": 0.25426843973595326,
+            "max_mm": 6.458418369293212,
+            "latitude": 45.5,
+            "longitude": -114.75,
+            "other_at_max_inches": 0.4624409562959446,
+            "mean_inches": 0.00698645829041752,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          }
+        },
+        "southwest_texas": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_12h_f00_f12_southwest_texas_d205628113c4.png",
+          "sha256": "75707d7c3d6b9cb714285c127e07f812695e507e1951fa8fa26b0fe28aa7105b",
+          "raw": {
+            "max_inches": 0.25263778806671383,
+            "max_mm": 6.416999816894531,
+            "latitude": 26.75,
+            "longitude": -98.0,
+            "other_at_max_inches": 0.06794314684830313,
+            "mean_inches": 0.002665226797568552,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          },
+          "ann": {
+            "max_inches": 0.08264903008468508,
+            "max_mm": 2.099285364151001,
+            "latitude": 26.75,
+            "longitude": -97.5,
+            "other_at_max_inches": 0.2160236215966893,
+            "mean_inches": 0.003216287202172385,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          }
+        }
+      }
+    },
+    {
+      "id": "12h_f06_f18",
+      "duration_hours": 12,
+      "window": "f06_f18",
+      "valid_start": "2026-12-12T06:00:00Z",
+      "valid_end": "2026-12-12T18:00:00Z",
+      "source_sha256": "81f2e26d51a1f774740ced48fe3ce596c7bee94f8e9b31037cc2cf43a7f629b3",
+      "fingerprint": "54d67de4acefeac6253c5a09e81f0d1d9127f212a4bf5b6f2ca451c19a14da46",
+      "regions": {
+        "conus": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_12h_f06_f18_conus_54d67de4acef.png",
+          "sha256": "ff1003817be92a9b255a2814d96051294c9d92164ee5036daa6033bc61121c94",
+          "raw": {
+            "max_inches": 0.5028346579844558,
+            "max_mm": 12.772000312805178,
+            "latitude": 30.0,
+            "longitude": -93.0,
+            "other_at_max_inches": 0.14646813625425806,
+            "mean_inches": 0.008887781974990438,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          },
+          "ann": {
+            "max_inches": 0.19785563776812218,
+            "max_mm": 5.025533199310303,
+            "latitude": 29.75,
+            "longitude": -91.75,
+            "other_at_max_inches": 0.14429133708082786,
+            "mean_inches": 0.0070925323235983264,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          }
+        },
+        "southwest_texas": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_12h_f06_f18_southwest_texas_54d67de4acef.png",
+          "sha256": "621fc97f62df30d7a28b276937dd8785fd8a04918fc7547eb93c5315e34c5c52",
+          "raw": {
+            "max_inches": 0.5028346579844558,
+            "max_mm": 12.772000312805178,
+            "latitude": 30.0,
+            "longitude": -93.0,
+            "other_at_max_inches": 0.14646813625425806,
+            "mean_inches": 0.005072599663385205,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          },
+          "ann": {
+            "max_inches": 0.16646176811278338,
+            "max_mm": 4.228128910064697,
+            "latitude": 30.25,
+            "longitude": -93.5,
+            "other_at_max_inches": 0.07653543329614354,
+            "mean_inches": 0.005942787560702523,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          }
+        }
+      }
+    },
+    {
+      "id": "12h_f12_f24",
+      "duration_hours": 12,
+      "window": "f12_f24",
+      "valid_start": "2026-12-12T12:00:00Z",
+      "valid_end": "2026-12-13T00:00:00Z",
+      "source_sha256": "ce9a8e69b6220634d878839f88d6473789576e735df1e338b841c78865a091fe",
+      "fingerprint": "ab37f82b0278ead7b7aad81e29ccdc06409e722229874c591f84643785ab9e18",
+      "regions": {
+        "conus": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_12h_f12_f24_conus_ab37f82b0278.png",
+          "sha256": "b5c8894b9d62d90ca0d207f367e1c7f4071dd8bcd966b8b6b34b627a67b914c8",
+          "raw": {
+            "max_inches": 3.573661263533465,
+            "max_mm": 90.77099609375,
+            "latitude": 30.0,
+            "longitude": -92.5,
+            "other_at_max_inches": 1.0008959131916677,
+            "mean_inches": 0.01753058434421146,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          },
+          "ann": {
+            "max_inches": 1.0970889864944098,
+            "max_mm": 27.866060256958008,
+            "latitude": 30.5,
+            "longitude": -92.5,
+            "other_at_max_inches": 0.5312992080928772,
+            "mean_inches": 0.01578373694822344,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          }
+        },
+        "southwest_texas": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_12h_f12_f24_southwest_texas_ab37f82b0278.png",
+          "sha256": "78d36b55e04f9a1a8afc553fbd59f65eebafc24c5e6d0cd4609d019fd48df1b0",
+          "raw": {
+            "max_inches": 2.651692788431964,
+            "max_mm": 67.35299682617188,
+            "latitude": 30.0,
+            "longitude": -93.0,
+            "other_at_max_inches": 0.8519720843457801,
+            "mean_inches": 0.008363661812258049,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          },
+          "ann": {
+            "max_inches": 0.8519720843457801,
+            "max_mm": 21.640090942382812,
+            "latitude": 30.0,
+            "longitude": -93.0,
+            "other_at_max_inches": 2.651692788431964,
+            "mean_inches": 0.009550566382469882,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          }
+        }
+      }
+    },
+    {
+      "id": "12h_f18_f30",
+      "duration_hours": 12,
+      "window": "f18_f30",
+      "valid_start": "2026-12-12T18:00:00Z",
+      "valid_end": "2026-12-13T06:00:00Z",
+      "source_sha256": "20dd72eaa7d3684817d01fc691596def0caa18bde6a46c0c69c159c691a6d682",
+      "fingerprint": "c19a9bd897d33e91ce16174e6996ed9d0ab79b9bf04aa3a6df711a46c34bc3be",
+      "regions": {
+        "conus": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_12h_f18_f30_conus_c19a9bd897d3.png",
+          "sha256": "1309e57f6e06697ced170df43273853e8933ab4d02ebff139b1c27330676b5e1",
+          "raw": {
+            "max_inches": 6.178504162886012,
+            "max_mm": 156.9340057373047,
+            "latitude": 29.75,
+            "longitude": -91.25,
+            "other_at_max_inches": 2.291861556646392,
+            "mean_inches": 0.035766746843424395,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          },
+          "ann": {
+            "max_inches": 2.291861556646392,
+            "max_mm": 58.21328353881835,
+            "latitude": 29.75,
+            "longitude": -91.25,
+            "other_at_max_inches": 6.178504162886012,
+            "mean_inches": 0.030929640914222813,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          }
+        },
+        "southwest_texas": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_12h_f18_f30_southwest_texas_c19a9bd897d3.png",
+          "sha256": "6d10c0624c68b143c05391b220561d799f550089f46b7f2fd8baf180ffd60db2",
+          "raw": {
+            "max_inches": 2.397952793151375,
+            "max_mm": 60.90800094604492,
+            "latitude": 30.0,
+            "longitude": -93.0,
+            "other_at_max_inches": 1.1227222502700926,
+            "mean_inches": 0.007247164785057493,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          },
+          "ann": {
+            "max_inches": 1.245711018720011,
+            "max_mm": 31.64105987548828,
+            "latitude": 29.75,
+            "longitude": -93.0,
+            "other_at_max_inches": 1.663110237421952,
+            "mean_inches": 0.008850144713842762,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          }
+        }
+      }
+    },
+    {
+      "id": "12h_f24_f36",
+      "duration_hours": 12,
+      "window": "f24_f36",
+      "valid_start": "2026-12-13T00:00:00Z",
+      "valid_end": "2026-12-13T12:00:00Z",
+      "source_sha256": "53125ef684c47bd86d508664aba385501b8234f5cacaa73b4af2ebca364de66b",
+      "fingerprint": "b62891e13e2375382ed0a32ea18c76380773f54a2864a0940e6abdbb79983b76",
+      "regions": {
+        "conus": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_12h_f24_f36_conus_b62891e13e23.png",
+          "sha256": "908a86b56532e4ec6aff8d898310a7670235a889065af3657551f9f8d1daca1a",
+          "raw": {
+            "max_inches": 5.642913457915539,
+            "max_mm": 143.3300018310547,
+            "latitude": 29.5,
+            "longitude": -89.75,
+            "other_at_max_inches": 2.754664083165447,
+            "mean_inches": 0.043734812772178853,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          },
+          "ann": {
+            "max_inches": 2.754664083165447,
+            "max_mm": 69.96846771240234,
+            "latitude": 29.5,
+            "longitude": -89.75,
+            "other_at_max_inches": 5.642913457915539,
+            "mean_inches": 0.0398557527349507,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          }
+        },
+        "southwest_texas": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_12h_f24_f36_southwest_texas_b62891e13e23.png",
+          "sha256": "82e4392f903af254f63d48258217f9f27878045bd1a93ec5e494f10a95085989",
+          "raw": {
+            "max_inches": 0.9551181192473164,
+            "max_mm": 24.260000228881836,
+            "latitude": 29.75,
+            "longitude": -93.0,
+            "other_at_max_inches": 0.8766723242331678,
+            "mean_inches": 0.007217690432849767,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          },
+          "ann": {
+            "max_inches": 0.8766723242331678,
+            "max_mm": 22.26747703552246,
+            "latitude": 29.75,
+            "longitude": -93.0,
+            "other_at_max_inches": 0.9551181192473164,
+            "mean_inches": 0.008656929101216938,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          }
+        }
+      }
+    },
+    {
+      "id": "12h_f30_f42",
+      "duration_hours": 12,
+      "window": "f30_f42",
+      "valid_start": "2026-12-13T06:00:00Z",
+      "valid_end": "2026-12-13T18:00:00Z",
+      "source_sha256": "72ae993aae7b9cb96662471c60a91f917a24157118a13d0953762a20408246aa",
+      "fingerprint": "7bd2e432116f2c72b335e76fad7578b9e25a9f74ccde4e48430b838691d40353",
+      "regions": {
+        "conus": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_12h_f30_f42_conus_7bd2e432116f.png",
+          "sha256": "f7f26320035df2ab1158bb49aa137b11998d4bb77ee7f78dfa47cfa012bc3475",
+          "raw": {
+            "max_inches": 2.706692913385827,
+            "max_mm": 68.75,
+            "latitude": 29.5,
+            "longitude": -89.75,
+            "other_at_max_inches": 1.2320733258104701,
+            "mean_inches": 0.04576332660478205,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          },
+          "ann": {
+            "max_inches": 1.9771775673693561,
+            "max_mm": 50.22031021118164,
+            "latitude": 30.5,
+            "longitude": -87.25,
+            "other_at_max_inches": 2.053543301079217,
+            "mean_inches": 0.04254298607398686,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          }
+        },
+        "southwest_texas": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_12h_f30_f42_southwest_texas_7bd2e432116f.png",
+          "sha256": "ce30c388d63ba778c4d5ec383d824ef881da8695d344cc47e2a9526553d662b7",
+          "raw": {
+            "max_inches": 0.716141753309355,
+            "max_mm": 18.190000534057617,
+            "latitude": 33.25,
+            "longitude": -93.0,
+            "other_at_max_inches": 0.15745260584072804,
+            "mean_inches": 0.01134753371635538,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          },
+          "ann": {
+            "max_inches": 0.5439997094822682,
+            "max_mm": 13.817592620849611,
+            "latitude": 29.75,
+            "longitude": -93.0,
+            "other_at_max_inches": 0.46377947949987697,
+            "mean_inches": 0.010329337388696232,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          }
+        }
+      }
+    },
+    {
+      "id": "12h_f36_f48",
+      "duration_hours": 12,
+      "window": "f36_f48",
+      "valid_start": "2026-12-13T12:00:00Z",
+      "valid_end": "2026-12-14T00:00:00Z",
+      "source_sha256": "6bbfe966e8b8c28bfbfa8df4c237d0f329a18e3528926db5970126d1856864be",
+      "fingerprint": "aa10c85c9a390d8b9b35d0ddc5e4a8a5b983cb34cfe3295c21a271771396342b",
+      "regions": {
+        "conus": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_12h_f36_f48_conus_aa10c85c9a39.png",
+          "sha256": "d21f862f5a28dda24e65bfd7722dd5b887222cedaa1328f5451ed738ba8009e9",
+          "raw": {
+            "max_inches": 1.7653543367160587,
+            "max_mm": 44.84000015258789,
+            "latitude": 45.5,
+            "longitude": -122.0,
+            "other_at_max_inches": 0.8877512413685716,
+            "mean_inches": 0.05695873108595631,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          },
+          "ann": {
+            "max_inches": 1.240092975886788,
+            "max_mm": 31.498361587524414,
+            "latitude": 30.0,
+            "longitude": -85.5,
+            "other_at_max_inches": 1.3751968624084954,
+            "mean_inches": 0.04978492485163634,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          }
+        },
+        "southwest_texas": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_12h_f36_f48_southwest_texas_aa10c85c9a39.png",
+          "sha256": "1e34d747adf64e548451efe68fbd73d38504be09eb56521f89a662453f1fcce8",
+          "raw": {
+            "max_inches": 1.5917322954793616,
+            "max_mm": 40.43000030517578,
+            "latitude": 31.0,
+            "longitude": -94.75,
+            "other_at_max_inches": 0.21847980228934702,
+            "mean_inches": 0.017894491985356777,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          },
+          "ann": {
+            "max_inches": 0.384540107306533,
+            "max_mm": 9.767318725585938,
+            "latitude": 29.75,
+            "longitude": -93.0,
+            "other_at_max_inches": 0.39251973309854826,
+            "mean_inches": 0.016694143126952207,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          }
+        }
+      }
+    },
+    {
+      "id": "24h_f00_f24",
+      "duration_hours": 24,
+      "window": "f00_f24",
+      "valid_start": "2026-12-12T00:00:00Z",
+      "valid_end": "2026-12-13T00:00:00Z",
+      "source_sha256": "e30652a086f9d51b85d296eef8ac860157ad558c1a3415f9dc5809c055cae0e7",
+      "fingerprint": "aa701601c157f426e29e088d5f7084282ed782aed28467951f3aabd806ac954a",
+      "regions": {
+        "conus": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_24h_f00_f24_conus_aa701601c157.png",
+          "sha256": "fcbad34618e26c0b4d5c3a1c92a6a6873f463cf8bbf46b62973f341435372b25",
+          "raw": {
+            "max_inches": 3.5763778085783713,
+            "max_mm": 90.83999633789062,
+            "latitude": 30.0,
+            "longitude": -92.5,
+            "other_at_max_inches": 1.1842102891816868,
+            "mean_inches": 0.026504091864594043,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          },
+          "ann": {
+            "max_inches": 1.1958069688691868,
+            "max_mm": 30.373497009277344,
+            "latitude": 30.5,
+            "longitude": -92.5,
+            "other_at_max_inches": 0.531496062992126,
+            "mean_inches": 0.02186162989115533,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          }
+        },
+        "southwest_texas": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_24h_f00_f24_southwest_texas_aa701601c157.png",
+          "sha256": "7f612bc9f4577a1925b03a7adcd9bc2a8700a13411afea25a026b15a1d56eb5d",
+          "raw": {
+            "max_inches": 2.655511690875677,
+            "max_mm": 67.44999694824219,
+            "latitude": 30.0,
+            "longitude": -93.0,
+            "other_at_max_inches": 0.9688869236022469,
+            "mean_inches": 0.01102303154504815,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          },
+          "ann": {
+            "max_inches": 0.9688869236022469,
+            "max_mm": 24.60972785949707,
+            "latitude": 30.0,
+            "longitude": -93.0,
+            "other_at_max_inches": 2.655511690875677,
+            "mean_inches": 0.011969767872428476,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          }
+        }
+      }
+    },
+    {
+      "id": "24h_f06_f30",
+      "duration_hours": 24,
+      "window": "f06_f30",
+      "valid_start": "2026-12-12T06:00:00Z",
+      "valid_end": "2026-12-13T06:00:00Z",
+      "source_sha256": "e71dad734f5f1954d733254b23cd028183aaf608ee2f96fff0654c4129184ee7",
+      "fingerprint": "9a3a965d20354183d92738d6396cd8614084a54b78fff6b8babe6b7b4fb4e081",
+      "regions": {
+        "conus": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_24h_f06_f30_conus_9a3a965d2035.png",
+          "sha256": "c8cc1beb716d8c63318adf1376113c33ebc0a20d80289a056fbb5708492c8550",
+          "raw": {
+            "max_inches": 6.5496063232421875,
+            "max_mm": 166.36000061035156,
+            "latitude": 29.75,
+            "longitude": -91.25,
+            "other_at_max_inches": 2.6243290938730315,
+            "mean_inches": 0.04464724782912657,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          },
+          "ann": {
+            "max_inches": 2.6243290938730315,
+            "max_mm": 66.657958984375,
+            "latitude": 29.75,
+            "longitude": -91.25,
+            "other_at_max_inches": 6.5496063232421875,
+            "mean_inches": 0.03818700990783196,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          }
+        },
+        "southwest_texas": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_24h_f06_f30_southwest_texas_9a3a965d2035.png",
+          "sha256": "303c9106ce1dbba0a92a302557c6ff3d7edfc365ae45c2f20683f21e751bbeef",
+          "raw": {
+            "max_inches": 2.900787413589598,
+            "max_mm": 73.68000030517578,
+            "latitude": 30.0,
+            "longitude": -93.0,
+            "other_at_max_inches": 1.34019386111282,
+            "mean_inches": 0.012314060841939353,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          },
+          "ann": {
+            "max_inches": 1.4350024546225242,
+            "max_mm": 36.44906234741211,
+            "latitude": 29.75,
+            "longitude": -93.0,
+            "other_at_max_inches": 1.6755906052476779,
+            "mean_inches": 0.014031271043188848,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          }
+        }
+      }
+    },
+    {
+      "id": "24h_f12_f36",
+      "duration_hours": 24,
+      "window": "f12_f36",
+      "valid_start": "2026-12-12T12:00:00Z",
+      "valid_end": "2026-12-13T12:00:00Z",
+      "source_sha256": "7d886daee0fd8b2bb2467131e3651ccac17dbd8c24de856f6a141df594afb59d",
+      "fingerprint": "dc9122cd4331e5c314eada428db96335540fc0bdec8b95357b1edc82fcb36ed7",
+      "regions": {
+        "conus": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_24h_f12_f36_conus_dc9122cd4331.png",
+          "sha256": "cc899cf46bef8d44e63a0dc895607aed65999cb84a7b4dfee65257af0560cdf5",
+          "raw": {
+            "max_inches": 6.5786617008719865,
+            "max_mm": 167.09800720214844,
+            "latitude": 29.75,
+            "longitude": -91.25,
+            "other_at_max_inches": 2.67857679231899,
+            "mean_inches": 0.06126298785715654,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          },
+          "ann": {
+            "max_inches": 2.8125967190960264,
+            "max_mm": 71.43995666503906,
+            "latitude": 29.5,
+            "longitude": -89.75,
+            "other_at_max_inches": 5.696456789031743,
+            "mean_inches": 0.05539491085257901,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          }
+        },
+        "southwest_texas": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_24h_f12_f36_southwest_texas_dc9122cd4331.png",
+          "sha256": "eed86ca547b41e0dbed517c10543b061252d0cbd275d8246bc748427c6d20e4e",
+          "raw": {
+            "max_inches": 3.0375196802334523,
+            "max_mm": 77.15299987792969,
+            "latitude": 30.0,
+            "longitude": -93.0,
+            "other_at_max_inches": 1.4299349146565115,
+            "mean_inches": 0.015579663587627725,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          },
+          "ann": {
+            "max_inches": 1.5919671847125678,
+            "max_mm": 40.43596649169922,
+            "latitude": 29.75,
+            "longitude": -93.0,
+            "other_at_max_inches": 1.8153150062861405,
+            "mean_inches": 0.017342280154155055,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          }
+        }
+      }
+    },
+    {
+      "id": "24h_f18_f42",
+      "duration_hours": 24,
+      "window": "f18_f42",
+      "valid_start": "2026-12-12T18:00:00Z",
+      "valid_end": "2026-12-13T18:00:00Z",
+      "source_sha256": "d78c764e855213e2985300c1c42567bfb5bd1b91e462762b35fef981e65fea65",
+      "fingerprint": "54e69e990fe12b35c8c560174840a65f4916c57ca1a0ea8a813a7892e55ead63",
+      "regions": {
+        "conus": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_24h_f18_f42_conus_54e69e990fe1.png",
+          "sha256": "a2a3925a14c402f62423194352ae5eae5edc71022ba6bb63292fddf303b3030c",
+          "raw": {
+            "max_inches": 6.247795285202387,
+            "max_mm": 158.69400024414062,
+            "latitude": 29.75,
+            "longitude": -91.25,
+            "other_at_max_inches": 2.5743712778166525,
+            "mean_inches": 0.08152620686311961,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          },
+          "ann": {
+            "max_inches": 2.7750255554679812,
+            "max_mm": 70.48564910888672,
+            "latitude": 29.5,
+            "longitude": -89.75,
+            "other_at_max_inches": 5.68488173597441,
+            "mean_inches": 0.0714244380537354,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          }
+        },
+        "southwest_texas": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_24h_f18_f42_southwest_texas_54e69e990fe1.png",
+          "sha256": "4ab9cbda74c20ecdda8b800e50f628336a070a1342211d4b4814fb9627230992",
+          "raw": {
+            "max_inches": 2.603858286940207,
+            "max_mm": 66.13800048828125,
+            "latitude": 30.0,
+            "longitude": -93.0,
+            "other_at_max_inches": 1.4634746641624632,
+            "mean_inches": 0.018591828975933606,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          },
+          "ann": {
+            "max_inches": 1.6876076525590553,
+            "max_mm": 42.865234375,
+            "latitude": 29.75,
+            "longitude": -93.0,
+            "other_at_max_inches": 2.126889716921829,
+            "mean_inches": 0.01771967467218783,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          }
+        }
+      }
+    },
+    {
+      "id": "24h_f24_f48",
+      "duration_hours": 24,
+      "window": "f24_f48",
+      "valid_start": "2026-12-13T00:00:00Z",
+      "valid_end": "2026-12-14T00:00:00Z",
+      "source_sha256": "b1ef69dda058958f973d4f4ea75d61a0798d167fc5dc9f4c0e98e4d7e11740b6",
+      "fingerprint": "ec8b1542fed7cea99f74c8e739bb58b0a6981b9f6c15bafbcba808e9cfab2ec0",
+      "regions": {
+        "conus": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_24h_f24_f48_conus_ec8b1542fed7.png",
+          "sha256": "486d9a899a74913010eafb3b5c40ea28aa0e0e7ab13cff7a44e5f02176785c18",
+          "raw": {
+            "max_inches": 5.73897654615988,
+            "max_mm": 145.77000427246094,
+            "latitude": 29.5,
+            "longitude": -89.75,
+            "other_at_max_inches": 2.7342905960683748,
+            "mean_inches": 0.10069354371648088,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          },
+          "ann": {
+            "max_inches": 2.79864814337783,
+            "max_mm": 71.08566284179688,
+            "latitude": 29.25,
+            "longitude": -90.25,
+            "other_at_max_inches": 3.000787149264118,
+            "mean_inches": 0.08722955316345647,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 13318
+          }
+        },
+        "southwest_texas": {
+          "path": "products/forecast-comparison/2026121200/raw_expected_24h_f24_f48_southwest_texas_ec8b1542fed7.png",
+          "sha256": "6877c649ff163aa456dd3caaab965e032d5382ea178f3721b0de7aebd3907a07",
+          "raw": {
+            "max_inches": 1.5976378673643579,
+            "max_mm": 40.58000183105469,
+            "latitude": 31.0,
+            "longitude": -94.75,
+            "other_at_max_inches": 0.2768864594106599,
+            "mean_inches": 0.02511218248724994,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          },
+          "ann": {
+            "max_inches": 1.1845650259904037,
+            "max_mm": 30.087951660156254,
+            "latitude": 29.75,
+            "longitude": -93.0,
+            "other_at_max_inches": 1.3476379274383306,
+            "mean_inches": 0.02421200187057037,
+            "points_ge_7_inches": 0,
+            "points_ge_10_inches": 0,
+            "common_points": 3334
+          }
+        }
+      }
+    }
+  ]
+}
