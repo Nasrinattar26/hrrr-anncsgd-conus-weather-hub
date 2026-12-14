@@ -1,0 +1,63 @@
+{
+  "status": "SUCCESS",
+  "initialization": "2026121412",
+  "product_family": "hrrr_anncsgd_wpc_ero_comparison",
+  "product_count": 2,
+  "standard_map_count_unchanged": 145,
+  "created_utc": "2026-12-14T14:09:21.462314+00:00",
+  "products": [
+    {
+      "duration_hours": 24,
+      "window": "f00_f24",
+      "start_fhr": 0,
+      "end_fhr": 24,
+      "variable": "wpc_ero_comparison_day1",
+      "label": "WPC ERO Comparison \u2014 Day 1",
+      "units": "comparison",
+      "kind": "image",
+      "path": "products/ero/2026121412/24h/f00_f24/hrrr_anncsgd_wpc_ero_2026121412_24h_f00_f24_day1_conus.png",
+      "metadata_path": "products/ero/2026121412/24h/f00_f24/hrrr_anncsgd_wpc_ero_2026121412_24h_f00_f24_day1_conus.json",
+      "size_bytes": 1034518,
+      "ero_day": 1,
+      "ero_temporal_coverage": "full",
+      "sha256": "4327d1bf69ac5f25ec0fa8bffaea21d0e339602d889ac5096f3e2d9701b16dba",
+      "wpc_ero_source_url": "https://www.wpc.ncep.noaa.gov/exper/eromap/geojson/Day1_Latest.geojson",
+      "wpc_ero_outlook_status": "RISK_AREAS_ISSUED",
+      "wpc_ero_source_resolution": "WPC_NATIVE_LATEST",
+      "wpc_ero_source_feature_count": 4,
+      "wpc_ero_valid_start_actual_utc": "2026-12-14T12:00:00Z",
+      "wpc_ero_valid_end_actual_utc": "2026-12-15T12:00:00Z",
+      "ero_categories": [
+        "MARGINAL",
+        "SLIGHT",
+        "MODERATE"
+      ]
+    },
+    {
+      "duration_hours": 24,
+      "window": "f24_f48",
+      "start_fhr": 24,
+      "end_fhr": 48,
+      "variable": "wpc_ero_comparison_day2",
+      "label": "WPC ERO Comparison \u2014 Day 2",
+      "units": "comparison",
+      "kind": "image",
+      "path": "products/ero/2026121412/24h/f24_f48/hrrr_anncsgd_wpc_ero_2026121412_24h_f24_f48_day2_conus.png",
+      "metadata_path": "products/ero/2026121412/24h/f24_f48/hrrr_anncsgd_wpc_ero_2026121412_24h_f24_f48_day2_conus.json",
+      "size_bytes": 1000429,
+      "ero_day": 2,
+      "ero_temporal_coverage": "full",
+      "sha256": "e3284836b35e321d8a20ae04db5b837d45b880151d78ef1eb706e1a608be2f1c",
+      "wpc_ero_source_url": "https://www.wpc.ncep.noaa.gov/exper/eromap/geojson/Day2_Latest.geojson",
+      "wpc_ero_outlook_status": "RISK_AREAS_ISSUED",
+      "wpc_ero_source_resolution": "WPC_NATIVE_LATEST",
+      "wpc_ero_source_feature_count": 2,
+      "wpc_ero_valid_start_actual_utc": "2026-12-15T12:00:00Z",
+      "wpc_ero_valid_end_actual_utc": "2026-12-16T12:00:00Z",
+      "ero_categories": [
+        "MARGINAL",
+        "SLIGHT"
+      ]
+    }
+  ]
+}
