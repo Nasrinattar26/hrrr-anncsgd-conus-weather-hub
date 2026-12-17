@@ -1,16 +1,16 @@
 {
   "runs": [
     {
+      "init": "2026121712",
+      "path": "data/forecast-comparison/raw/2026121712.json"
+    },
+    {
       "init": "2026121706",
       "path": "data/forecast-comparison/raw/2026121706.json"
     },
     {
       "init": "2026121700",
       "path": "data/forecast-comparison/raw/2026121700.json"
-    },
-    {
-      "init": "2026121618",
-      "path": "data/forecast-comparison/raw/2026121618.json"
     }
   ]
 }
