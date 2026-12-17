@@ -1,8 +1,8 @@
 window.HRRR_MAP_CATALOG = {
   "display_amount_units": "inches",
   "title": "HRRR ANN-CSGD CONUS Forecast Maps",
-  "init": "2026121712",
-  "created_utc": "2026-12-17 14:08 UTC",
+  "init": "2026121718",
+  "created_utc": "2026-12-17 20:18 UTC",
   "n_files": 145,
   "durations": {
     "6h": {
@@ -60,8 +60,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Expected precipitation",
               "units": "inches",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f00_f06/expected_precip_mm.png",
-              "size_bytes": 400228
+              "path": "products/maps/2026121718/6h/f00_f06/expected_precip_mm.png",
+              "size_bytes": 400526
             },
             {
               "duration_hours": 6,
@@ -72,8 +72,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.25 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f00_f06/prob_gt_0p25inch_percent.png",
-              "size_bytes": 422394
+              "path": "products/maps/2026121718/6h/f00_f06/prob_gt_0p25inch_percent.png",
+              "size_bytes": 421797
             },
             {
               "duration_hours": 6,
@@ -84,8 +84,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.5 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f00_f06/prob_gt_0p5inch_percent.png",
-              "size_bytes": 414869
+              "path": "products/maps/2026121718/6h/f00_f06/prob_gt_0p5inch_percent.png",
+              "size_bytes": 415741
             },
             {
               "duration_hours": 6,
@@ -96,8 +96,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 1 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f00_f06/prob_gt_1inch_percent.png",
-              "size_bytes": 412745
+              "path": "products/maps/2026121718/6h/f00_f06/prob_gt_1inch_percent.png",
+              "size_bytes": 412936
             },
             {
               "duration_hours": 6,
@@ -108,8 +108,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 2 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f00_f06/prob_gt_2inch_percent.png",
-              "size_bytes": 413283
+              "path": "products/maps/2026121718/6h/f00_f06/prob_gt_2inch_percent.png",
+              "size_bytes": 413692
             },
             {
               "duration_hours": 6,
@@ -120,8 +120,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 2-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f00_f06/prob_gt_2yr6h_ari_percent.png",
-              "size_bytes": 414771
+              "path": "products/maps/2026121718/6h/f00_f06/prob_gt_2yr6h_ari_percent.png",
+              "size_bytes": 415181
             },
             {
               "duration_hours": 6,
@@ -132,8 +132,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 5-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f00_f06/prob_gt_5yr6h_ari_percent.png",
-              "size_bytes": 414628
+              "path": "products/maps/2026121718/6h/f00_f06/prob_gt_5yr6h_ari_percent.png",
+              "size_bytes": 414944
             }
           ]
         },
@@ -152,8 +152,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Expected precipitation",
               "units": "inches",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f06_f12/expected_precip_mm.png",
-              "size_bytes": 400121
+              "path": "products/maps/2026121718/6h/f06_f12/expected_precip_mm.png",
+              "size_bytes": 400809
             },
             {
               "duration_hours": 6,
@@ -164,8 +164,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.25 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f06_f12/prob_gt_0p25inch_percent.png",
-              "size_bytes": 422482
+              "path": "products/maps/2026121718/6h/f06_f12/prob_gt_0p25inch_percent.png",
+              "size_bytes": 421931
             },
             {
               "duration_hours": 6,
@@ -176,8 +176,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.5 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f06_f12/prob_gt_0p5inch_percent.png",
-              "size_bytes": 415108
+              "path": "products/maps/2026121718/6h/f06_f12/prob_gt_0p5inch_percent.png",
+              "size_bytes": 417121
             },
             {
               "duration_hours": 6,
@@ -188,8 +188,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 1 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f06_f12/prob_gt_1inch_percent.png",
-              "size_bytes": 412198
+              "path": "products/maps/2026121718/6h/f06_f12/prob_gt_1inch_percent.png",
+              "size_bytes": 414277
             },
             {
               "duration_hours": 6,
@@ -200,8 +200,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 2 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f06_f12/prob_gt_2inch_percent.png",
-              "size_bytes": 412529
+              "path": "products/maps/2026121718/6h/f06_f12/prob_gt_2inch_percent.png",
+              "size_bytes": 413148
             },
             {
               "duration_hours": 6,
@@ -212,8 +212,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 2-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f06_f12/prob_gt_2yr6h_ari_percent.png",
-              "size_bytes": 414027
+              "path": "products/maps/2026121718/6h/f06_f12/prob_gt_2yr6h_ari_percent.png",
+              "size_bytes": 415422
             },
             {
               "duration_hours": 6,
@@ -224,8 +224,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 5-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f06_f12/prob_gt_5yr6h_ari_percent.png",
-              "size_bytes": 413809
+              "path": "products/maps/2026121718/6h/f06_f12/prob_gt_5yr6h_ari_percent.png",
+              "size_bytes": 414602
             }
           ]
         },
@@ -244,8 +244,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Expected precipitation",
               "units": "inches",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f12_f18/expected_precip_mm.png",
-              "size_bytes": 400944
+              "path": "products/maps/2026121718/6h/f12_f18/expected_precip_mm.png",
+              "size_bytes": 401967
             },
             {
               "duration_hours": 6,
@@ -256,8 +256,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.25 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f12_f18/prob_gt_0p25inch_percent.png",
-              "size_bytes": 423276
+              "path": "products/maps/2026121718/6h/f12_f18/prob_gt_0p25inch_percent.png",
+              "size_bytes": 425007
             },
             {
               "duration_hours": 6,
@@ -268,8 +268,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.5 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f12_f18/prob_gt_0p5inch_percent.png",
-              "size_bytes": 417770
+              "path": "products/maps/2026121718/6h/f12_f18/prob_gt_0p5inch_percent.png",
+              "size_bytes": 420222
             },
             {
               "duration_hours": 6,
@@ -280,8 +280,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 1 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f12_f18/prob_gt_1inch_percent.png",
-              "size_bytes": 414456
+              "path": "products/maps/2026121718/6h/f12_f18/prob_gt_1inch_percent.png",
+              "size_bytes": 414885
             },
             {
               "duration_hours": 6,
@@ -292,8 +292,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 2 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f12_f18/prob_gt_2inch_percent.png",
-              "size_bytes": 413320
+              "path": "products/maps/2026121718/6h/f12_f18/prob_gt_2inch_percent.png",
+              "size_bytes": 412952
             },
             {
               "duration_hours": 6,
@@ -304,8 +304,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 2-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f12_f18/prob_gt_2yr6h_ari_percent.png",
-              "size_bytes": 415927
+              "path": "products/maps/2026121718/6h/f12_f18/prob_gt_2yr6h_ari_percent.png",
+              "size_bytes": 416099
             },
             {
               "duration_hours": 6,
@@ -316,8 +316,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 5-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f12_f18/prob_gt_5yr6h_ari_percent.png",
-              "size_bytes": 414567
+              "path": "products/maps/2026121718/6h/f12_f18/prob_gt_5yr6h_ari_percent.png",
+              "size_bytes": 414946
             }
           ]
         },
@@ -336,8 +336,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Expected precipitation",
               "units": "inches",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f18_f24/expected_precip_mm.png",
-              "size_bytes": 402659
+              "path": "products/maps/2026121718/6h/f18_f24/expected_precip_mm.png",
+              "size_bytes": 401127
             },
             {
               "duration_hours": 6,
@@ -348,8 +348,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.25 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f18_f24/prob_gt_0p25inch_percent.png",
-              "size_bytes": 426609
+              "path": "products/maps/2026121718/6h/f18_f24/prob_gt_0p25inch_percent.png",
+              "size_bytes": 427840
             },
             {
               "duration_hours": 6,
@@ -360,8 +360,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.5 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f18_f24/prob_gt_0p5inch_percent.png",
-              "size_bytes": 420935
+              "path": "products/maps/2026121718/6h/f18_f24/prob_gt_0p5inch_percent.png",
+              "size_bytes": 420444
             },
             {
               "duration_hours": 6,
@@ -372,8 +372,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 1 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f18_f24/prob_gt_1inch_percent.png",
-              "size_bytes": 415126
+              "path": "products/maps/2026121718/6h/f18_f24/prob_gt_1inch_percent.png",
+              "size_bytes": 413952
             },
             {
               "duration_hours": 6,
@@ -384,8 +384,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 2 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f18_f24/prob_gt_2inch_percent.png",
-              "size_bytes": 413076
+              "path": "products/maps/2026121718/6h/f18_f24/prob_gt_2inch_percent.png",
+              "size_bytes": 413323
             },
             {
               "duration_hours": 6,
@@ -396,8 +396,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 2-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f18_f24/prob_gt_2yr6h_ari_percent.png",
-              "size_bytes": 416210
+              "path": "products/maps/2026121718/6h/f18_f24/prob_gt_2yr6h_ari_percent.png",
+              "size_bytes": 415596
             },
             {
               "duration_hours": 6,
@@ -408,8 +408,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 5-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f18_f24/prob_gt_5yr6h_ari_percent.png",
-              "size_bytes": 415100
+              "path": "products/maps/2026121718/6h/f18_f24/prob_gt_5yr6h_ari_percent.png",
+              "size_bytes": 414775
             }
           ]
         },
@@ -428,8 +428,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Expected precipitation",
               "units": "inches",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f24_f30/expected_precip_mm.png",
-              "size_bytes": 401844
+              "path": "products/maps/2026121718/6h/f24_f30/expected_precip_mm.png",
+              "size_bytes": 402072
             },
             {
               "duration_hours": 6,
@@ -440,8 +440,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.25 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f24_f30/prob_gt_0p25inch_percent.png",
-              "size_bytes": 429026
+              "path": "products/maps/2026121718/6h/f24_f30/prob_gt_0p25inch_percent.png",
+              "size_bytes": 426708
             },
             {
               "duration_hours": 6,
@@ -452,8 +452,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.5 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f24_f30/prob_gt_0p5inch_percent.png",
-              "size_bytes": 420985
+              "path": "products/maps/2026121718/6h/f24_f30/prob_gt_0p5inch_percent.png",
+              "size_bytes": 420349
             },
             {
               "duration_hours": 6,
@@ -464,8 +464,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 1 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f24_f30/prob_gt_1inch_percent.png",
-              "size_bytes": 413745
+              "path": "products/maps/2026121718/6h/f24_f30/prob_gt_1inch_percent.png",
+              "size_bytes": 413127
             },
             {
               "duration_hours": 6,
@@ -476,8 +476,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 2 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f24_f30/prob_gt_2inch_percent.png",
-              "size_bytes": 412878
+              "path": "products/maps/2026121718/6h/f24_f30/prob_gt_2inch_percent.png",
+              "size_bytes": 413007
             },
             {
               "duration_hours": 6,
@@ -488,8 +488,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 2-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f24_f30/prob_gt_2yr6h_ari_percent.png",
-              "size_bytes": 415455
+              "path": "products/maps/2026121718/6h/f24_f30/prob_gt_2yr6h_ari_percent.png",
+              "size_bytes": 415316
             },
             {
               "duration_hours": 6,
@@ -500,8 +500,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 5-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f24_f30/prob_gt_5yr6h_ari_percent.png",
-              "size_bytes": 414509
+              "path": "products/maps/2026121718/6h/f24_f30/prob_gt_5yr6h_ari_percent.png",
+              "size_bytes": 414652
             }
           ]
         },
@@ -520,8 +520,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Expected precipitation",
               "units": "inches",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f30_f36/expected_precip_mm.png",
-              "size_bytes": 402677
+              "path": "products/maps/2026121718/6h/f30_f36/expected_precip_mm.png",
+              "size_bytes": 401661
             },
             {
               "duration_hours": 6,
@@ -532,8 +532,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.25 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f30_f36/prob_gt_0p25inch_percent.png",
-              "size_bytes": 428475
+              "path": "products/maps/2026121718/6h/f30_f36/prob_gt_0p25inch_percent.png",
+              "size_bytes": 429108
             },
             {
               "duration_hours": 6,
@@ -544,8 +544,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.5 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f30_f36/prob_gt_0p5inch_percent.png",
-              "size_bytes": 421611
+              "path": "products/maps/2026121718/6h/f30_f36/prob_gt_0p5inch_percent.png",
+              "size_bytes": 420600
             },
             {
               "duration_hours": 6,
@@ -556,8 +556,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 1 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f30_f36/prob_gt_1inch_percent.png",
-              "size_bytes": 413360
+              "path": "products/maps/2026121718/6h/f30_f36/prob_gt_1inch_percent.png",
+              "size_bytes": 414171
             },
             {
               "duration_hours": 6,
@@ -568,8 +568,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 2 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f30_f36/prob_gt_2inch_percent.png",
-              "size_bytes": 413296
+              "path": "products/maps/2026121718/6h/f30_f36/prob_gt_2inch_percent.png",
+              "size_bytes": 413732
             },
             {
               "duration_hours": 6,
@@ -580,8 +580,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 2-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f30_f36/prob_gt_2yr6h_ari_percent.png",
-              "size_bytes": 415730
+              "path": "products/maps/2026121718/6h/f30_f36/prob_gt_2yr6h_ari_percent.png",
+              "size_bytes": 415741
             },
             {
               "duration_hours": 6,
@@ -592,8 +592,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 5-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f30_f36/prob_gt_5yr6h_ari_percent.png",
-              "size_bytes": 414897
+              "path": "products/maps/2026121718/6h/f30_f36/prob_gt_5yr6h_ari_percent.png",
+              "size_bytes": 415331
             }
           ]
         },
@@ -612,8 +612,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Expected precipitation",
               "units": "inches",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f36_f42/expected_precip_mm.png",
-              "size_bytes": 401925
+              "path": "products/maps/2026121718/6h/f36_f42/expected_precip_mm.png",
+              "size_bytes": 402955
             },
             {
               "duration_hours": 6,
@@ -624,8 +624,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.25 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f36_f42/prob_gt_0p25inch_percent.png",
-              "size_bytes": 429969
+              "path": "products/maps/2026121718/6h/f36_f42/prob_gt_0p25inch_percent.png",
+              "size_bytes": 431591
             },
             {
               "duration_hours": 6,
@@ -636,8 +636,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.5 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f36_f42/prob_gt_0p5inch_percent.png",
-              "size_bytes": 421787
+              "path": "products/maps/2026121718/6h/f36_f42/prob_gt_0p5inch_percent.png",
+              "size_bytes": 422232
             },
             {
               "duration_hours": 6,
@@ -648,8 +648,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 1 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f36_f42/prob_gt_1inch_percent.png",
-              "size_bytes": 414704
+              "path": "products/maps/2026121718/6h/f36_f42/prob_gt_1inch_percent.png",
+              "size_bytes": 414472
             },
             {
               "duration_hours": 6,
@@ -660,8 +660,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 2 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f36_f42/prob_gt_2inch_percent.png",
-              "size_bytes": 413179
+              "path": "products/maps/2026121718/6h/f36_f42/prob_gt_2inch_percent.png",
+              "size_bytes": 412932
             },
             {
               "duration_hours": 6,
@@ -672,8 +672,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 2-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f36_f42/prob_gt_2yr6h_ari_percent.png",
-              "size_bytes": 416157
+              "path": "products/maps/2026121718/6h/f36_f42/prob_gt_2yr6h_ari_percent.png",
+              "size_bytes": 416466
             },
             {
               "duration_hours": 6,
@@ -684,8 +684,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 5-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f36_f42/prob_gt_5yr6h_ari_percent.png",
-              "size_bytes": 414784
+              "path": "products/maps/2026121718/6h/f36_f42/prob_gt_5yr6h_ari_percent.png",
+              "size_bytes": 415083
             }
           ]
         },
@@ -704,8 +704,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Expected precipitation",
               "units": "inches",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f42_f48/expected_precip_mm.png",
-              "size_bytes": 402738
+              "path": "products/maps/2026121718/6h/f42_f48/expected_precip_mm.png",
+              "size_bytes": 402840
             },
             {
               "duration_hours": 6,
@@ -716,8 +716,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.25 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f42_f48/prob_gt_0p25inch_percent.png",
-              "size_bytes": 431302
+              "path": "products/maps/2026121718/6h/f42_f48/prob_gt_0p25inch_percent.png",
+              "size_bytes": 432239
             },
             {
               "duration_hours": 6,
@@ -728,8 +728,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.5 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f42_f48/prob_gt_0p5inch_percent.png",
-              "size_bytes": 423965
+              "path": "products/maps/2026121718/6h/f42_f48/prob_gt_0p5inch_percent.png",
+              "size_bytes": 424522
             },
             {
               "duration_hours": 6,
@@ -740,8 +740,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 1 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f42_f48/prob_gt_1inch_percent.png",
-              "size_bytes": 415181
+              "path": "products/maps/2026121718/6h/f42_f48/prob_gt_1inch_percent.png",
+              "size_bytes": 415160
             },
             {
               "duration_hours": 6,
@@ -752,8 +752,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 2 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f42_f48/prob_gt_2inch_percent.png",
-              "size_bytes": 412867
+              "path": "products/maps/2026121718/6h/f42_f48/prob_gt_2inch_percent.png",
+              "size_bytes": 413188
             },
             {
               "duration_hours": 6,
@@ -764,8 +764,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 2-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f42_f48/prob_gt_2yr6h_ari_percent.png",
-              "size_bytes": 417285
+              "path": "products/maps/2026121718/6h/f42_f48/prob_gt_2yr6h_ari_percent.png",
+              "size_bytes": 417666
             },
             {
               "duration_hours": 6,
@@ -776,8 +776,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 5-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/6h/f42_f48/prob_gt_5yr6h_ari_percent.png",
-              "size_bytes": 415186
+              "path": "products/maps/2026121718/6h/f42_f48/prob_gt_5yr6h_ari_percent.png",
+              "size_bytes": 415727
             }
           ]
         }
@@ -838,8 +838,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Expected precipitation",
               "units": "inches",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f00_f12/expected_precip_mm.png",
-              "size_bytes": 403395
+              "path": "products/maps/2026121718/12h/f00_f12/expected_precip_mm.png",
+              "size_bytes": 403334
             },
             {
               "duration_hours": 12,
@@ -850,8 +850,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.5 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f00_f12/prob_gt_0p5inch_percent.png",
-              "size_bytes": 418912
+              "path": "products/maps/2026121718/12h/f00_f12/prob_gt_0p5inch_percent.png",
+              "size_bytes": 418591
             },
             {
               "duration_hours": 12,
@@ -862,8 +862,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 1 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f00_f12/prob_gt_1inch_percent.png",
-              "size_bytes": 412991
+              "path": "products/maps/2026121718/12h/f00_f12/prob_gt_1inch_percent.png",
+              "size_bytes": 415577
             },
             {
               "duration_hours": 12,
@@ -874,8 +874,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 2 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f00_f12/prob_gt_2inch_percent.png",
-              "size_bytes": 412984
+              "path": "products/maps/2026121718/12h/f00_f12/prob_gt_2inch_percent.png",
+              "size_bytes": 414512
             },
             {
               "duration_hours": 12,
@@ -886,8 +886,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 3 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f00_f12/prob_gt_3inch_percent.png",
-              "size_bytes": 412799
+              "path": "products/maps/2026121718/12h/f00_f12/prob_gt_3inch_percent.png",
+              "size_bytes": 413584
             },
             {
               "duration_hours": 12,
@@ -898,8 +898,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 2-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f00_f12/prob_gt_2yr12h_ari_percent.png",
-              "size_bytes": 413771
+              "path": "products/maps/2026121718/12h/f00_f12/prob_gt_2yr12h_ari_percent.png",
+              "size_bytes": 415201
             },
             {
               "duration_hours": 12,
@@ -910,8 +910,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 5-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f00_f12/prob_gt_5yr12h_ari_percent.png",
-              "size_bytes": 413848
+              "path": "products/maps/2026121718/12h/f00_f12/prob_gt_5yr12h_ari_percent.png",
+              "size_bytes": 414800
             }
           ]
         },
@@ -930,8 +930,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Expected precipitation",
               "units": "inches",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f06_f18/expected_precip_mm.png",
-              "size_bytes": 404707
+              "path": "products/maps/2026121718/12h/f06_f18/expected_precip_mm.png",
+              "size_bytes": 404445
             },
             {
               "duration_hours": 12,
@@ -942,8 +942,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.5 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f06_f18/prob_gt_0p5inch_percent.png",
-              "size_bytes": 420039
+              "path": "products/maps/2026121718/12h/f06_f18/prob_gt_0p5inch_percent.png",
+              "size_bytes": 421297
             },
             {
               "duration_hours": 12,
@@ -954,8 +954,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 1 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f06_f18/prob_gt_1inch_percent.png",
-              "size_bytes": 415741
+              "path": "products/maps/2026121718/12h/f06_f18/prob_gt_1inch_percent.png",
+              "size_bytes": 417686
             },
             {
               "duration_hours": 12,
@@ -966,8 +966,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 2 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f06_f18/prob_gt_2inch_percent.png",
-              "size_bytes": 414532
+              "path": "products/maps/2026121718/12h/f06_f18/prob_gt_2inch_percent.png",
+              "size_bytes": 415581
             },
             {
               "duration_hours": 12,
@@ -978,8 +978,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 3 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f06_f18/prob_gt_3inch_percent.png",
-              "size_bytes": 413422
+              "path": "products/maps/2026121718/12h/f06_f18/prob_gt_3inch_percent.png",
+              "size_bytes": 413318
             },
             {
               "duration_hours": 12,
@@ -990,8 +990,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 2-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f06_f18/prob_gt_2yr12h_ari_percent.png",
-              "size_bytes": 415117
+              "path": "products/maps/2026121718/12h/f06_f18/prob_gt_2yr12h_ari_percent.png",
+              "size_bytes": 416430
             },
             {
               "duration_hours": 12,
@@ -1002,8 +1002,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 5-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f06_f18/prob_gt_5yr12h_ari_percent.png",
-              "size_bytes": 414702
+              "path": "products/maps/2026121718/12h/f06_f18/prob_gt_5yr12h_ari_percent.png",
+              "size_bytes": 415563
             }
           ]
         },
@@ -1022,8 +1022,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Expected precipitation",
               "units": "inches",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f12_f24/expected_precip_mm.png",
-              "size_bytes": 405222
+              "path": "products/maps/2026121718/12h/f12_f24/expected_precip_mm.png",
+              "size_bytes": 404599
             },
             {
               "duration_hours": 12,
@@ -1034,8 +1034,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.5 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f12_f24/prob_gt_0p5inch_percent.png",
-              "size_bytes": 421887
+              "path": "products/maps/2026121718/12h/f12_f24/prob_gt_0p5inch_percent.png",
+              "size_bytes": 425950
             },
             {
               "duration_hours": 12,
@@ -1046,8 +1046,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 1 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f12_f24/prob_gt_1inch_percent.png",
-              "size_bytes": 417744
+              "path": "products/maps/2026121718/12h/f12_f24/prob_gt_1inch_percent.png",
+              "size_bytes": 418555
             },
             {
               "duration_hours": 12,
@@ -1058,8 +1058,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 2 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f12_f24/prob_gt_2inch_percent.png",
-              "size_bytes": 415207
+              "path": "products/maps/2026121718/12h/f12_f24/prob_gt_2inch_percent.png",
+              "size_bytes": 414429
             },
             {
               "duration_hours": 12,
@@ -1070,8 +1070,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 3 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f12_f24/prob_gt_3inch_percent.png",
-              "size_bytes": 412824
+              "path": "products/maps/2026121718/12h/f12_f24/prob_gt_3inch_percent.png",
+              "size_bytes": 413082
             },
             {
               "duration_hours": 12,
@@ -1082,8 +1082,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 2-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f12_f24/prob_gt_2yr12h_ari_percent.png",
-              "size_bytes": 416020
+              "path": "products/maps/2026121718/12h/f12_f24/prob_gt_2yr12h_ari_percent.png",
+              "size_bytes": 415944
             },
             {
               "duration_hours": 12,
@@ -1094,8 +1094,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 5-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f12_f24/prob_gt_5yr12h_ari_percent.png",
-              "size_bytes": 415081
+              "path": "products/maps/2026121718/12h/f12_f24/prob_gt_5yr12h_ari_percent.png",
+              "size_bytes": 415109
             }
           ]
         },
@@ -1114,8 +1114,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Expected precipitation",
               "units": "inches",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f18_f30/expected_precip_mm.png",
-              "size_bytes": 405641
+              "path": "products/maps/2026121718/12h/f18_f30/expected_precip_mm.png",
+              "size_bytes": 404793
             },
             {
               "duration_hours": 12,
@@ -1126,8 +1126,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.5 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f18_f30/prob_gt_0p5inch_percent.png",
-              "size_bytes": 426439
+              "path": "products/maps/2026121718/12h/f18_f30/prob_gt_0p5inch_percent.png",
+              "size_bytes": 426175
             },
             {
               "duration_hours": 12,
@@ -1138,8 +1138,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 1 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f18_f30/prob_gt_1inch_percent.png",
-              "size_bytes": 419076
+              "path": "products/maps/2026121718/12h/f18_f30/prob_gt_1inch_percent.png",
+              "size_bytes": 418511
             },
             {
               "duration_hours": 12,
@@ -1150,8 +1150,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 2 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f18_f30/prob_gt_2inch_percent.png",
-              "size_bytes": 414880
+              "path": "products/maps/2026121718/12h/f18_f30/prob_gt_2inch_percent.png",
+              "size_bytes": 413654
             },
             {
               "duration_hours": 12,
@@ -1162,8 +1162,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 3 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f18_f30/prob_gt_3inch_percent.png",
-              "size_bytes": 413257
+              "path": "products/maps/2026121718/12h/f18_f30/prob_gt_3inch_percent.png",
+              "size_bytes": 413240
             },
             {
               "duration_hours": 12,
@@ -1174,8 +1174,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 2-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f18_f30/prob_gt_2yr12h_ari_percent.png",
-              "size_bytes": 416292
+              "path": "products/maps/2026121718/12h/f18_f30/prob_gt_2yr12h_ari_percent.png",
+              "size_bytes": 415604
             },
             {
               "duration_hours": 12,
@@ -1186,8 +1186,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 5-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f18_f30/prob_gt_5yr12h_ari_percent.png",
-              "size_bytes": 415658
+              "path": "products/maps/2026121718/12h/f18_f30/prob_gt_5yr12h_ari_percent.png",
+              "size_bytes": 414779
             }
           ]
         },
@@ -1206,8 +1206,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Expected precipitation",
               "units": "inches",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f24_f36/expected_precip_mm.png",
-              "size_bytes": 405682
+              "path": "products/maps/2026121718/12h/f24_f36/expected_precip_mm.png",
+              "size_bytes": 405810
             },
             {
               "duration_hours": 12,
@@ -1218,8 +1218,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.5 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f24_f36/prob_gt_0p5inch_percent.png",
-              "size_bytes": 426502
+              "path": "products/maps/2026121718/12h/f24_f36/prob_gt_0p5inch_percent.png",
+              "size_bytes": 427269
             },
             {
               "duration_hours": 12,
@@ -1230,8 +1230,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 1 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f24_f36/prob_gt_1inch_percent.png",
-              "size_bytes": 418326
+              "path": "products/maps/2026121718/12h/f24_f36/prob_gt_1inch_percent.png",
+              "size_bytes": 417441
             },
             {
               "duration_hours": 12,
@@ -1242,8 +1242,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 2 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f24_f36/prob_gt_2inch_percent.png",
-              "size_bytes": 413434
+              "path": "products/maps/2026121718/12h/f24_f36/prob_gt_2inch_percent.png",
+              "size_bytes": 413810
             },
             {
               "duration_hours": 12,
@@ -1254,8 +1254,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 3 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f24_f36/prob_gt_3inch_percent.png",
-              "size_bytes": 412827
+              "path": "products/maps/2026121718/12h/f24_f36/prob_gt_3inch_percent.png",
+              "size_bytes": 413475
             },
             {
               "duration_hours": 12,
@@ -1266,8 +1266,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 2-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f24_f36/prob_gt_2yr12h_ari_percent.png",
-              "size_bytes": 415545
+              "path": "products/maps/2026121718/12h/f24_f36/prob_gt_2yr12h_ari_percent.png",
+              "size_bytes": 415511
             },
             {
               "duration_hours": 12,
@@ -1278,8 +1278,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 5-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f24_f36/prob_gt_5yr12h_ari_percent.png",
-              "size_bytes": 414594
+              "path": "products/maps/2026121718/12h/f24_f36/prob_gt_5yr12h_ari_percent.png",
+              "size_bytes": 414836
             }
           ]
         },
@@ -1298,8 +1298,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Expected precipitation",
               "units": "inches",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f30_f42/expected_precip_mm.png",
-              "size_bytes": 406997
+              "path": "products/maps/2026121718/12h/f30_f42/expected_precip_mm.png",
+              "size_bytes": 406600
             },
             {
               "duration_hours": 12,
@@ -1310,8 +1310,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.5 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f30_f42/prob_gt_0p5inch_percent.png",
-              "size_bytes": 427289
+              "path": "products/maps/2026121718/12h/f30_f42/prob_gt_0p5inch_percent.png",
+              "size_bytes": 428030
             },
             {
               "duration_hours": 12,
@@ -1322,8 +1322,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 1 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f30_f42/prob_gt_1inch_percent.png",
-              "size_bytes": 418767
+              "path": "products/maps/2026121718/12h/f30_f42/prob_gt_1inch_percent.png",
+              "size_bytes": 418698
             },
             {
               "duration_hours": 12,
@@ -1334,8 +1334,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 2 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f30_f42/prob_gt_2inch_percent.png",
-              "size_bytes": 414308
+              "path": "products/maps/2026121718/12h/f30_f42/prob_gt_2inch_percent.png",
+              "size_bytes": 414226
             },
             {
               "duration_hours": 12,
@@ -1346,8 +1346,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 3 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f30_f42/prob_gt_3inch_percent.png",
-              "size_bytes": 413590
+              "path": "products/maps/2026121718/12h/f30_f42/prob_gt_3inch_percent.png",
+              "size_bytes": 413413
             },
             {
               "duration_hours": 12,
@@ -1358,8 +1358,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 2-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f30_f42/prob_gt_2yr12h_ari_percent.png",
-              "size_bytes": 416197
+              "path": "products/maps/2026121718/12h/f30_f42/prob_gt_2yr12h_ari_percent.png",
+              "size_bytes": 416075
             },
             {
               "duration_hours": 12,
@@ -1370,8 +1370,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 5-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f30_f42/prob_gt_5yr12h_ari_percent.png",
-              "size_bytes": 415100
+              "path": "products/maps/2026121718/12h/f30_f42/prob_gt_5yr12h_ari_percent.png",
+              "size_bytes": 415151
             }
           ]
         },
@@ -1390,8 +1390,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Expected precipitation",
               "units": "inches",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f36_f48/expected_precip_mm.png",
-              "size_bytes": 407760
+              "path": "products/maps/2026121718/12h/f36_f48/expected_precip_mm.png",
+              "size_bytes": 407362
             },
             {
               "duration_hours": 12,
@@ -1402,8 +1402,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.5 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f36_f48/prob_gt_0p5inch_percent.png",
-              "size_bytes": 428864
+              "path": "products/maps/2026121718/12h/f36_f48/prob_gt_0p5inch_percent.png",
+              "size_bytes": 430368
             },
             {
               "duration_hours": 12,
@@ -1414,8 +1414,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 1 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f36_f48/prob_gt_1inch_percent.png",
-              "size_bytes": 419878
+              "path": "products/maps/2026121718/12h/f36_f48/prob_gt_1inch_percent.png",
+              "size_bytes": 420480
             },
             {
               "duration_hours": 12,
@@ -1426,8 +1426,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 2 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f36_f48/prob_gt_2inch_percent.png",
-              "size_bytes": 414972
+              "path": "products/maps/2026121718/12h/f36_f48/prob_gt_2inch_percent.png",
+              "size_bytes": 415042
             },
             {
               "duration_hours": 12,
@@ -1438,8 +1438,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 3 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f36_f48/prob_gt_3inch_percent.png",
-              "size_bytes": 413477
+              "path": "products/maps/2026121718/12h/f36_f48/prob_gt_3inch_percent.png",
+              "size_bytes": 413710
             },
             {
               "duration_hours": 12,
@@ -1450,8 +1450,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 2-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f36_f48/prob_gt_2yr12h_ari_percent.png",
-              "size_bytes": 416881
+              "path": "products/maps/2026121718/12h/f36_f48/prob_gt_2yr12h_ari_percent.png",
+              "size_bytes": 417490
             },
             {
               "duration_hours": 12,
@@ -1462,8 +1462,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 5-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/12h/f36_f48/prob_gt_5yr12h_ari_percent.png",
-              "size_bytes": 415624
+              "path": "products/maps/2026121718/12h/f36_f48/prob_gt_5yr12h_ari_percent.png",
+              "size_bytes": 416347
             }
           ]
         }
@@ -1529,8 +1529,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Expected precipitation",
               "units": "inches",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f00_f24/expected_precip_mm.png",
-              "size_bytes": 410118
+              "path": "products/maps/2026121718/24h/f00_f24/expected_precip_mm.png",
+              "size_bytes": 408560
             },
             {
               "duration_hours": 24,
@@ -1541,8 +1541,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.5 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f00_f24/prob_gt_0p5inch_percent.png",
-              "size_bytes": 427202
+              "path": "products/maps/2026121718/24h/f00_f24/prob_gt_0p5inch_percent.png",
+              "size_bytes": 426680
             },
             {
               "duration_hours": 24,
@@ -1553,8 +1553,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 1 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f00_f24/prob_gt_1inch_percent.png",
-              "size_bytes": 418961
+              "path": "products/maps/2026121718/24h/f00_f24/prob_gt_1inch_percent.png",
+              "size_bytes": 421017
             },
             {
               "duration_hours": 24,
@@ -1565,8 +1565,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 2 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f00_f24/prob_gt_2inch_percent.png",
-              "size_bytes": 416682
+              "path": "products/maps/2026121718/24h/f00_f24/prob_gt_2inch_percent.png",
+              "size_bytes": 417966
             },
             {
               "duration_hours": 24,
@@ -1577,8 +1577,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 3 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f00_f24/prob_gt_3inch_percent.png",
-              "size_bytes": 414527
+              "path": "products/maps/2026121718/24h/f00_f24/prob_gt_3inch_percent.png",
+              "size_bytes": 415512
             },
             {
               "duration_hours": 24,
@@ -1589,8 +1589,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 5 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f00_f24/prob_gt_5inch_percent.png",
-              "size_bytes": 412877
+              "path": "products/maps/2026121718/24h/f00_f24/prob_gt_5inch_percent.png",
+              "size_bytes": 413331
             },
             {
               "duration_hours": 24,
@@ -1601,8 +1601,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 2-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f00_f24/prob_gt_2yr24h_ari_percent.png",
-              "size_bytes": 414743
+              "path": "products/maps/2026121718/24h/f00_f24/prob_gt_2yr24h_ari_percent.png",
+              "size_bytes": 415693
             },
             {
               "duration_hours": 24,
@@ -1613,23 +1613,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 5-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f00_f24/prob_gt_5yr24h_ari_percent.png",
-              "size_bytes": 414349
-            },
-            {
-              "duration_hours": 24,
-              "window": "f00_f24",
-              "start_fhr": 0,
-              "end_fhr": 24,
-              "variable": "wpc_ero_comparison_day1",
-              "label": "WPC ERO Comparison \u2014 Day 1",
-              "units": "comparison",
-              "kind": "image",
-              "path": "products/ero/2026121712/24h/f00_f24/hrrr_anncsgd_wpc_ero_2026121712_24h_f00_f24_day1_conus.png",
-              "metadata_path": "products/ero/2026121712/24h/f00_f24/hrrr_anncsgd_wpc_ero_2026121712_24h_f00_f24_day1_conus.json",
-              "size_bytes": 978400,
-              "ero_day": 1,
-              "ero_temporal_coverage": "full"
+              "path": "products/maps/2026121718/24h/f00_f24/prob_gt_5yr24h_ari_percent.png",
+              "size_bytes": 414994
             }
           ]
         },
@@ -1648,8 +1633,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Expected precipitation",
               "units": "inches",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f06_f30/expected_precip_mm.png",
-              "size_bytes": 410205
+              "path": "products/maps/2026121718/24h/f06_f30/expected_precip_mm.png",
+              "size_bytes": 409494
             },
             {
               "duration_hours": 24,
@@ -1660,8 +1645,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.5 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f06_f30/prob_gt_0p5inch_percent.png",
-              "size_bytes": 429059
+              "path": "products/maps/2026121718/24h/f06_f30/prob_gt_0p5inch_percent.png",
+              "size_bytes": 429326
             },
             {
               "duration_hours": 24,
@@ -1672,8 +1657,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 1 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f06_f30/prob_gt_1inch_percent.png",
-              "size_bytes": 421381
+              "path": "products/maps/2026121718/24h/f06_f30/prob_gt_1inch_percent.png",
+              "size_bytes": 423177
             },
             {
               "duration_hours": 24,
@@ -1684,8 +1669,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 2 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f06_f30/prob_gt_2inch_percent.png",
-              "size_bytes": 417950
+              "path": "products/maps/2026121718/24h/f06_f30/prob_gt_2inch_percent.png",
+              "size_bytes": 418017
             },
             {
               "duration_hours": 24,
@@ -1696,8 +1681,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 3 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f06_f30/prob_gt_3inch_percent.png",
-              "size_bytes": 415551
+              "path": "products/maps/2026121718/24h/f06_f30/prob_gt_3inch_percent.png",
+              "size_bytes": 415304
             },
             {
               "duration_hours": 24,
@@ -1708,8 +1693,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 5 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f06_f30/prob_gt_5inch_percent.png",
-              "size_bytes": 413139
+              "path": "products/maps/2026121718/24h/f06_f30/prob_gt_5inch_percent.png",
+              "size_bytes": 413281
             },
             {
               "duration_hours": 24,
@@ -1720,8 +1705,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 2-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f06_f30/prob_gt_2yr24h_ari_percent.png",
-              "size_bytes": 415751
+              "path": "products/maps/2026121718/24h/f06_f30/prob_gt_2yr24h_ari_percent.png",
+              "size_bytes": 416171
             },
             {
               "duration_hours": 24,
@@ -1732,8 +1717,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 5-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f06_f30/prob_gt_5yr24h_ari_percent.png",
-              "size_bytes": 414837
+              "path": "products/maps/2026121718/24h/f06_f30/prob_gt_5yr24h_ari_percent.png",
+              "size_bytes": 415030
             }
           ]
         },
@@ -1752,8 +1737,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Expected precipitation",
               "units": "inches",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f12_f36/expected_precip_mm.png",
-              "size_bytes": 410254
+              "path": "products/maps/2026121718/24h/f12_f36/expected_precip_mm.png",
+              "size_bytes": 410074
             },
             {
               "duration_hours": 24,
@@ -1764,8 +1749,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.5 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f12_f36/prob_gt_0p5inch_percent.png",
-              "size_bytes": 429950
+              "path": "products/maps/2026121718/24h/f12_f36/prob_gt_0p5inch_percent.png",
+              "size_bytes": 432250
             },
             {
               "duration_hours": 24,
@@ -1776,8 +1761,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 1 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f12_f36/prob_gt_1inch_percent.png",
-              "size_bytes": 423125
+              "path": "products/maps/2026121718/24h/f12_f36/prob_gt_1inch_percent.png",
+              "size_bytes": 423980
             },
             {
               "duration_hours": 24,
@@ -1788,8 +1773,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 2 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f12_f36/prob_gt_2inch_percent.png",
-              "size_bytes": 418400
+              "path": "products/maps/2026121718/24h/f12_f36/prob_gt_2inch_percent.png",
+              "size_bytes": 418034
             },
             {
               "duration_hours": 24,
@@ -1800,8 +1785,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 3 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f12_f36/prob_gt_3inch_percent.png",
-              "size_bytes": 415124
+              "path": "products/maps/2026121718/24h/f12_f36/prob_gt_3inch_percent.png",
+              "size_bytes": 414913
             },
             {
               "duration_hours": 24,
@@ -1812,8 +1797,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 5 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f12_f36/prob_gt_5inch_percent.png",
-              "size_bytes": 412773
+              "path": "products/maps/2026121718/24h/f12_f36/prob_gt_5inch_percent.png",
+              "size_bytes": 413352
             },
             {
               "duration_hours": 24,
@@ -1824,8 +1809,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 2-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f12_f36/prob_gt_2yr24h_ari_percent.png",
-              "size_bytes": 416079
+              "path": "products/maps/2026121718/24h/f12_f36/prob_gt_2yr24h_ari_percent.png",
+              "size_bytes": 416238
             },
             {
               "duration_hours": 24,
@@ -1836,8 +1821,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 5-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f12_f36/prob_gt_5yr24h_ari_percent.png",
-              "size_bytes": 414628
+              "path": "products/maps/2026121718/24h/f12_f36/prob_gt_5yr24h_ari_percent.png",
+              "size_bytes": 415120
             }
           ]
         },
@@ -1856,8 +1841,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Expected precipitation",
               "units": "inches",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f18_f42/expected_precip_mm.png",
-              "size_bytes": 411275
+              "path": "products/maps/2026121718/24h/f18_f42/expected_precip_mm.png",
+              "size_bytes": 410631
             },
             {
               "duration_hours": 24,
@@ -1868,8 +1853,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.5 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f18_f42/prob_gt_0p5inch_percent.png",
-              "size_bytes": 432454
+              "path": "products/maps/2026121718/24h/f18_f42/prob_gt_0p5inch_percent.png",
+              "size_bytes": 433103
             },
             {
               "duration_hours": 24,
@@ -1880,8 +1865,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 1 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f18_f42/prob_gt_1inch_percent.png",
-              "size_bytes": 425064
+              "path": "products/maps/2026121718/24h/f18_f42/prob_gt_1inch_percent.png",
+              "size_bytes": 424563
             },
             {
               "duration_hours": 24,
@@ -1892,8 +1877,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 2 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f18_f42/prob_gt_2inch_percent.png",
-              "size_bytes": 418664
+              "path": "products/maps/2026121718/24h/f18_f42/prob_gt_2inch_percent.png",
+              "size_bytes": 418346
             },
             {
               "duration_hours": 24,
@@ -1904,8 +1889,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 3 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f18_f42/prob_gt_3inch_percent.png",
-              "size_bytes": 415741
+              "path": "products/maps/2026121718/24h/f18_f42/prob_gt_3inch_percent.png",
+              "size_bytes": 414775
             },
             {
               "duration_hours": 24,
@@ -1916,8 +1901,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 5 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f18_f42/prob_gt_5inch_percent.png",
-              "size_bytes": 413268
+              "path": "products/maps/2026121718/24h/f18_f42/prob_gt_5inch_percent.png",
+              "size_bytes": 413227
             },
             {
               "duration_hours": 24,
@@ -1928,8 +1913,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 2-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f18_f42/prob_gt_2yr24h_ari_percent.png",
-              "size_bytes": 416975
+              "path": "products/maps/2026121718/24h/f18_f42/prob_gt_2yr24h_ari_percent.png",
+              "size_bytes": 416916
             },
             {
               "duration_hours": 24,
@@ -1940,8 +1925,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 5-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f18_f42/prob_gt_5yr24h_ari_percent.png",
-              "size_bytes": 415540
+              "path": "products/maps/2026121718/24h/f18_f42/prob_gt_5yr24h_ari_percent.png",
+              "size_bytes": 415244
             }
           ]
         },
@@ -1960,8 +1945,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Expected precipitation",
               "units": "inches",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f24_f48/expected_precip_mm.png",
-              "size_bytes": 411209
+              "path": "products/maps/2026121718/24h/f24_f48/expected_precip_mm.png",
+              "size_bytes": 410455
             },
             {
               "duration_hours": 24,
@@ -1972,8 +1957,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 0.5 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f24_f48/prob_gt_0p5inch_percent.png",
-              "size_bytes": 432879
+              "path": "products/maps/2026121718/24h/f24_f48/prob_gt_0p5inch_percent.png",
+              "size_bytes": 434576
             },
             {
               "duration_hours": 24,
@@ -1984,8 +1969,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 1 inch",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f24_f48/prob_gt_1inch_percent.png",
-              "size_bytes": 425835
+              "path": "products/maps/2026121718/24h/f24_f48/prob_gt_1inch_percent.png",
+              "size_bytes": 425273
             },
             {
               "duration_hours": 24,
@@ -1996,8 +1981,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 2 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f24_f48/prob_gt_2inch_percent.png",
-              "size_bytes": 418890
+              "path": "products/maps/2026121718/24h/f24_f48/prob_gt_2inch_percent.png",
+              "size_bytes": 418394
             },
             {
               "duration_hours": 24,
@@ -2008,8 +1993,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 3 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f24_f48/prob_gt_3inch_percent.png",
-              "size_bytes": 415083
+              "path": "products/maps/2026121718/24h/f24_f48/prob_gt_3inch_percent.png",
+              "size_bytes": 414814
             },
             {
               "duration_hours": 24,
@@ -2020,8 +2005,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > 5 inches",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f24_f48/prob_gt_5inch_percent.png",
-              "size_bytes": 412831
+              "path": "products/maps/2026121718/24h/f24_f48/prob_gt_5inch_percent.png",
+              "size_bytes": 413035
             },
             {
               "duration_hours": 24,
@@ -2032,8 +2017,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 2-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f24_f48/prob_gt_2yr24h_ari_percent.png",
-              "size_bytes": 417658
+              "path": "products/maps/2026121718/24h/f24_f48/prob_gt_2yr24h_ari_percent.png",
+              "size_bytes": 417944
             },
             {
               "duration_hours": 24,
@@ -2044,23 +2029,8 @@ window.HRRR_MAP_CATALOG = {
               "label": "Probability > local 5-year ARI",
               "units": "%",
               "kind": "image",
-              "path": "products/maps/2026121712/24h/f24_f48/prob_gt_5yr24h_ari_percent.png",
-              "size_bytes": 415373
-            },
-            {
-              "duration_hours": 24,
-              "window": "f24_f48",
-              "start_fhr": 24,
-              "end_fhr": 48,
-              "variable": "wpc_ero_comparison_day2",
-              "label": "WPC ERO Comparison \u2014 Day 2",
-              "units": "comparison",
-              "kind": "image",
-              "path": "products/ero/2026121712/24h/f24_f48/hrrr_anncsgd_wpc_ero_2026121712_24h_f24_f48_day2_conus.png",
-              "metadata_path": "products/ero/2026121712/24h/f24_f48/hrrr_anncsgd_wpc_ero_2026121712_24h_f24_f48_day2_conus.json",
-              "size_bytes": 978099,
-              "ero_day": 2,
-              "ero_temporal_coverage": "full"
+              "path": "products/maps/2026121718/24h/f24_f48/prob_gt_5yr24h_ari_percent.png",
+              "size_bytes": 416109
             }
           ]
         }
@@ -2077,8 +2047,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Expected precipitation",
       "units": "inches",
       "kind": "image",
-      "path": "products/maps/2026121712/6h/f00_f06/expected_precip_mm.png",
-      "size_bytes": 400228
+      "path": "products/maps/2026121718/6h/f00_f06/expected_precip_mm.png",
+      "size_bytes": 400526
     },
     {
       "duration_hours": 6,
@@ -2089,8 +2059,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 0.25 inch",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/6h/f00_f06/prob_gt_0p25inch_percent.png",
-      "size_bytes": 422394
+      "path": "products/maps/2026121718/6h/f00_f06/prob_gt_0p25inch_percent.png",
+      "size_bytes": 421797
     },
     {
       "duration_hours": 6,
@@ -2101,8 +2071,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 0.5 inch",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/6h/f00_f06/prob_gt_0p5inch_percent.png",
-      "size_bytes": 414869
+      "path": "products/maps/2026121718/6h/f00_f06/prob_gt_0p5inch_percent.png",
+      "size_bytes": 415741
     },
     {
       "duration_hours": 6,
@@ -2113,8 +2083,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 1 inch",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/6h/f00_f06/prob_gt_1inch_percent.png",
-      "size_bytes": 412745
+      "path": "products/maps/2026121718/6h/f00_f06/prob_gt_1inch_percent.png",
+      "size_bytes": 412936
     },
     {
       "duration_hours": 6,
@@ -2125,8 +2095,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 2 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/6h/f00_f06/prob_gt_2inch_percent.png",
-      "size_bytes": 413283
+      "path": "products/maps/2026121718/6h/f00_f06/prob_gt_2inch_percent.png",
+      "size_bytes": 413692
     },
     {
       "duration_hours": 6,
@@ -2137,575 +2107,575 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > local 2-year ARI",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/6h/f00_f06/prob_gt_2yr6h_ari_percent.png",
-      "size_bytes": 414771
-    },
-    {
-      "duration_hours": 6,
-      "window": "f00_f06",
-      "start_fhr": 0,
-      "end_fhr": 6,
-      "variable": "prob_gt_5yr6h_ari_percent",
-      "label": "Probability > local 5-year ARI",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f00_f06/prob_gt_5yr6h_ari_percent.png",
-      "size_bytes": 414628
-    },
-    {
-      "duration_hours": 6,
-      "window": "f06_f12",
-      "start_fhr": 6,
-      "end_fhr": 12,
-      "variable": "expected_precip_mm",
-      "label": "Expected precipitation",
-      "units": "inches",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f06_f12/expected_precip_mm.png",
-      "size_bytes": 400121
-    },
-    {
-      "duration_hours": 6,
-      "window": "f06_f12",
-      "start_fhr": 6,
-      "end_fhr": 12,
-      "variable": "prob_gt_0p25inch_percent",
-      "label": "Probability > 0.25 inch",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f06_f12/prob_gt_0p25inch_percent.png",
-      "size_bytes": 422482
-    },
-    {
-      "duration_hours": 6,
-      "window": "f06_f12",
-      "start_fhr": 6,
-      "end_fhr": 12,
-      "variable": "prob_gt_0p5inch_percent",
-      "label": "Probability > 0.5 inch",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f06_f12/prob_gt_0p5inch_percent.png",
-      "size_bytes": 415108
-    },
-    {
-      "duration_hours": 6,
-      "window": "f06_f12",
-      "start_fhr": 6,
-      "end_fhr": 12,
-      "variable": "prob_gt_1inch_percent",
-      "label": "Probability > 1 inch",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f06_f12/prob_gt_1inch_percent.png",
-      "size_bytes": 412198
-    },
-    {
-      "duration_hours": 6,
-      "window": "f06_f12",
-      "start_fhr": 6,
-      "end_fhr": 12,
-      "variable": "prob_gt_2inch_percent",
-      "label": "Probability > 2 inches",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f06_f12/prob_gt_2inch_percent.png",
-      "size_bytes": 412529
-    },
-    {
-      "duration_hours": 6,
-      "window": "f06_f12",
-      "start_fhr": 6,
-      "end_fhr": 12,
-      "variable": "prob_gt_2yr6h_ari_percent",
-      "label": "Probability > local 2-year ARI",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f06_f12/prob_gt_2yr6h_ari_percent.png",
-      "size_bytes": 414027
-    },
-    {
-      "duration_hours": 6,
-      "window": "f06_f12",
-      "start_fhr": 6,
-      "end_fhr": 12,
-      "variable": "prob_gt_5yr6h_ari_percent",
-      "label": "Probability > local 5-year ARI",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f06_f12/prob_gt_5yr6h_ari_percent.png",
-      "size_bytes": 413809
-    },
-    {
-      "duration_hours": 6,
-      "window": "f12_f18",
-      "start_fhr": 12,
-      "end_fhr": 18,
-      "variable": "expected_precip_mm",
-      "label": "Expected precipitation",
-      "units": "inches",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f12_f18/expected_precip_mm.png",
-      "size_bytes": 400944
-    },
-    {
-      "duration_hours": 6,
-      "window": "f12_f18",
-      "start_fhr": 12,
-      "end_fhr": 18,
-      "variable": "prob_gt_0p25inch_percent",
-      "label": "Probability > 0.25 inch",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f12_f18/prob_gt_0p25inch_percent.png",
-      "size_bytes": 423276
-    },
-    {
-      "duration_hours": 6,
-      "window": "f12_f18",
-      "start_fhr": 12,
-      "end_fhr": 18,
-      "variable": "prob_gt_0p5inch_percent",
-      "label": "Probability > 0.5 inch",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f12_f18/prob_gt_0p5inch_percent.png",
-      "size_bytes": 417770
-    },
-    {
-      "duration_hours": 6,
-      "window": "f12_f18",
-      "start_fhr": 12,
-      "end_fhr": 18,
-      "variable": "prob_gt_1inch_percent",
-      "label": "Probability > 1 inch",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f12_f18/prob_gt_1inch_percent.png",
-      "size_bytes": 414456
-    },
-    {
-      "duration_hours": 6,
-      "window": "f12_f18",
-      "start_fhr": 12,
-      "end_fhr": 18,
-      "variable": "prob_gt_2inch_percent",
-      "label": "Probability > 2 inches",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f12_f18/prob_gt_2inch_percent.png",
-      "size_bytes": 413320
-    },
-    {
-      "duration_hours": 6,
-      "window": "f12_f18",
-      "start_fhr": 12,
-      "end_fhr": 18,
-      "variable": "prob_gt_2yr6h_ari_percent",
-      "label": "Probability > local 2-year ARI",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f12_f18/prob_gt_2yr6h_ari_percent.png",
-      "size_bytes": 415927
-    },
-    {
-      "duration_hours": 6,
-      "window": "f12_f18",
-      "start_fhr": 12,
-      "end_fhr": 18,
-      "variable": "prob_gt_5yr6h_ari_percent",
-      "label": "Probability > local 5-year ARI",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f12_f18/prob_gt_5yr6h_ari_percent.png",
-      "size_bytes": 414567
-    },
-    {
-      "duration_hours": 6,
-      "window": "f18_f24",
-      "start_fhr": 18,
-      "end_fhr": 24,
-      "variable": "expected_precip_mm",
-      "label": "Expected precipitation",
-      "units": "inches",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f18_f24/expected_precip_mm.png",
-      "size_bytes": 402659
-    },
-    {
-      "duration_hours": 6,
-      "window": "f18_f24",
-      "start_fhr": 18,
-      "end_fhr": 24,
-      "variable": "prob_gt_0p25inch_percent",
-      "label": "Probability > 0.25 inch",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f18_f24/prob_gt_0p25inch_percent.png",
-      "size_bytes": 426609
-    },
-    {
-      "duration_hours": 6,
-      "window": "f18_f24",
-      "start_fhr": 18,
-      "end_fhr": 24,
-      "variable": "prob_gt_0p5inch_percent",
-      "label": "Probability > 0.5 inch",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f18_f24/prob_gt_0p5inch_percent.png",
-      "size_bytes": 420935
-    },
-    {
-      "duration_hours": 6,
-      "window": "f18_f24",
-      "start_fhr": 18,
-      "end_fhr": 24,
-      "variable": "prob_gt_1inch_percent",
-      "label": "Probability > 1 inch",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f18_f24/prob_gt_1inch_percent.png",
-      "size_bytes": 415126
-    },
-    {
-      "duration_hours": 6,
-      "window": "f18_f24",
-      "start_fhr": 18,
-      "end_fhr": 24,
-      "variable": "prob_gt_2inch_percent",
-      "label": "Probability > 2 inches",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f18_f24/prob_gt_2inch_percent.png",
-      "size_bytes": 413076
-    },
-    {
-      "duration_hours": 6,
-      "window": "f18_f24",
-      "start_fhr": 18,
-      "end_fhr": 24,
-      "variable": "prob_gt_2yr6h_ari_percent",
-      "label": "Probability > local 2-year ARI",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f18_f24/prob_gt_2yr6h_ari_percent.png",
-      "size_bytes": 416210
-    },
-    {
-      "duration_hours": 6,
-      "window": "f18_f24",
-      "start_fhr": 18,
-      "end_fhr": 24,
-      "variable": "prob_gt_5yr6h_ari_percent",
-      "label": "Probability > local 5-year ARI",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f18_f24/prob_gt_5yr6h_ari_percent.png",
-      "size_bytes": 415100
-    },
-    {
-      "duration_hours": 6,
-      "window": "f24_f30",
-      "start_fhr": 24,
-      "end_fhr": 30,
-      "variable": "expected_precip_mm",
-      "label": "Expected precipitation",
-      "units": "inches",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f24_f30/expected_precip_mm.png",
-      "size_bytes": 401844
-    },
-    {
-      "duration_hours": 6,
-      "window": "f24_f30",
-      "start_fhr": 24,
-      "end_fhr": 30,
-      "variable": "prob_gt_0p25inch_percent",
-      "label": "Probability > 0.25 inch",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f24_f30/prob_gt_0p25inch_percent.png",
-      "size_bytes": 429026
-    },
-    {
-      "duration_hours": 6,
-      "window": "f24_f30",
-      "start_fhr": 24,
-      "end_fhr": 30,
-      "variable": "prob_gt_0p5inch_percent",
-      "label": "Probability > 0.5 inch",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f24_f30/prob_gt_0p5inch_percent.png",
-      "size_bytes": 420985
-    },
-    {
-      "duration_hours": 6,
-      "window": "f24_f30",
-      "start_fhr": 24,
-      "end_fhr": 30,
-      "variable": "prob_gt_1inch_percent",
-      "label": "Probability > 1 inch",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f24_f30/prob_gt_1inch_percent.png",
-      "size_bytes": 413745
-    },
-    {
-      "duration_hours": 6,
-      "window": "f24_f30",
-      "start_fhr": 24,
-      "end_fhr": 30,
-      "variable": "prob_gt_2inch_percent",
-      "label": "Probability > 2 inches",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f24_f30/prob_gt_2inch_percent.png",
-      "size_bytes": 412878
-    },
-    {
-      "duration_hours": 6,
-      "window": "f24_f30",
-      "start_fhr": 24,
-      "end_fhr": 30,
-      "variable": "prob_gt_2yr6h_ari_percent",
-      "label": "Probability > local 2-year ARI",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f24_f30/prob_gt_2yr6h_ari_percent.png",
-      "size_bytes": 415455
-    },
-    {
-      "duration_hours": 6,
-      "window": "f24_f30",
-      "start_fhr": 24,
-      "end_fhr": 30,
-      "variable": "prob_gt_5yr6h_ari_percent",
-      "label": "Probability > local 5-year ARI",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f24_f30/prob_gt_5yr6h_ari_percent.png",
-      "size_bytes": 414509
-    },
-    {
-      "duration_hours": 6,
-      "window": "f30_f36",
-      "start_fhr": 30,
-      "end_fhr": 36,
-      "variable": "expected_precip_mm",
-      "label": "Expected precipitation",
-      "units": "inches",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f30_f36/expected_precip_mm.png",
-      "size_bytes": 402677
-    },
-    {
-      "duration_hours": 6,
-      "window": "f30_f36",
-      "start_fhr": 30,
-      "end_fhr": 36,
-      "variable": "prob_gt_0p25inch_percent",
-      "label": "Probability > 0.25 inch",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f30_f36/prob_gt_0p25inch_percent.png",
-      "size_bytes": 428475
-    },
-    {
-      "duration_hours": 6,
-      "window": "f30_f36",
-      "start_fhr": 30,
-      "end_fhr": 36,
-      "variable": "prob_gt_0p5inch_percent",
-      "label": "Probability > 0.5 inch",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f30_f36/prob_gt_0p5inch_percent.png",
-      "size_bytes": 421611
-    },
-    {
-      "duration_hours": 6,
-      "window": "f30_f36",
-      "start_fhr": 30,
-      "end_fhr": 36,
-      "variable": "prob_gt_1inch_percent",
-      "label": "Probability > 1 inch",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f30_f36/prob_gt_1inch_percent.png",
-      "size_bytes": 413360
-    },
-    {
-      "duration_hours": 6,
-      "window": "f30_f36",
-      "start_fhr": 30,
-      "end_fhr": 36,
-      "variable": "prob_gt_2inch_percent",
-      "label": "Probability > 2 inches",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f30_f36/prob_gt_2inch_percent.png",
-      "size_bytes": 413296
-    },
-    {
-      "duration_hours": 6,
-      "window": "f30_f36",
-      "start_fhr": 30,
-      "end_fhr": 36,
-      "variable": "prob_gt_2yr6h_ari_percent",
-      "label": "Probability > local 2-year ARI",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f30_f36/prob_gt_2yr6h_ari_percent.png",
-      "size_bytes": 415730
-    },
-    {
-      "duration_hours": 6,
-      "window": "f30_f36",
-      "start_fhr": 30,
-      "end_fhr": 36,
-      "variable": "prob_gt_5yr6h_ari_percent",
-      "label": "Probability > local 5-year ARI",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f30_f36/prob_gt_5yr6h_ari_percent.png",
-      "size_bytes": 414897
-    },
-    {
-      "duration_hours": 6,
-      "window": "f36_f42",
-      "start_fhr": 36,
-      "end_fhr": 42,
-      "variable": "expected_precip_mm",
-      "label": "Expected precipitation",
-      "units": "inches",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f36_f42/expected_precip_mm.png",
-      "size_bytes": 401925
-    },
-    {
-      "duration_hours": 6,
-      "window": "f36_f42",
-      "start_fhr": 36,
-      "end_fhr": 42,
-      "variable": "prob_gt_0p25inch_percent",
-      "label": "Probability > 0.25 inch",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f36_f42/prob_gt_0p25inch_percent.png",
-      "size_bytes": 429969
-    },
-    {
-      "duration_hours": 6,
-      "window": "f36_f42",
-      "start_fhr": 36,
-      "end_fhr": 42,
-      "variable": "prob_gt_0p5inch_percent",
-      "label": "Probability > 0.5 inch",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f36_f42/prob_gt_0p5inch_percent.png",
-      "size_bytes": 421787
-    },
-    {
-      "duration_hours": 6,
-      "window": "f36_f42",
-      "start_fhr": 36,
-      "end_fhr": 42,
-      "variable": "prob_gt_1inch_percent",
-      "label": "Probability > 1 inch",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f36_f42/prob_gt_1inch_percent.png",
-      "size_bytes": 414704
-    },
-    {
-      "duration_hours": 6,
-      "window": "f36_f42",
-      "start_fhr": 36,
-      "end_fhr": 42,
-      "variable": "prob_gt_2inch_percent",
-      "label": "Probability > 2 inches",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f36_f42/prob_gt_2inch_percent.png",
-      "size_bytes": 413179
-    },
-    {
-      "duration_hours": 6,
-      "window": "f36_f42",
-      "start_fhr": 36,
-      "end_fhr": 42,
-      "variable": "prob_gt_2yr6h_ari_percent",
-      "label": "Probability > local 2-year ARI",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f36_f42/prob_gt_2yr6h_ari_percent.png",
-      "size_bytes": 416157
-    },
-    {
-      "duration_hours": 6,
-      "window": "f36_f42",
-      "start_fhr": 36,
-      "end_fhr": 42,
-      "variable": "prob_gt_5yr6h_ari_percent",
-      "label": "Probability > local 5-year ARI",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f36_f42/prob_gt_5yr6h_ari_percent.png",
-      "size_bytes": 414784
-    },
-    {
-      "duration_hours": 6,
-      "window": "f42_f48",
-      "start_fhr": 42,
-      "end_fhr": 48,
-      "variable": "expected_precip_mm",
-      "label": "Expected precipitation",
-      "units": "inches",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f42_f48/expected_precip_mm.png",
-      "size_bytes": 402738
-    },
-    {
-      "duration_hours": 6,
-      "window": "f42_f48",
-      "start_fhr": 42,
-      "end_fhr": 48,
-      "variable": "prob_gt_0p25inch_percent",
-      "label": "Probability > 0.25 inch",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f42_f48/prob_gt_0p25inch_percent.png",
-      "size_bytes": 431302
-    },
-    {
-      "duration_hours": 6,
-      "window": "f42_f48",
-      "start_fhr": 42,
-      "end_fhr": 48,
-      "variable": "prob_gt_0p5inch_percent",
-      "label": "Probability > 0.5 inch",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f42_f48/prob_gt_0p5inch_percent.png",
-      "size_bytes": 423965
-    },
-    {
-      "duration_hours": 6,
-      "window": "f42_f48",
-      "start_fhr": 42,
-      "end_fhr": 48,
-      "variable": "prob_gt_1inch_percent",
-      "label": "Probability > 1 inch",
-      "units": "%",
-      "kind": "image",
-      "path": "products/maps/2026121712/6h/f42_f48/prob_gt_1inch_percent.png",
+      "path": "products/maps/2026121718/6h/f00_f06/prob_gt_2yr6h_ari_percent.png",
       "size_bytes": 415181
     },
     {
       "duration_hours": 6,
+      "window": "f00_f06",
+      "start_fhr": 0,
+      "end_fhr": 6,
+      "variable": "prob_gt_5yr6h_ari_percent",
+      "label": "Probability > local 5-year ARI",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f00_f06/prob_gt_5yr6h_ari_percent.png",
+      "size_bytes": 414944
+    },
+    {
+      "duration_hours": 6,
+      "window": "f06_f12",
+      "start_fhr": 6,
+      "end_fhr": 12,
+      "variable": "expected_precip_mm",
+      "label": "Expected precipitation",
+      "units": "inches",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f06_f12/expected_precip_mm.png",
+      "size_bytes": 400809
+    },
+    {
+      "duration_hours": 6,
+      "window": "f06_f12",
+      "start_fhr": 6,
+      "end_fhr": 12,
+      "variable": "prob_gt_0p25inch_percent",
+      "label": "Probability > 0.25 inch",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f06_f12/prob_gt_0p25inch_percent.png",
+      "size_bytes": 421931
+    },
+    {
+      "duration_hours": 6,
+      "window": "f06_f12",
+      "start_fhr": 6,
+      "end_fhr": 12,
+      "variable": "prob_gt_0p5inch_percent",
+      "label": "Probability > 0.5 inch",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f06_f12/prob_gt_0p5inch_percent.png",
+      "size_bytes": 417121
+    },
+    {
+      "duration_hours": 6,
+      "window": "f06_f12",
+      "start_fhr": 6,
+      "end_fhr": 12,
+      "variable": "prob_gt_1inch_percent",
+      "label": "Probability > 1 inch",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f06_f12/prob_gt_1inch_percent.png",
+      "size_bytes": 414277
+    },
+    {
+      "duration_hours": 6,
+      "window": "f06_f12",
+      "start_fhr": 6,
+      "end_fhr": 12,
+      "variable": "prob_gt_2inch_percent",
+      "label": "Probability > 2 inches",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f06_f12/prob_gt_2inch_percent.png",
+      "size_bytes": 413148
+    },
+    {
+      "duration_hours": 6,
+      "window": "f06_f12",
+      "start_fhr": 6,
+      "end_fhr": 12,
+      "variable": "prob_gt_2yr6h_ari_percent",
+      "label": "Probability > local 2-year ARI",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f06_f12/prob_gt_2yr6h_ari_percent.png",
+      "size_bytes": 415422
+    },
+    {
+      "duration_hours": 6,
+      "window": "f06_f12",
+      "start_fhr": 6,
+      "end_fhr": 12,
+      "variable": "prob_gt_5yr6h_ari_percent",
+      "label": "Probability > local 5-year ARI",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f06_f12/prob_gt_5yr6h_ari_percent.png",
+      "size_bytes": 414602
+    },
+    {
+      "duration_hours": 6,
+      "window": "f12_f18",
+      "start_fhr": 12,
+      "end_fhr": 18,
+      "variable": "expected_precip_mm",
+      "label": "Expected precipitation",
+      "units": "inches",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f12_f18/expected_precip_mm.png",
+      "size_bytes": 401967
+    },
+    {
+      "duration_hours": 6,
+      "window": "f12_f18",
+      "start_fhr": 12,
+      "end_fhr": 18,
+      "variable": "prob_gt_0p25inch_percent",
+      "label": "Probability > 0.25 inch",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f12_f18/prob_gt_0p25inch_percent.png",
+      "size_bytes": 425007
+    },
+    {
+      "duration_hours": 6,
+      "window": "f12_f18",
+      "start_fhr": 12,
+      "end_fhr": 18,
+      "variable": "prob_gt_0p5inch_percent",
+      "label": "Probability > 0.5 inch",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f12_f18/prob_gt_0p5inch_percent.png",
+      "size_bytes": 420222
+    },
+    {
+      "duration_hours": 6,
+      "window": "f12_f18",
+      "start_fhr": 12,
+      "end_fhr": 18,
+      "variable": "prob_gt_1inch_percent",
+      "label": "Probability > 1 inch",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f12_f18/prob_gt_1inch_percent.png",
+      "size_bytes": 414885
+    },
+    {
+      "duration_hours": 6,
+      "window": "f12_f18",
+      "start_fhr": 12,
+      "end_fhr": 18,
+      "variable": "prob_gt_2inch_percent",
+      "label": "Probability > 2 inches",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f12_f18/prob_gt_2inch_percent.png",
+      "size_bytes": 412952
+    },
+    {
+      "duration_hours": 6,
+      "window": "f12_f18",
+      "start_fhr": 12,
+      "end_fhr": 18,
+      "variable": "prob_gt_2yr6h_ari_percent",
+      "label": "Probability > local 2-year ARI",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f12_f18/prob_gt_2yr6h_ari_percent.png",
+      "size_bytes": 416099
+    },
+    {
+      "duration_hours": 6,
+      "window": "f12_f18",
+      "start_fhr": 12,
+      "end_fhr": 18,
+      "variable": "prob_gt_5yr6h_ari_percent",
+      "label": "Probability > local 5-year ARI",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f12_f18/prob_gt_5yr6h_ari_percent.png",
+      "size_bytes": 414946
+    },
+    {
+      "duration_hours": 6,
+      "window": "f18_f24",
+      "start_fhr": 18,
+      "end_fhr": 24,
+      "variable": "expected_precip_mm",
+      "label": "Expected precipitation",
+      "units": "inches",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f18_f24/expected_precip_mm.png",
+      "size_bytes": 401127
+    },
+    {
+      "duration_hours": 6,
+      "window": "f18_f24",
+      "start_fhr": 18,
+      "end_fhr": 24,
+      "variable": "prob_gt_0p25inch_percent",
+      "label": "Probability > 0.25 inch",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f18_f24/prob_gt_0p25inch_percent.png",
+      "size_bytes": 427840
+    },
+    {
+      "duration_hours": 6,
+      "window": "f18_f24",
+      "start_fhr": 18,
+      "end_fhr": 24,
+      "variable": "prob_gt_0p5inch_percent",
+      "label": "Probability > 0.5 inch",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f18_f24/prob_gt_0p5inch_percent.png",
+      "size_bytes": 420444
+    },
+    {
+      "duration_hours": 6,
+      "window": "f18_f24",
+      "start_fhr": 18,
+      "end_fhr": 24,
+      "variable": "prob_gt_1inch_percent",
+      "label": "Probability > 1 inch",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f18_f24/prob_gt_1inch_percent.png",
+      "size_bytes": 413952
+    },
+    {
+      "duration_hours": 6,
+      "window": "f18_f24",
+      "start_fhr": 18,
+      "end_fhr": 24,
+      "variable": "prob_gt_2inch_percent",
+      "label": "Probability > 2 inches",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f18_f24/prob_gt_2inch_percent.png",
+      "size_bytes": 413323
+    },
+    {
+      "duration_hours": 6,
+      "window": "f18_f24",
+      "start_fhr": 18,
+      "end_fhr": 24,
+      "variable": "prob_gt_2yr6h_ari_percent",
+      "label": "Probability > local 2-year ARI",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f18_f24/prob_gt_2yr6h_ari_percent.png",
+      "size_bytes": 415596
+    },
+    {
+      "duration_hours": 6,
+      "window": "f18_f24",
+      "start_fhr": 18,
+      "end_fhr": 24,
+      "variable": "prob_gt_5yr6h_ari_percent",
+      "label": "Probability > local 5-year ARI",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f18_f24/prob_gt_5yr6h_ari_percent.png",
+      "size_bytes": 414775
+    },
+    {
+      "duration_hours": 6,
+      "window": "f24_f30",
+      "start_fhr": 24,
+      "end_fhr": 30,
+      "variable": "expected_precip_mm",
+      "label": "Expected precipitation",
+      "units": "inches",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f24_f30/expected_precip_mm.png",
+      "size_bytes": 402072
+    },
+    {
+      "duration_hours": 6,
+      "window": "f24_f30",
+      "start_fhr": 24,
+      "end_fhr": 30,
+      "variable": "prob_gt_0p25inch_percent",
+      "label": "Probability > 0.25 inch",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f24_f30/prob_gt_0p25inch_percent.png",
+      "size_bytes": 426708
+    },
+    {
+      "duration_hours": 6,
+      "window": "f24_f30",
+      "start_fhr": 24,
+      "end_fhr": 30,
+      "variable": "prob_gt_0p5inch_percent",
+      "label": "Probability > 0.5 inch",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f24_f30/prob_gt_0p5inch_percent.png",
+      "size_bytes": 420349
+    },
+    {
+      "duration_hours": 6,
+      "window": "f24_f30",
+      "start_fhr": 24,
+      "end_fhr": 30,
+      "variable": "prob_gt_1inch_percent",
+      "label": "Probability > 1 inch",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f24_f30/prob_gt_1inch_percent.png",
+      "size_bytes": 413127
+    },
+    {
+      "duration_hours": 6,
+      "window": "f24_f30",
+      "start_fhr": 24,
+      "end_fhr": 30,
+      "variable": "prob_gt_2inch_percent",
+      "label": "Probability > 2 inches",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f24_f30/prob_gt_2inch_percent.png",
+      "size_bytes": 413007
+    },
+    {
+      "duration_hours": 6,
+      "window": "f24_f30",
+      "start_fhr": 24,
+      "end_fhr": 30,
+      "variable": "prob_gt_2yr6h_ari_percent",
+      "label": "Probability > local 2-year ARI",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f24_f30/prob_gt_2yr6h_ari_percent.png",
+      "size_bytes": 415316
+    },
+    {
+      "duration_hours": 6,
+      "window": "f24_f30",
+      "start_fhr": 24,
+      "end_fhr": 30,
+      "variable": "prob_gt_5yr6h_ari_percent",
+      "label": "Probability > local 5-year ARI",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f24_f30/prob_gt_5yr6h_ari_percent.png",
+      "size_bytes": 414652
+    },
+    {
+      "duration_hours": 6,
+      "window": "f30_f36",
+      "start_fhr": 30,
+      "end_fhr": 36,
+      "variable": "expected_precip_mm",
+      "label": "Expected precipitation",
+      "units": "inches",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f30_f36/expected_precip_mm.png",
+      "size_bytes": 401661
+    },
+    {
+      "duration_hours": 6,
+      "window": "f30_f36",
+      "start_fhr": 30,
+      "end_fhr": 36,
+      "variable": "prob_gt_0p25inch_percent",
+      "label": "Probability > 0.25 inch",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f30_f36/prob_gt_0p25inch_percent.png",
+      "size_bytes": 429108
+    },
+    {
+      "duration_hours": 6,
+      "window": "f30_f36",
+      "start_fhr": 30,
+      "end_fhr": 36,
+      "variable": "prob_gt_0p5inch_percent",
+      "label": "Probability > 0.5 inch",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f30_f36/prob_gt_0p5inch_percent.png",
+      "size_bytes": 420600
+    },
+    {
+      "duration_hours": 6,
+      "window": "f30_f36",
+      "start_fhr": 30,
+      "end_fhr": 36,
+      "variable": "prob_gt_1inch_percent",
+      "label": "Probability > 1 inch",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f30_f36/prob_gt_1inch_percent.png",
+      "size_bytes": 414171
+    },
+    {
+      "duration_hours": 6,
+      "window": "f30_f36",
+      "start_fhr": 30,
+      "end_fhr": 36,
+      "variable": "prob_gt_2inch_percent",
+      "label": "Probability > 2 inches",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f30_f36/prob_gt_2inch_percent.png",
+      "size_bytes": 413732
+    },
+    {
+      "duration_hours": 6,
+      "window": "f30_f36",
+      "start_fhr": 30,
+      "end_fhr": 36,
+      "variable": "prob_gt_2yr6h_ari_percent",
+      "label": "Probability > local 2-year ARI",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f30_f36/prob_gt_2yr6h_ari_percent.png",
+      "size_bytes": 415741
+    },
+    {
+      "duration_hours": 6,
+      "window": "f30_f36",
+      "start_fhr": 30,
+      "end_fhr": 36,
+      "variable": "prob_gt_5yr6h_ari_percent",
+      "label": "Probability > local 5-year ARI",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f30_f36/prob_gt_5yr6h_ari_percent.png",
+      "size_bytes": 415331
+    },
+    {
+      "duration_hours": 6,
+      "window": "f36_f42",
+      "start_fhr": 36,
+      "end_fhr": 42,
+      "variable": "expected_precip_mm",
+      "label": "Expected precipitation",
+      "units": "inches",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f36_f42/expected_precip_mm.png",
+      "size_bytes": 402955
+    },
+    {
+      "duration_hours": 6,
+      "window": "f36_f42",
+      "start_fhr": 36,
+      "end_fhr": 42,
+      "variable": "prob_gt_0p25inch_percent",
+      "label": "Probability > 0.25 inch",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f36_f42/prob_gt_0p25inch_percent.png",
+      "size_bytes": 431591
+    },
+    {
+      "duration_hours": 6,
+      "window": "f36_f42",
+      "start_fhr": 36,
+      "end_fhr": 42,
+      "variable": "prob_gt_0p5inch_percent",
+      "label": "Probability > 0.5 inch",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f36_f42/prob_gt_0p5inch_percent.png",
+      "size_bytes": 422232
+    },
+    {
+      "duration_hours": 6,
+      "window": "f36_f42",
+      "start_fhr": 36,
+      "end_fhr": 42,
+      "variable": "prob_gt_1inch_percent",
+      "label": "Probability > 1 inch",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f36_f42/prob_gt_1inch_percent.png",
+      "size_bytes": 414472
+    },
+    {
+      "duration_hours": 6,
+      "window": "f36_f42",
+      "start_fhr": 36,
+      "end_fhr": 42,
+      "variable": "prob_gt_2inch_percent",
+      "label": "Probability > 2 inches",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f36_f42/prob_gt_2inch_percent.png",
+      "size_bytes": 412932
+    },
+    {
+      "duration_hours": 6,
+      "window": "f36_f42",
+      "start_fhr": 36,
+      "end_fhr": 42,
+      "variable": "prob_gt_2yr6h_ari_percent",
+      "label": "Probability > local 2-year ARI",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f36_f42/prob_gt_2yr6h_ari_percent.png",
+      "size_bytes": 416466
+    },
+    {
+      "duration_hours": 6,
+      "window": "f36_f42",
+      "start_fhr": 36,
+      "end_fhr": 42,
+      "variable": "prob_gt_5yr6h_ari_percent",
+      "label": "Probability > local 5-year ARI",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f36_f42/prob_gt_5yr6h_ari_percent.png",
+      "size_bytes": 415083
+    },
+    {
+      "duration_hours": 6,
+      "window": "f42_f48",
+      "start_fhr": 42,
+      "end_fhr": 48,
+      "variable": "expected_precip_mm",
+      "label": "Expected precipitation",
+      "units": "inches",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f42_f48/expected_precip_mm.png",
+      "size_bytes": 402840
+    },
+    {
+      "duration_hours": 6,
+      "window": "f42_f48",
+      "start_fhr": 42,
+      "end_fhr": 48,
+      "variable": "prob_gt_0p25inch_percent",
+      "label": "Probability > 0.25 inch",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f42_f48/prob_gt_0p25inch_percent.png",
+      "size_bytes": 432239
+    },
+    {
+      "duration_hours": 6,
+      "window": "f42_f48",
+      "start_fhr": 42,
+      "end_fhr": 48,
+      "variable": "prob_gt_0p5inch_percent",
+      "label": "Probability > 0.5 inch",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f42_f48/prob_gt_0p5inch_percent.png",
+      "size_bytes": 424522
+    },
+    {
+      "duration_hours": 6,
+      "window": "f42_f48",
+      "start_fhr": 42,
+      "end_fhr": 48,
+      "variable": "prob_gt_1inch_percent",
+      "label": "Probability > 1 inch",
+      "units": "%",
+      "kind": "image",
+      "path": "products/maps/2026121718/6h/f42_f48/prob_gt_1inch_percent.png",
+      "size_bytes": 415160
+    },
+    {
+      "duration_hours": 6,
       "window": "f42_f48",
       "start_fhr": 42,
       "end_fhr": 48,
@@ -2713,8 +2683,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 2 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/6h/f42_f48/prob_gt_2inch_percent.png",
-      "size_bytes": 412867
+      "path": "products/maps/2026121718/6h/f42_f48/prob_gt_2inch_percent.png",
+      "size_bytes": 413188
     },
     {
       "duration_hours": 6,
@@ -2725,8 +2695,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > local 2-year ARI",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/6h/f42_f48/prob_gt_2yr6h_ari_percent.png",
-      "size_bytes": 417285
+      "path": "products/maps/2026121718/6h/f42_f48/prob_gt_2yr6h_ari_percent.png",
+      "size_bytes": 417666
     },
     {
       "duration_hours": 6,
@@ -2737,8 +2707,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > local 5-year ARI",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/6h/f42_f48/prob_gt_5yr6h_ari_percent.png",
-      "size_bytes": 415186
+      "path": "products/maps/2026121718/6h/f42_f48/prob_gt_5yr6h_ari_percent.png",
+      "size_bytes": 415727
     },
     {
       "duration_hours": 12,
@@ -2749,8 +2719,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Expected precipitation",
       "units": "inches",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f00_f12/expected_precip_mm.png",
-      "size_bytes": 403395
+      "path": "products/maps/2026121718/12h/f00_f12/expected_precip_mm.png",
+      "size_bytes": 403334
     },
     {
       "duration_hours": 12,
@@ -2761,8 +2731,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 0.5 inch",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f00_f12/prob_gt_0p5inch_percent.png",
-      "size_bytes": 418912
+      "path": "products/maps/2026121718/12h/f00_f12/prob_gt_0p5inch_percent.png",
+      "size_bytes": 418591
     },
     {
       "duration_hours": 12,
@@ -2773,8 +2743,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 1 inch",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f00_f12/prob_gt_1inch_percent.png",
-      "size_bytes": 412991
+      "path": "products/maps/2026121718/12h/f00_f12/prob_gt_1inch_percent.png",
+      "size_bytes": 415577
     },
     {
       "duration_hours": 12,
@@ -2785,8 +2755,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 2 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f00_f12/prob_gt_2inch_percent.png",
-      "size_bytes": 412984
+      "path": "products/maps/2026121718/12h/f00_f12/prob_gt_2inch_percent.png",
+      "size_bytes": 414512
     },
     {
       "duration_hours": 12,
@@ -2797,8 +2767,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 3 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f00_f12/prob_gt_3inch_percent.png",
-      "size_bytes": 412799
+      "path": "products/maps/2026121718/12h/f00_f12/prob_gt_3inch_percent.png",
+      "size_bytes": 413584
     },
     {
       "duration_hours": 12,
@@ -2809,8 +2779,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > local 2-year ARI",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f00_f12/prob_gt_2yr12h_ari_percent.png",
-      "size_bytes": 413771
+      "path": "products/maps/2026121718/12h/f00_f12/prob_gt_2yr12h_ari_percent.png",
+      "size_bytes": 415201
     },
     {
       "duration_hours": 12,
@@ -2821,8 +2791,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > local 5-year ARI",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f00_f12/prob_gt_5yr12h_ari_percent.png",
-      "size_bytes": 413848
+      "path": "products/maps/2026121718/12h/f00_f12/prob_gt_5yr12h_ari_percent.png",
+      "size_bytes": 414800
     },
     {
       "duration_hours": 12,
@@ -2833,8 +2803,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Expected precipitation",
       "units": "inches",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f06_f18/expected_precip_mm.png",
-      "size_bytes": 404707
+      "path": "products/maps/2026121718/12h/f06_f18/expected_precip_mm.png",
+      "size_bytes": 404445
     },
     {
       "duration_hours": 12,
@@ -2845,8 +2815,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 0.5 inch",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f06_f18/prob_gt_0p5inch_percent.png",
-      "size_bytes": 420039
+      "path": "products/maps/2026121718/12h/f06_f18/prob_gt_0p5inch_percent.png",
+      "size_bytes": 421297
     },
     {
       "duration_hours": 12,
@@ -2857,8 +2827,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 1 inch",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f06_f18/prob_gt_1inch_percent.png",
-      "size_bytes": 415741
+      "path": "products/maps/2026121718/12h/f06_f18/prob_gt_1inch_percent.png",
+      "size_bytes": 417686
     },
     {
       "duration_hours": 12,
@@ -2869,8 +2839,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 2 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f06_f18/prob_gt_2inch_percent.png",
-      "size_bytes": 414532
+      "path": "products/maps/2026121718/12h/f06_f18/prob_gt_2inch_percent.png",
+      "size_bytes": 415581
     },
     {
       "duration_hours": 12,
@@ -2881,8 +2851,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 3 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f06_f18/prob_gt_3inch_percent.png",
-      "size_bytes": 413422
+      "path": "products/maps/2026121718/12h/f06_f18/prob_gt_3inch_percent.png",
+      "size_bytes": 413318
     },
     {
       "duration_hours": 12,
@@ -2893,8 +2863,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > local 2-year ARI",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f06_f18/prob_gt_2yr12h_ari_percent.png",
-      "size_bytes": 415117
+      "path": "products/maps/2026121718/12h/f06_f18/prob_gt_2yr12h_ari_percent.png",
+      "size_bytes": 416430
     },
     {
       "duration_hours": 12,
@@ -2905,8 +2875,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > local 5-year ARI",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f06_f18/prob_gt_5yr12h_ari_percent.png",
-      "size_bytes": 414702
+      "path": "products/maps/2026121718/12h/f06_f18/prob_gt_5yr12h_ari_percent.png",
+      "size_bytes": 415563
     },
     {
       "duration_hours": 12,
@@ -2917,8 +2887,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Expected precipitation",
       "units": "inches",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f12_f24/expected_precip_mm.png",
-      "size_bytes": 405222
+      "path": "products/maps/2026121718/12h/f12_f24/expected_precip_mm.png",
+      "size_bytes": 404599
     },
     {
       "duration_hours": 12,
@@ -2929,8 +2899,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 0.5 inch",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f12_f24/prob_gt_0p5inch_percent.png",
-      "size_bytes": 421887
+      "path": "products/maps/2026121718/12h/f12_f24/prob_gt_0p5inch_percent.png",
+      "size_bytes": 425950
     },
     {
       "duration_hours": 12,
@@ -2941,8 +2911,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 1 inch",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f12_f24/prob_gt_1inch_percent.png",
-      "size_bytes": 417744
+      "path": "products/maps/2026121718/12h/f12_f24/prob_gt_1inch_percent.png",
+      "size_bytes": 418555
     },
     {
       "duration_hours": 12,
@@ -2953,8 +2923,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 2 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f12_f24/prob_gt_2inch_percent.png",
-      "size_bytes": 415207
+      "path": "products/maps/2026121718/12h/f12_f24/prob_gt_2inch_percent.png",
+      "size_bytes": 414429
     },
     {
       "duration_hours": 12,
@@ -2965,8 +2935,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 3 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f12_f24/prob_gt_3inch_percent.png",
-      "size_bytes": 412824
+      "path": "products/maps/2026121718/12h/f12_f24/prob_gt_3inch_percent.png",
+      "size_bytes": 413082
     },
     {
       "duration_hours": 12,
@@ -2977,8 +2947,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > local 2-year ARI",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f12_f24/prob_gt_2yr12h_ari_percent.png",
-      "size_bytes": 416020
+      "path": "products/maps/2026121718/12h/f12_f24/prob_gt_2yr12h_ari_percent.png",
+      "size_bytes": 415944
     },
     {
       "duration_hours": 12,
@@ -2989,8 +2959,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > local 5-year ARI",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f12_f24/prob_gt_5yr12h_ari_percent.png",
-      "size_bytes": 415081
+      "path": "products/maps/2026121718/12h/f12_f24/prob_gt_5yr12h_ari_percent.png",
+      "size_bytes": 415109
     },
     {
       "duration_hours": 12,
@@ -3001,8 +2971,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Expected precipitation",
       "units": "inches",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f18_f30/expected_precip_mm.png",
-      "size_bytes": 405641
+      "path": "products/maps/2026121718/12h/f18_f30/expected_precip_mm.png",
+      "size_bytes": 404793
     },
     {
       "duration_hours": 12,
@@ -3013,8 +2983,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 0.5 inch",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f18_f30/prob_gt_0p5inch_percent.png",
-      "size_bytes": 426439
+      "path": "products/maps/2026121718/12h/f18_f30/prob_gt_0p5inch_percent.png",
+      "size_bytes": 426175
     },
     {
       "duration_hours": 12,
@@ -3025,8 +2995,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 1 inch",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f18_f30/prob_gt_1inch_percent.png",
-      "size_bytes": 419076
+      "path": "products/maps/2026121718/12h/f18_f30/prob_gt_1inch_percent.png",
+      "size_bytes": 418511
     },
     {
       "duration_hours": 12,
@@ -3037,8 +3007,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 2 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f18_f30/prob_gt_2inch_percent.png",
-      "size_bytes": 414880
+      "path": "products/maps/2026121718/12h/f18_f30/prob_gt_2inch_percent.png",
+      "size_bytes": 413654
     },
     {
       "duration_hours": 12,
@@ -3049,8 +3019,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 3 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f18_f30/prob_gt_3inch_percent.png",
-      "size_bytes": 413257
+      "path": "products/maps/2026121718/12h/f18_f30/prob_gt_3inch_percent.png",
+      "size_bytes": 413240
     },
     {
       "duration_hours": 12,
@@ -3061,8 +3031,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > local 2-year ARI",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f18_f30/prob_gt_2yr12h_ari_percent.png",
-      "size_bytes": 416292
+      "path": "products/maps/2026121718/12h/f18_f30/prob_gt_2yr12h_ari_percent.png",
+      "size_bytes": 415604
     },
     {
       "duration_hours": 12,
@@ -3073,8 +3043,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > local 5-year ARI",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f18_f30/prob_gt_5yr12h_ari_percent.png",
-      "size_bytes": 415658
+      "path": "products/maps/2026121718/12h/f18_f30/prob_gt_5yr12h_ari_percent.png",
+      "size_bytes": 414779
     },
     {
       "duration_hours": 12,
@@ -3085,8 +3055,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Expected precipitation",
       "units": "inches",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f24_f36/expected_precip_mm.png",
-      "size_bytes": 405682
+      "path": "products/maps/2026121718/12h/f24_f36/expected_precip_mm.png",
+      "size_bytes": 405810
     },
     {
       "duration_hours": 12,
@@ -3097,8 +3067,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 0.5 inch",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f24_f36/prob_gt_0p5inch_percent.png",
-      "size_bytes": 426502
+      "path": "products/maps/2026121718/12h/f24_f36/prob_gt_0p5inch_percent.png",
+      "size_bytes": 427269
     },
     {
       "duration_hours": 12,
@@ -3109,8 +3079,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 1 inch",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f24_f36/prob_gt_1inch_percent.png",
-      "size_bytes": 418326
+      "path": "products/maps/2026121718/12h/f24_f36/prob_gt_1inch_percent.png",
+      "size_bytes": 417441
     },
     {
       "duration_hours": 12,
@@ -3121,8 +3091,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 2 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f24_f36/prob_gt_2inch_percent.png",
-      "size_bytes": 413434
+      "path": "products/maps/2026121718/12h/f24_f36/prob_gt_2inch_percent.png",
+      "size_bytes": 413810
     },
     {
       "duration_hours": 12,
@@ -3133,8 +3103,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 3 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f24_f36/prob_gt_3inch_percent.png",
-      "size_bytes": 412827
+      "path": "products/maps/2026121718/12h/f24_f36/prob_gt_3inch_percent.png",
+      "size_bytes": 413475
     },
     {
       "duration_hours": 12,
@@ -3145,8 +3115,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > local 2-year ARI",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f24_f36/prob_gt_2yr12h_ari_percent.png",
-      "size_bytes": 415545
+      "path": "products/maps/2026121718/12h/f24_f36/prob_gt_2yr12h_ari_percent.png",
+      "size_bytes": 415511
     },
     {
       "duration_hours": 12,
@@ -3157,8 +3127,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > local 5-year ARI",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f24_f36/prob_gt_5yr12h_ari_percent.png",
-      "size_bytes": 414594
+      "path": "products/maps/2026121718/12h/f24_f36/prob_gt_5yr12h_ari_percent.png",
+      "size_bytes": 414836
     },
     {
       "duration_hours": 12,
@@ -3169,8 +3139,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Expected precipitation",
       "units": "inches",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f30_f42/expected_precip_mm.png",
-      "size_bytes": 406997
+      "path": "products/maps/2026121718/12h/f30_f42/expected_precip_mm.png",
+      "size_bytes": 406600
     },
     {
       "duration_hours": 12,
@@ -3181,8 +3151,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 0.5 inch",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f30_f42/prob_gt_0p5inch_percent.png",
-      "size_bytes": 427289
+      "path": "products/maps/2026121718/12h/f30_f42/prob_gt_0p5inch_percent.png",
+      "size_bytes": 428030
     },
     {
       "duration_hours": 12,
@@ -3193,8 +3163,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 1 inch",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f30_f42/prob_gt_1inch_percent.png",
-      "size_bytes": 418767
+      "path": "products/maps/2026121718/12h/f30_f42/prob_gt_1inch_percent.png",
+      "size_bytes": 418698
     },
     {
       "duration_hours": 12,
@@ -3205,8 +3175,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 2 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f30_f42/prob_gt_2inch_percent.png",
-      "size_bytes": 414308
+      "path": "products/maps/2026121718/12h/f30_f42/prob_gt_2inch_percent.png",
+      "size_bytes": 414226
     },
     {
       "duration_hours": 12,
@@ -3217,8 +3187,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 3 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f30_f42/prob_gt_3inch_percent.png",
-      "size_bytes": 413590
+      "path": "products/maps/2026121718/12h/f30_f42/prob_gt_3inch_percent.png",
+      "size_bytes": 413413
     },
     {
       "duration_hours": 12,
@@ -3229,8 +3199,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > local 2-year ARI",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f30_f42/prob_gt_2yr12h_ari_percent.png",
-      "size_bytes": 416197
+      "path": "products/maps/2026121718/12h/f30_f42/prob_gt_2yr12h_ari_percent.png",
+      "size_bytes": 416075
     },
     {
       "duration_hours": 12,
@@ -3241,8 +3211,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > local 5-year ARI",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f30_f42/prob_gt_5yr12h_ari_percent.png",
-      "size_bytes": 415100
+      "path": "products/maps/2026121718/12h/f30_f42/prob_gt_5yr12h_ari_percent.png",
+      "size_bytes": 415151
     },
     {
       "duration_hours": 12,
@@ -3253,8 +3223,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Expected precipitation",
       "units": "inches",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f36_f48/expected_precip_mm.png",
-      "size_bytes": 407760
+      "path": "products/maps/2026121718/12h/f36_f48/expected_precip_mm.png",
+      "size_bytes": 407362
     },
     {
       "duration_hours": 12,
@@ -3265,8 +3235,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 0.5 inch",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f36_f48/prob_gt_0p5inch_percent.png",
-      "size_bytes": 428864
+      "path": "products/maps/2026121718/12h/f36_f48/prob_gt_0p5inch_percent.png",
+      "size_bytes": 430368
     },
     {
       "duration_hours": 12,
@@ -3277,8 +3247,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 1 inch",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f36_f48/prob_gt_1inch_percent.png",
-      "size_bytes": 419878
+      "path": "products/maps/2026121718/12h/f36_f48/prob_gt_1inch_percent.png",
+      "size_bytes": 420480
     },
     {
       "duration_hours": 12,
@@ -3289,8 +3259,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 2 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f36_f48/prob_gt_2inch_percent.png",
-      "size_bytes": 414972
+      "path": "products/maps/2026121718/12h/f36_f48/prob_gt_2inch_percent.png",
+      "size_bytes": 415042
     },
     {
       "duration_hours": 12,
@@ -3301,8 +3271,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 3 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f36_f48/prob_gt_3inch_percent.png",
-      "size_bytes": 413477
+      "path": "products/maps/2026121718/12h/f36_f48/prob_gt_3inch_percent.png",
+      "size_bytes": 413710
     },
     {
       "duration_hours": 12,
@@ -3313,8 +3283,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > local 2-year ARI",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f36_f48/prob_gt_2yr12h_ari_percent.png",
-      "size_bytes": 416881
+      "path": "products/maps/2026121718/12h/f36_f48/prob_gt_2yr12h_ari_percent.png",
+      "size_bytes": 417490
     },
     {
       "duration_hours": 12,
@@ -3325,8 +3295,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > local 5-year ARI",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/12h/f36_f48/prob_gt_5yr12h_ari_percent.png",
-      "size_bytes": 415624
+      "path": "products/maps/2026121718/12h/f36_f48/prob_gt_5yr12h_ari_percent.png",
+      "size_bytes": 416347
     },
     {
       "duration_hours": 24,
@@ -3337,8 +3307,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Expected precipitation",
       "units": "inches",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f00_f24/expected_precip_mm.png",
-      "size_bytes": 410118
+      "path": "products/maps/2026121718/24h/f00_f24/expected_precip_mm.png",
+      "size_bytes": 408560
     },
     {
       "duration_hours": 24,
@@ -3349,8 +3319,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 0.5 inch",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f00_f24/prob_gt_0p5inch_percent.png",
-      "size_bytes": 427202
+      "path": "products/maps/2026121718/24h/f00_f24/prob_gt_0p5inch_percent.png",
+      "size_bytes": 426680
     },
     {
       "duration_hours": 24,
@@ -3361,8 +3331,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 1 inch",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f00_f24/prob_gt_1inch_percent.png",
-      "size_bytes": 418961
+      "path": "products/maps/2026121718/24h/f00_f24/prob_gt_1inch_percent.png",
+      "size_bytes": 421017
     },
     {
       "duration_hours": 24,
@@ -3373,8 +3343,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 2 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f00_f24/prob_gt_2inch_percent.png",
-      "size_bytes": 416682
+      "path": "products/maps/2026121718/24h/f00_f24/prob_gt_2inch_percent.png",
+      "size_bytes": 417966
     },
     {
       "duration_hours": 24,
@@ -3385,8 +3355,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 3 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f00_f24/prob_gt_3inch_percent.png",
-      "size_bytes": 414527
+      "path": "products/maps/2026121718/24h/f00_f24/prob_gt_3inch_percent.png",
+      "size_bytes": 415512
     },
     {
       "duration_hours": 24,
@@ -3397,8 +3367,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 5 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f00_f24/prob_gt_5inch_percent.png",
-      "size_bytes": 412877
+      "path": "products/maps/2026121718/24h/f00_f24/prob_gt_5inch_percent.png",
+      "size_bytes": 413331
     },
     {
       "duration_hours": 24,
@@ -3409,8 +3379,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > local 2-year ARI",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f00_f24/prob_gt_2yr24h_ari_percent.png",
-      "size_bytes": 414743
+      "path": "products/maps/2026121718/24h/f00_f24/prob_gt_2yr24h_ari_percent.png",
+      "size_bytes": 415693
     },
     {
       "duration_hours": 24,
@@ -3421,8 +3391,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > local 5-year ARI",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f00_f24/prob_gt_5yr24h_ari_percent.png",
-      "size_bytes": 414349
+      "path": "products/maps/2026121718/24h/f00_f24/prob_gt_5yr24h_ari_percent.png",
+      "size_bytes": 414994
     },
     {
       "duration_hours": 24,
@@ -3433,8 +3403,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Expected precipitation",
       "units": "inches",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f06_f30/expected_precip_mm.png",
-      "size_bytes": 410205
+      "path": "products/maps/2026121718/24h/f06_f30/expected_precip_mm.png",
+      "size_bytes": 409494
     },
     {
       "duration_hours": 24,
@@ -3445,8 +3415,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 0.5 inch",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f06_f30/prob_gt_0p5inch_percent.png",
-      "size_bytes": 429059
+      "path": "products/maps/2026121718/24h/f06_f30/prob_gt_0p5inch_percent.png",
+      "size_bytes": 429326
     },
     {
       "duration_hours": 24,
@@ -3457,8 +3427,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 1 inch",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f06_f30/prob_gt_1inch_percent.png",
-      "size_bytes": 421381
+      "path": "products/maps/2026121718/24h/f06_f30/prob_gt_1inch_percent.png",
+      "size_bytes": 423177
     },
     {
       "duration_hours": 24,
@@ -3469,8 +3439,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 2 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f06_f30/prob_gt_2inch_percent.png",
-      "size_bytes": 417950
+      "path": "products/maps/2026121718/24h/f06_f30/prob_gt_2inch_percent.png",
+      "size_bytes": 418017
     },
     {
       "duration_hours": 24,
@@ -3481,8 +3451,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 3 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f06_f30/prob_gt_3inch_percent.png",
-      "size_bytes": 415551
+      "path": "products/maps/2026121718/24h/f06_f30/prob_gt_3inch_percent.png",
+      "size_bytes": 415304
     },
     {
       "duration_hours": 24,
@@ -3493,8 +3463,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 5 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f06_f30/prob_gt_5inch_percent.png",
-      "size_bytes": 413139
+      "path": "products/maps/2026121718/24h/f06_f30/prob_gt_5inch_percent.png",
+      "size_bytes": 413281
     },
     {
       "duration_hours": 24,
@@ -3505,8 +3475,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > local 2-year ARI",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f06_f30/prob_gt_2yr24h_ari_percent.png",
-      "size_bytes": 415751
+      "path": "products/maps/2026121718/24h/f06_f30/prob_gt_2yr24h_ari_percent.png",
+      "size_bytes": 416171
     },
     {
       "duration_hours": 24,
@@ -3517,8 +3487,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > local 5-year ARI",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f06_f30/prob_gt_5yr24h_ari_percent.png",
-      "size_bytes": 414837
+      "path": "products/maps/2026121718/24h/f06_f30/prob_gt_5yr24h_ari_percent.png",
+      "size_bytes": 415030
     },
     {
       "duration_hours": 24,
@@ -3529,8 +3499,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Expected precipitation",
       "units": "inches",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f12_f36/expected_precip_mm.png",
-      "size_bytes": 410254
+      "path": "products/maps/2026121718/24h/f12_f36/expected_precip_mm.png",
+      "size_bytes": 410074
     },
     {
       "duration_hours": 24,
@@ -3541,8 +3511,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 0.5 inch",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f12_f36/prob_gt_0p5inch_percent.png",
-      "size_bytes": 429950
+      "path": "products/maps/2026121718/24h/f12_f36/prob_gt_0p5inch_percent.png",
+      "size_bytes": 432250
     },
     {
       "duration_hours": 24,
@@ -3553,8 +3523,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 1 inch",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f12_f36/prob_gt_1inch_percent.png",
-      "size_bytes": 423125
+      "path": "products/maps/2026121718/24h/f12_f36/prob_gt_1inch_percent.png",
+      "size_bytes": 423980
     },
     {
       "duration_hours": 24,
@@ -3565,8 +3535,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 2 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f12_f36/prob_gt_2inch_percent.png",
-      "size_bytes": 418400
+      "path": "products/maps/2026121718/24h/f12_f36/prob_gt_2inch_percent.png",
+      "size_bytes": 418034
     },
     {
       "duration_hours": 24,
@@ -3577,8 +3547,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 3 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f12_f36/prob_gt_3inch_percent.png",
-      "size_bytes": 415124
+      "path": "products/maps/2026121718/24h/f12_f36/prob_gt_3inch_percent.png",
+      "size_bytes": 414913
     },
     {
       "duration_hours": 24,
@@ -3589,8 +3559,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 5 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f12_f36/prob_gt_5inch_percent.png",
-      "size_bytes": 412773
+      "path": "products/maps/2026121718/24h/f12_f36/prob_gt_5inch_percent.png",
+      "size_bytes": 413352
     },
     {
       "duration_hours": 24,
@@ -3601,8 +3571,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > local 2-year ARI",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f12_f36/prob_gt_2yr24h_ari_percent.png",
-      "size_bytes": 416079
+      "path": "products/maps/2026121718/24h/f12_f36/prob_gt_2yr24h_ari_percent.png",
+      "size_bytes": 416238
     },
     {
       "duration_hours": 24,
@@ -3613,8 +3583,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > local 5-year ARI",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f12_f36/prob_gt_5yr24h_ari_percent.png",
-      "size_bytes": 414628
+      "path": "products/maps/2026121718/24h/f12_f36/prob_gt_5yr24h_ari_percent.png",
+      "size_bytes": 415120
     },
     {
       "duration_hours": 24,
@@ -3625,8 +3595,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Expected precipitation",
       "units": "inches",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f18_f42/expected_precip_mm.png",
-      "size_bytes": 411275
+      "path": "products/maps/2026121718/24h/f18_f42/expected_precip_mm.png",
+      "size_bytes": 410631
     },
     {
       "duration_hours": 24,
@@ -3637,8 +3607,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 0.5 inch",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f18_f42/prob_gt_0p5inch_percent.png",
-      "size_bytes": 432454
+      "path": "products/maps/2026121718/24h/f18_f42/prob_gt_0p5inch_percent.png",
+      "size_bytes": 433103
     },
     {
       "duration_hours": 24,
@@ -3649,8 +3619,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 1 inch",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f18_f42/prob_gt_1inch_percent.png",
-      "size_bytes": 425064
+      "path": "products/maps/2026121718/24h/f18_f42/prob_gt_1inch_percent.png",
+      "size_bytes": 424563
     },
     {
       "duration_hours": 24,
@@ -3661,8 +3631,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 2 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f18_f42/prob_gt_2inch_percent.png",
-      "size_bytes": 418664
+      "path": "products/maps/2026121718/24h/f18_f42/prob_gt_2inch_percent.png",
+      "size_bytes": 418346
     },
     {
       "duration_hours": 24,
@@ -3673,8 +3643,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 3 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f18_f42/prob_gt_3inch_percent.png",
-      "size_bytes": 415741
+      "path": "products/maps/2026121718/24h/f18_f42/prob_gt_3inch_percent.png",
+      "size_bytes": 414775
     },
     {
       "duration_hours": 24,
@@ -3685,8 +3655,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 5 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f18_f42/prob_gt_5inch_percent.png",
-      "size_bytes": 413268
+      "path": "products/maps/2026121718/24h/f18_f42/prob_gt_5inch_percent.png",
+      "size_bytes": 413227
     },
     {
       "duration_hours": 24,
@@ -3697,8 +3667,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > local 2-year ARI",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f18_f42/prob_gt_2yr24h_ari_percent.png",
-      "size_bytes": 416975
+      "path": "products/maps/2026121718/24h/f18_f42/prob_gt_2yr24h_ari_percent.png",
+      "size_bytes": 416916
     },
     {
       "duration_hours": 24,
@@ -3709,8 +3679,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > local 5-year ARI",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f18_f42/prob_gt_5yr24h_ari_percent.png",
-      "size_bytes": 415540
+      "path": "products/maps/2026121718/24h/f18_f42/prob_gt_5yr24h_ari_percent.png",
+      "size_bytes": 415244
     },
     {
       "duration_hours": 24,
@@ -3721,8 +3691,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Expected precipitation",
       "units": "inches",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f24_f48/expected_precip_mm.png",
-      "size_bytes": 411209
+      "path": "products/maps/2026121718/24h/f24_f48/expected_precip_mm.png",
+      "size_bytes": 410455
     },
     {
       "duration_hours": 24,
@@ -3733,8 +3703,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 0.5 inch",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f24_f48/prob_gt_0p5inch_percent.png",
-      "size_bytes": 432879
+      "path": "products/maps/2026121718/24h/f24_f48/prob_gt_0p5inch_percent.png",
+      "size_bytes": 434576
     },
     {
       "duration_hours": 24,
@@ -3745,8 +3715,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 1 inch",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f24_f48/prob_gt_1inch_percent.png",
-      "size_bytes": 425835
+      "path": "products/maps/2026121718/24h/f24_f48/prob_gt_1inch_percent.png",
+      "size_bytes": 425273
     },
     {
       "duration_hours": 24,
@@ -3757,8 +3727,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 2 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f24_f48/prob_gt_2inch_percent.png",
-      "size_bytes": 418890
+      "path": "products/maps/2026121718/24h/f24_f48/prob_gt_2inch_percent.png",
+      "size_bytes": 418394
     },
     {
       "duration_hours": 24,
@@ -3769,8 +3739,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 3 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f24_f48/prob_gt_3inch_percent.png",
-      "size_bytes": 415083
+      "path": "products/maps/2026121718/24h/f24_f48/prob_gt_3inch_percent.png",
+      "size_bytes": 414814
     },
     {
       "duration_hours": 24,
@@ -3781,8 +3751,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > 5 inches",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f24_f48/prob_gt_5inch_percent.png",
-      "size_bytes": 412831
+      "path": "products/maps/2026121718/24h/f24_f48/prob_gt_5inch_percent.png",
+      "size_bytes": 413035
     },
     {
       "duration_hours": 24,
@@ -3793,8 +3763,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > local 2-year ARI",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f24_f48/prob_gt_2yr24h_ari_percent.png",
-      "size_bytes": 417658
+      "path": "products/maps/2026121718/24h/f24_f48/prob_gt_2yr24h_ari_percent.png",
+      "size_bytes": 417944
     },
     {
       "duration_hours": 24,
@@ -3805,8 +3775,8 @@ window.HRRR_MAP_CATALOG = {
       "label": "Probability > local 5-year ARI",
       "units": "%",
       "kind": "image",
-      "path": "products/maps/2026121712/24h/f24_f48/prob_gt_5yr24h_ari_percent.png",
-      "size_bytes": 415373
+      "path": "products/maps/2026121718/24h/f24_f48/prob_gt_5yr24h_ari_percent.png",
+      "size_bytes": 416109
     }
   ]
 };
