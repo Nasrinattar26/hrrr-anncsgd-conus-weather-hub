@@ -1,9 +1,17 @@
 {
   "schema_version": 1,
-  "latest_initialization": "2026122218",
+  "latest_initialization": "2026122300",
   "retention_count": 3,
-  "updated_utc": "2026-12-22T20:19:53.430094+00:00",
+  "updated_utc": "2026-12-23T02:19:53.520498+00:00",
   "runs": [
+    {
+      "init": "2026122300",
+      "map_catalog": "data/forecast-runs/2026122300/map_catalog.json",
+      "gif_manifest": "products/gifs/2026122300/manifest.json",
+      "grib_manifest": "products/grib2/2026122300/manifest.json",
+      "map_count": 145,
+      "display_amount_units": "inches"
+    },
     {
       "init": "2026122218",
       "map_catalog": "data/forecast-runs/2026122218/map_catalog.json",
@@ -18,14 +26,6 @@
       "gif_manifest": "products/gifs/2026122212/manifest.json",
       "grib_manifest": "products/grib2/2026122212/manifest.json",
       "map_count": 147,
-      "display_amount_units": "inches"
-    },
-    {
-      "init": "2026122206",
-      "map_catalog": "data/forecast-runs/2026122206/map_catalog.json",
-      "gif_manifest": "products/gifs/2026122206/manifest.json",
-      "grib_manifest": "products/grib2/2026122206/manifest.json",
-      "map_count": 145,
       "display_amount_units": "inches"
     }
   ]
