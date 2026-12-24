@@ -1,0 +1,12 @@
+{
+  "schema_version": 3,
+  "status": "waiting",
+  "hrrr_init": "2026122400",
+  "gefs_init": "2026122400",
+  "matching_policy": "same_initialization",
+  "initialization_offset_hours": 0,
+  "generated_utc": "2026-12-24T02:19:43.627575+00:00",
+  "render_version": "forecast-comparison-v5-same-initialization",
+  "message": "Waiting for complete GEFS and HRRR products from the same initialization. No older GEFS cycle is substituted.",
+  "durations": {}
+}
