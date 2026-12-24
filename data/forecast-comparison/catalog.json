@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
   "latest_hrrr_initialization": "2026122400",
-  "latest_ready_initialization": "2026122318",
-  "generated_utc": "2026-12-24T02:19:43.629601+00:00",
+  "latest_ready_initialization": "2026122400",
+  "generated_utc": "2026-12-24T06:13:20.442011+00:00",
   "runs": [
     {
       "init": "2026122400",
       "gefs_init": "2026122400",
-      "status": "waiting",
+      "status": "ready",
       "matching_policy": "same_initialization",
       "manifest": "data/forecast-comparison/runs/2026122400.json"
     },
