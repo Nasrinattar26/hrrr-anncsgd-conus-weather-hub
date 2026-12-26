@@ -9,26 +9,26 @@
         "gefs": {
           "by_ending_lead": {
             "6": {
-              "correlation": 0.43527809647096527,
-              "mae_mm": 0.06452122609767783,
-              "mean_bias_mm": -0.013370570178698011,
-              "mean_crps_mm": 0.04237066978109251,
-              "mean_forecast_mm": 0.03850658867289258,
-              "mean_observation_mm": 0.051877158851590596,
+              "correlation": 0.4333402885123596,
+              "mae_mm": 0.02700461704311103,
+              "mean_bias_mm": 0.006301618658128324,
+              "mean_crps_mm": 0.011930336050768991,
+              "mean_forecast_mm": 0.020590550987080042,
+              "mean_observation_mm": 0.014288932328951719,
               "reference_available": true,
-              "rmse_mm": 0.33258654612871486,
+              "rmse_mm": 0.16090713257037584,
               "sample_count": 13318,
               "thresholds": [
                 {
-                  "brier_decomposition_residual": 1.415423641987758e-07,
-                  "brier_reliability_10bin": 7.713397038316893e-11,
+                  "brier_decomposition_residual": 9.951251187176383e-11,
+                  "brier_reliability_10bin": 3.2937369172472217e-12,
                   "brier_resolution_10bin": 0.0,
-                  "brier_score": 1.4161949816915896e-07,
-                  "brier_skill_score": 0.999327943754881,
+                  "brier_score": 1.0280624878901106e-10,
+                  "brier_skill_score": 0.999999512132281,
                   "brier_uncertainty": 0.0,
                   "correct_negatives": 13318,
                   "csi": null,
-                  "ece_10bin": 8.782594740916202e-06,
+                  "ece_10bin": 1.814865536960582e-06,
                   "equitable_threat_score": null,
                   "events": 0,
                   "f1": null,
@@ -36,7 +36,7 @@
                   "false_alarms": 0,
                   "frequency_bias": null,
                   "hits": 0,
-                  "mean_probability": 8.782594740916319e-06,
+                  "mean_probability": 1.814865536960572e-06,
                   "misses": 0,
                   "non_events": 13318,
                   "normalized_brier_reliability": null,
@@ -49,7 +49,7 @@
                     {
                       "count": 13318,
                       "lower_probability": 0.0,
-                      "mean_probability": 8.782594740916202e-06,
+                      "mean_probability": 1.814865536960582e-06,
                       "observed_event_count": 0,
                       "observed_frequency": 0.0,
                       "upper_inclusive": false,
@@ -141,15 +141,15 @@
                   "threshold_mm": 12.7
                 },
                 {
-                  "brier_decomposition_residual": 3.4946989121933452e-12,
-                  "brier_reliability_10bin": 7.288053098709073e-16,
+                  "brier_decomposition_residual": 1.960360498408562e-16,
+                  "brier_reliability_10bin": 2.7703435044785557e-18,
                   "brier_resolution_10bin": 0.0,
-                  "brier_score": 3.495427717503216e-12,
-                  "brier_skill_score": 0.9999997705816708,
+                  "brier_score": 1.9880639334533477e-16,
+                  "brier_skill_score": 0.9999999999869515,
                   "brier_uncertainty": 0.0,
                   "correct_negatives": 13318,
                   "csi": null,
-                  "ece_10bin": 2.6996394386489972e-08,
+                  "ece_10bin": 1.664434890429348e-09,
                   "equitable_threat_score": null,
                   "events": 0,
                   "f1": null,
@@ -157,7 +157,7 @@
                   "false_alarms": 0,
                   "frequency_bias": null,
                   "hits": 0,
-                  "mean_probability": 2.6996394386490158e-08,
+                  "mean_probability": 1.664434890429376e-09,
                   "misses": 0,
                   "non_events": 13318,
                   "normalized_brier_reliability": null,
@@ -170,7 +170,7 @@
                     {
                       "count": 13318,
                       "lower_probability": 0.0,
-                      "mean_probability": 2.6996394386489972e-08,
+                      "mean_probability": 1.664434890429348e-09,
                       "observed_event_count": 0,
                       "observed_frequency": 0.0,
                       "upper_inclusive": false,
@@ -262,15 +262,15 @@
                   "threshold_mm": 25.4
                 },
                 {
-                  "brier_decomposition_residual": 3.7330514161457813e-22,
-                  "brier_reliability_10bin": 5.69289076339162e-26,
+                  "brier_decomposition_residual": 1.6950789835957915e-26,
+                  "brier_reliability_10bin": 6.823559134406279e-29,
                   "brier_resolution_10bin": 0.0,
-                  "brier_score": 3.7336207052221203e-22,
-                  "brier_skill_score": 0.9999999999999992,
+                  "brier_score": 1.7019025427301978e-26,
+                  "brier_skill_score": 1.0,
                   "brier_uncertainty": 0.0,
                   "correct_negatives": 13318,
                   "csi": null,
-                  "ece_10bin": 2.385977946962549e-13,
+                  "ece_10bin": 8.260483723370126e-15,
                   "equitable_threat_score": null,
                   "events": 0,
                   "f1": null,
@@ -278,7 +278,7 @@
                   "false_alarms": 0,
                   "frequency_bias": null,
                   "hits": 0,
-                  "mean_probability": 2.385977946962556e-13,
+                  "mean_probability": 8.26048372337017e-15,
                   "misses": 0,
                   "non_events": 13318,
                   "normalized_brier_reliability": null,
@@ -291,7 +291,7 @@
                     {
                       "count": 13318,
                       "lower_probability": 0.0,
-                      "mean_probability": 2.385977946962549e-13,
+                      "mean_probability": 8.260483723370126e-15,
                       "observed_event_count": 0,
                       "observed_frequency": 0.0,
                       "upper_inclusive": false,
@@ -386,26 +386,26 @@
             }
           },
           "pooled": {
-            "correlation": 0.43527809647096527,
-            "mae_mm": 0.06452122609767783,
-            "mean_bias_mm": -0.013370570178698011,
-            "mean_crps_mm": 0.04237066978109251,
-            "mean_forecast_mm": 0.03850658867289258,
-            "mean_observation_mm": 0.051877158851590596,
+            "correlation": 0.4333402885123596,
+            "mae_mm": 0.02700461704311103,
+            "mean_bias_mm": 0.006301618658128324,
+            "mean_crps_mm": 0.011930336050768991,
+            "mean_forecast_mm": 0.020590550987080042,
+            "mean_observation_mm": 0.014288932328951719,
             "reference_available": true,
-            "rmse_mm": 0.33258654612871486,
+            "rmse_mm": 0.16090713257037584,
             "sample_count": 13318,
             "thresholds": [
               {
-                "brier_decomposition_residual": 1.415423641987758e-07,
-                "brier_reliability_10bin": 7.713397038316893e-11,
+                "brier_decomposition_residual": 9.951251187176383e-11,
+                "brier_reliability_10bin": 3.2937369172472217e-12,
                 "brier_resolution_10bin": 0.0,
-                "brier_score": 1.4161949816915896e-07,
-                "brier_skill_score": 0.999327943754881,
+                "brier_score": 1.0280624878901106e-10,
+                "brier_skill_score": 0.999999512132281,
                 "brier_uncertainty": 0.0,
                 "correct_negatives": 13318,
                 "csi": null,
-                "ece_10bin": 8.782594740916202e-06,
+                "ece_10bin": 1.814865536960582e-06,
                 "equitable_threat_score": null,
                 "events": 0,
                 "f1": null,
@@ -413,7 +413,7 @@
                 "false_alarms": 0,
                 "frequency_bias": null,
                 "hits": 0,
-                "mean_probability": 8.782594740916319e-06,
+                "mean_probability": 1.814865536960572e-06,
                 "misses": 0,
                 "non_events": 13318,
                 "normalized_brier_reliability": null,
@@ -426,7 +426,7 @@
                   {
                     "count": 13318,
                     "lower_probability": 0.0,
-                    "mean_probability": 8.782594740916202e-06,
+                    "mean_probability": 1.814865536960582e-06,
                     "observed_event_count": 0,
                     "observed_frequency": 0.0,
                     "upper_inclusive": false,
@@ -518,15 +518,15 @@
                 "threshold_mm": 12.7
               },
               {
-                "brier_decomposition_residual": 3.4946989121933452e-12,
-                "brier_reliability_10bin": 7.288053098709073e-16,
+                "brier_decomposition_residual": 1.960360498408562e-16,
+                "brier_reliability_10bin": 2.7703435044785557e-18,
                 "brier_resolution_10bin": 0.0,
-                "brier_score": 3.495427717503216e-12,
-                "brier_skill_score": 0.9999997705816708,
+                "brier_score": 1.9880639334533477e-16,
+                "brier_skill_score": 0.9999999999869515,
                 "brier_uncertainty": 0.0,
                 "correct_negatives": 13318,
                 "csi": null,
-                "ece_10bin": 2.6996394386489972e-08,
+                "ece_10bin": 1.664434890429348e-09,
                 "equitable_threat_score": null,
                 "events": 0,
                 "f1": null,
@@ -534,7 +534,7 @@
                 "false_alarms": 0,
                 "frequency_bias": null,
                 "hits": 0,
-                "mean_probability": 2.6996394386490158e-08,
+                "mean_probability": 1.664434890429376e-09,
                 "misses": 0,
                 "non_events": 13318,
                 "normalized_brier_reliability": null,
@@ -547,7 +547,7 @@
                   {
                     "count": 13318,
                     "lower_probability": 0.0,
-                    "mean_probability": 2.6996394386489972e-08,
+                    "mean_probability": 1.664434890429348e-09,
                     "observed_event_count": 0,
                     "observed_frequency": 0.0,
                     "upper_inclusive": false,
@@ -639,15 +639,15 @@
                 "threshold_mm": 25.4
               },
               {
-                "brier_decomposition_residual": 3.7330514161457813e-22,
-                "brier_reliability_10bin": 5.69289076339162e-26,
+                "brier_decomposition_residual": 1.6950789835957915e-26,
+                "brier_reliability_10bin": 6.823559134406279e-29,
                 "brier_resolution_10bin": 0.0,
-                "brier_score": 3.7336207052221203e-22,
-                "brier_skill_score": 0.9999999999999992,
+                "brier_score": 1.7019025427301978e-26,
+                "brier_skill_score": 1.0,
                 "brier_uncertainty": 0.0,
                 "correct_negatives": 13318,
                 "csi": null,
-                "ece_10bin": 2.385977946962549e-13,
+                "ece_10bin": 8.260483723370126e-15,
                 "equitable_threat_score": null,
                 "events": 0,
                 "f1": null,
@@ -655,7 +655,7 @@
                 "false_alarms": 0,
                 "frequency_bias": null,
                 "hits": 0,
-                "mean_probability": 2.385977946962556e-13,
+                "mean_probability": 8.26048372337017e-15,
                 "misses": 0,
                 "non_events": 13318,
                 "normalized_brier_reliability": null,
@@ -668,7 +668,7 @@
                   {
                     "count": 13318,
                     "lower_probability": 0.0,
-                    "mean_probability": 2.385977946962549e-13,
+                    "mean_probability": 8.260483723370126e-15,
                     "observed_event_count": 0,
                     "observed_frequency": 0.0,
                     "upper_inclusive": false,
@@ -765,26 +765,26 @@
         "hrrr": {
           "by_ending_lead": {
             "6": {
-              "correlation": 0.6419245444986823,
-              "mae_mm": 0.062098654567395904,
-              "mean_bias_mm": 0.004630497415855086,
-              "mean_crps_mm": 0.033825336626561876,
-              "mean_forecast_mm": 0.05650765626744568,
-              "mean_observation_mm": 0.051877158851590596,
+              "correlation": 0.5365951197600702,
+              "mae_mm": 0.03226173188047013,
+              "mean_bias_mm": 0.010395241937152386,
+              "mean_crps_mm": 0.012363118120691836,
+              "mean_forecast_mm": 0.024684174266104104,
+              "mean_observation_mm": 0.014288932328951719,
               "reference_available": true,
-              "rmse_mm": 0.2847772846185787,
+              "rmse_mm": 0.1563665007722582,
               "sample_count": 13318,
               "thresholds": [
                 {
-                  "brier_decomposition_residual": 1.5899826730942027e-08,
-                  "brier_reliability_10bin": 3.152877948946678e-10,
+                  "brier_decomposition_residual": 3.5409212433391754e-10,
+                  "brier_reliability_10bin": 6.240192911163657e-12,
                   "brier_resolution_10bin": 0.0,
-                  "brier_score": 1.6215114525836694e-08,
-                  "brier_skill_score": 0.9999230510690739,
+                  "brier_score": 3.603323172450812e-10,
+                  "brier_skill_score": 0.9999982900406564,
                   "brier_uncertainty": 0.0,
                   "correct_negatives": 13318,
                   "csi": null,
-                  "ece_10bin": 1.7756345200932195e-05,
+                  "ece_10bin": 2.498037812196536e-06,
                   "equitable_threat_score": null,
                   "events": 0,
                   "f1": null,
@@ -792,7 +792,7 @@
                   "false_alarms": 0,
                   "frequency_bias": null,
                   "hits": 0,
-                  "mean_probability": 1.77563452009322e-05,
+                  "mean_probability": 2.4980378121965426e-06,
                   "misses": 0,
                   "non_events": 13318,
                   "normalized_brier_reliability": null,
@@ -805,7 +805,7 @@
                     {
                       "count": 13318,
                       "lower_probability": 0.0,
-                      "mean_probability": 1.7756345200932195e-05,
+                      "mean_probability": 2.498037812196536e-06,
                       "observed_event_count": 0,
                       "observed_frequency": 0.0,
                       "upper_inclusive": false,
@@ -897,15 +897,15 @@
                   "threshold_mm": 12.7
                 },
                 {
-                  "brier_decomposition_residual": 1.912210874401623e-12,
-                  "brier_reliability_10bin": 9.393242848453495e-15,
+                  "brier_decomposition_residual": 3.6844027258424174e-15,
+                  "brier_reliability_10bin": 3.867155014703979e-17,
                   "brier_resolution_10bin": 0.0,
-                  "brier_score": 1.9216041172500763e-12,
-                  "brier_skill_score": 0.9999998738777507,
+                  "brier_score": 3.723074275989457e-15,
+                  "brier_skill_score": 0.9999999997556404,
                   "brier_uncertainty": 0.0,
                   "correct_negatives": 13318,
                   "csi": null,
-                  "ece_10bin": 9.691874353525996e-08,
+                  "ece_10bin": 6.21864536270077e-09,
                   "equitable_threat_score": null,
                   "events": 0,
                   "f1": null,
@@ -913,7 +913,7 @@
                   "false_alarms": 0,
                   "frequency_bias": null,
                   "hits": 0,
-                  "mean_probability": 9.691874353525997e-08,
+                  "mean_probability": 6.218645362700774e-09,
                   "misses": 0,
                   "non_events": 13318,
                   "normalized_brier_reliability": null,
@@ -926,7 +926,7 @@
                     {
                       "count": 13318,
                       "lower_probability": 0.0,
-                      "mean_probability": 9.691874353525996e-08,
+                      "mean_probability": 6.21864536270077e-09,
                       "observed_event_count": 0,
                       "observed_frequency": 0.0,
                       "upper_inclusive": false,
@@ -1018,15 +1018,15 @@
                   "threshold_mm": 25.4
                 },
                 {
-                  "brier_decomposition_residual": 3.8429246859696105e-19,
-                  "brier_reliability_10bin": 6.798802440056481e-22,
+                  "brier_decomposition_residual": 6.480973180230928e-24,
+                  "brier_reliability_10bin": 1.8491573791537892e-26,
                   "brier_resolution_10bin": 0.0,
-                  "brier_score": 3.849723488409667e-19,
-                  "brier_skill_score": 0.9999999999991682,
+                  "brier_score": 6.499464754022466e-24,
+                  "brier_skill_score": 1.0,
                   "brier_uncertainty": 0.0,
                   "correct_negatives": 13318,
                   "csi": null,
-                  "ece_10bin": 2.6074513303332205e-11,
+                  "ece_10bin": 1.3598372620110795e-13,
                   "equitable_threat_score": null,
                   "events": 0,
                   "f1": null,
@@ -1034,7 +1034,7 @@
                   "false_alarms": 0,
                   "frequency_bias": null,
                   "hits": 0,
-                  "mean_probability": 2.6074513303332208e-11,
+                  "mean_probability": 1.3598372620110802e-13,
                   "misses": 0,
                   "non_events": 13318,
                   "normalized_brier_reliability": null,
@@ -1047,7 +1047,7 @@
                     {
                       "count": 13318,
                       "lower_probability": 0.0,
-                      "mean_probability": 2.6074513303332205e-11,
+                      "mean_probability": 1.3598372620110795e-13,
                       "observed_event_count": 0,
                       "observed_frequency": 0.0,
                       "upper_inclusive": false,
@@ -1142,26 +1142,26 @@
             }
           },
           "pooled": {
-            "correlation": 0.6419245444986823,
-            "mae_mm": 0.062098654567395904,
-            "mean_bias_mm": 0.004630497415855086,
-            "mean_crps_mm": 0.033825336626561876,
-            "mean_forecast_mm": 0.05650765626744568,
-            "mean_observation_mm": 0.051877158851590596,
+            "correlation": 0.5365951197600702,
+            "mae_mm": 0.03226173188047013,
+            "mean_bias_mm": 0.010395241937152386,
+            "mean_crps_mm": 0.012363118120691836,
+            "mean_forecast_mm": 0.024684174266104104,
+            "mean_observation_mm": 0.014288932328951719,
             "reference_available": true,
-            "rmse_mm": 0.2847772846185787,
+            "rmse_mm": 0.1563665007722582,
             "sample_count": 13318,
             "thresholds": [
               {
-                "brier_decomposition_residual": 1.5899826730942027e-08,
-                "brier_reliability_10bin": 3.152877948946678e-10,
+                "brier_decomposition_residual": 3.5409212433391754e-10,
+                "brier_reliability_10bin": 6.240192911163657e-12,
                 "brier_resolution_10bin": 0.0,
-                "brier_score": 1.6215114525836694e-08,
-                "brier_skill_score": 0.9999230510690739,
+                "brier_score": 3.603323172450812e-10,
+                "brier_skill_score": 0.9999982900406564,
                 "brier_uncertainty": 0.0,
                 "correct_negatives": 13318,
                 "csi": null,
-                "ece_10bin": 1.7756345200932195e-05,
+                "ece_10bin": 2.498037812196536e-06,
                 "equitable_threat_score": null,
                 "events": 0,
                 "f1": null,
@@ -1169,7 +1169,7 @@
                 "false_alarms": 0,
                 "frequency_bias": null,
                 "hits": 0,
-                "mean_probability": 1.77563452009322e-05,
+                "mean_probability": 2.4980378121965426e-06,
                 "misses": 0,
                 "non_events": 13318,
                 "normalized_brier_reliability": null,
@@ -1182,7 +1182,7 @@
                   {
                     "count": 13318,
                     "lower_probability": 0.0,
-                    "mean_probability": 1.7756345200932195e-05,
+                    "mean_probability": 2.498037812196536e-06,
                     "observed_event_count": 0,
                     "observed_frequency": 0.0,
                     "upper_inclusive": false,
@@ -1274,15 +1274,15 @@
                 "threshold_mm": 12.7
               },
               {
-                "brier_decomposition_residual": 1.912210874401623e-12,
-                "brier_reliability_10bin": 9.393242848453495e-15,
+                "brier_decomposition_residual": 3.6844027258424174e-15,
+                "brier_reliability_10bin": 3.867155014703979e-17,
                 "brier_resolution_10bin": 0.0,
-                "brier_score": 1.9216041172500763e-12,
-                "brier_skill_score": 0.9999998738777507,
+                "brier_score": 3.723074275989457e-15,
+                "brier_skill_score": 0.9999999997556404,
                 "brier_uncertainty": 0.0,
                 "correct_negatives": 13318,
                 "csi": null,
-                "ece_10bin": 9.691874353525996e-08,
+                "ece_10bin": 6.21864536270077e-09,
                 "equitable_threat_score": null,
                 "events": 0,
                 "f1": null,
@@ -1290,7 +1290,7 @@
                 "false_alarms": 0,
                 "frequency_bias": null,
                 "hits": 0,
-                "mean_probability": 9.691874353525997e-08,
+                "mean_probability": 6.218645362700774e-09,
                 "misses": 0,
                 "non_events": 13318,
                 "normalized_brier_reliability": null,
@@ -1303,7 +1303,7 @@
                   {
                     "count": 13318,
                     "lower_probability": 0.0,
-                    "mean_probability": 9.691874353525996e-08,
+                    "mean_probability": 6.21864536270077e-09,
                     "observed_event_count": 0,
                     "observed_frequency": 0.0,
                     "upper_inclusive": false,
@@ -1395,15 +1395,15 @@
                 "threshold_mm": 25.4
               },
               {
-                "brier_decomposition_residual": 3.8429246859696105e-19,
-                "brier_reliability_10bin": 6.798802440056481e-22,
+                "brier_decomposition_residual": 6.480973180230928e-24,
+                "brier_reliability_10bin": 1.8491573791537892e-26,
                 "brier_resolution_10bin": 0.0,
-                "brier_score": 3.849723488409667e-19,
-                "brier_skill_score": 0.9999999999991682,
+                "brier_score": 6.499464754022466e-24,
+                "brier_skill_score": 1.0,
                 "brier_uncertainty": 0.0,
                 "correct_negatives": 13318,
                 "csi": null,
-                "ece_10bin": 2.6074513303332205e-11,
+                "ece_10bin": 1.3598372620110795e-13,
                 "equitable_threat_score": null,
                 "events": 0,
                 "f1": null,
@@ -1411,7 +1411,7 @@
                 "false_alarms": 0,
                 "frequency_bias": null,
                 "hits": 0,
-                "mean_probability": 2.6074513303332208e-11,
+                "mean_probability": 1.3598372620110802e-13,
                 "misses": 0,
                 "non_events": 13318,
                 "normalized_brier_reliability": null,
@@ -1424,7 +1424,7 @@
                   {
                     "count": 13318,
                     "lower_probability": 0.0,
-                    "mean_probability": 2.6074513303332205e-11,
+                    "mean_probability": 1.3598372620110795e-13,
                     "observed_event_count": 0,
                     "observed_frequency": 0.0,
                     "upper_inclusive": false,
@@ -1529,8 +1529,8 @@
           "observation_complete": true,
           "start_fhr": 0,
           "valid_cells": 13318,
-          "valid_end": "2026-12-26T00:00:00Z",
-          "valid_start": "2026-12-25T18:00:00Z"
+          "valid_end": "2026-12-26T06:00:00Z",
+          "valid_start": "2026-12-26T00:00:00Z"
         }
       ]
     }
@@ -1548,7 +1548,7 @@
     "hrrr_generation_model_names": {
       "6": "ann_csgd_hrrr_mrms_6h_v1_best.keras"
     },
-    "init": "2026122518",
+    "init": "2026122600",
     "kind": "operational",
     "observation_note": "A complete cycle has 8 six-hour, 7 twelve-hour and 5 twenty-four-hour windows, each with full canonical land coverage. Partial cycles and masked cells are identified; unverified periods are not scored.",
     "pending_diagnostics": [
@@ -1563,140 +1563,140 @@
     "sample_note": "Same initialization, duration, valid interval, common 0.25\u00b0 CONUS grid and finite nonnegative MRMS land observations. Scores give equal weight to retained point\u2013window pairs; examples are dependent.",
     "score_units": "CRPS/MAE/RMSE/bias in mm; probabilities and skill scores as fractions.",
     "status": "PARTIAL",
-    "title": "Issued operational forecasts 2026122518",
-    "verified_utc": "2026-12-26T02:07:10.714415+00:00",
+    "title": "Issued operational forecasts 2026122600",
+    "verified_utc": "2026-12-26T08:07:19.677553+00:00",
     "waiting_windows": [
-      {
-        "duration_hours": 6,
-        "status": "WAITING_FOR_OBSERVATIONS",
-        "valid_end": "2026-12-26T06:00:00Z",
-        "valid_start": "2026-12-26T00:00:00Z",
-        "window_id": "f06_f12"
-      },
       {
         "duration_hours": 6,
         "status": "WAITING_FOR_OBSERVATIONS",
         "valid_end": "2026-12-26T12:00:00Z",
         "valid_start": "2026-12-26T06:00:00Z",
-        "window_id": "f12_f18"
+        "window_id": "f06_f12"
       },
       {
         "duration_hours": 6,
         "status": "WAITING_FOR_OBSERVATIONS",
         "valid_end": "2026-12-26T18:00:00Z",
         "valid_start": "2026-12-26T12:00:00Z",
-        "window_id": "f18_f24"
+        "window_id": "f12_f18"
       },
       {
         "duration_hours": 6,
         "status": "WAITING_FOR_OBSERVATIONS",
         "valid_end": "2026-12-27T00:00:00Z",
         "valid_start": "2026-12-26T18:00:00Z",
-        "window_id": "f24_f30"
+        "window_id": "f18_f24"
       },
       {
         "duration_hours": 6,
         "status": "WAITING_FOR_OBSERVATIONS",
         "valid_end": "2026-12-27T06:00:00Z",
         "valid_start": "2026-12-27T00:00:00Z",
-        "window_id": "f30_f36"
+        "window_id": "f24_f30"
       },
       {
         "duration_hours": 6,
         "status": "WAITING_FOR_OBSERVATIONS",
         "valid_end": "2026-12-27T12:00:00Z",
         "valid_start": "2026-12-27T06:00:00Z",
-        "window_id": "f36_f42"
+        "window_id": "f30_f36"
       },
       {
         "duration_hours": 6,
         "status": "WAITING_FOR_OBSERVATIONS",
         "valid_end": "2026-12-27T18:00:00Z",
         "valid_start": "2026-12-27T12:00:00Z",
-        "window_id": "f42_f48"
+        "window_id": "f36_f42"
       },
       {
-        "duration_hours": 12,
+        "duration_hours": 6,
         "status": "WAITING_FOR_OBSERVATIONS",
-        "valid_end": "2026-12-26T06:00:00Z",
-        "valid_start": "2026-12-25T18:00:00Z",
-        "window_id": "f00_f12"
+        "valid_end": "2026-12-28T00:00:00Z",
+        "valid_start": "2026-12-27T18:00:00Z",
+        "window_id": "f42_f48"
       },
       {
         "duration_hours": 12,
         "status": "WAITING_FOR_OBSERVATIONS",
         "valid_end": "2026-12-26T12:00:00Z",
         "valid_start": "2026-12-26T00:00:00Z",
-        "window_id": "f06_f18"
+        "window_id": "f00_f12"
       },
       {
         "duration_hours": 12,
         "status": "WAITING_FOR_OBSERVATIONS",
         "valid_end": "2026-12-26T18:00:00Z",
         "valid_start": "2026-12-26T06:00:00Z",
-        "window_id": "f12_f24"
+        "window_id": "f06_f18"
       },
       {
         "duration_hours": 12,
         "status": "WAITING_FOR_OBSERVATIONS",
         "valid_end": "2026-12-27T00:00:00Z",
         "valid_start": "2026-12-26T12:00:00Z",
-        "window_id": "f18_f30"
+        "window_id": "f12_f24"
       },
       {
         "duration_hours": 12,
         "status": "WAITING_FOR_OBSERVATIONS",
         "valid_end": "2026-12-27T06:00:00Z",
         "valid_start": "2026-12-26T18:00:00Z",
-        "window_id": "f24_f36"
+        "window_id": "f18_f30"
       },
       {
         "duration_hours": 12,
         "status": "WAITING_FOR_OBSERVATIONS",
         "valid_end": "2026-12-27T12:00:00Z",
         "valid_start": "2026-12-27T00:00:00Z",
-        "window_id": "f30_f42"
+        "window_id": "f24_f36"
       },
       {
         "duration_hours": 12,
         "status": "WAITING_FOR_OBSERVATIONS",
         "valid_end": "2026-12-27T18:00:00Z",
         "valid_start": "2026-12-27T06:00:00Z",
-        "window_id": "f36_f48"
+        "window_id": "f30_f42"
       },
       {
-        "duration_hours": 24,
+        "duration_hours": 12,
         "status": "WAITING_FOR_OBSERVATIONS",
-        "valid_end": "2026-12-26T18:00:00Z",
-        "valid_start": "2026-12-25T18:00:00Z",
-        "window_id": "f00_f24"
+        "valid_end": "2026-12-28T00:00:00Z",
+        "valid_start": "2026-12-27T12:00:00Z",
+        "window_id": "f36_f48"
       },
       {
         "duration_hours": 24,
         "status": "WAITING_FOR_OBSERVATIONS",
         "valid_end": "2026-12-27T00:00:00Z",
         "valid_start": "2026-12-26T00:00:00Z",
-        "window_id": "f06_f30"
+        "window_id": "f00_f24"
       },
       {
         "duration_hours": 24,
         "status": "WAITING_FOR_OBSERVATIONS",
         "valid_end": "2026-12-27T06:00:00Z",
         "valid_start": "2026-12-26T06:00:00Z",
-        "window_id": "f12_f36"
+        "window_id": "f06_f30"
       },
       {
         "duration_hours": 24,
         "status": "WAITING_FOR_OBSERVATIONS",
         "valid_end": "2026-12-27T12:00:00Z",
         "valid_start": "2026-12-26T12:00:00Z",
-        "window_id": "f18_f42"
+        "window_id": "f12_f36"
       },
       {
         "duration_hours": 24,
         "status": "WAITING_FOR_OBSERVATIONS",
         "valid_end": "2026-12-27T18:00:00Z",
         "valid_start": "2026-12-26T18:00:00Z",
+        "window_id": "f18_f42"
+      },
+      {
+        "duration_hours": 24,
+        "status": "WAITING_FOR_OBSERVATIONS",
+        "valid_end": "2026-12-28T00:00:00Z",
+        "valid_start": "2026-12-27T00:00:00Z",
         "window_id": "f24_f48"
       }
     ]
