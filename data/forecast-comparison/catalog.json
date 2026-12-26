@@ -1,9 +1,16 @@
 {
   "schema_version": 2,
-  "latest_hrrr_initialization": "2026122600",
+  "latest_hrrr_initialization": "2026122606",
   "latest_ready_initialization": "2026122600",
-  "generated_utc": "2026-12-26T06:13:03.712323+00:00",
+  "generated_utc": "2026-12-26T08:19:29.806206+00:00",
   "runs": [
+    {
+      "init": "2026122606",
+      "gefs_init": "2026122606",
+      "status": "waiting",
+      "matching_policy": "same_initialization",
+      "manifest": "data/forecast-comparison/runs/2026122606.json"
+    },
     {
       "init": "2026122600",
       "gefs_init": "2026122600",
@@ -17,13 +24,6 @@
       "status": "ready",
       "matching_policy": "same_initialization",
       "manifest": "data/forecast-comparison/runs/2026122518.json"
-    },
-    {
-      "init": "2026122512",
-      "gefs_init": "2026122512",
-      "status": "ready",
-      "matching_policy": "same_initialization",
-      "manifest": "data/forecast-comparison/runs/2026122512.json"
     }
   ]
 }
