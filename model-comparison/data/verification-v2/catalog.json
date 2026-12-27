@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-27T14:37:14.823282+00:00",
+  "generated_utc": "2026-12-27T20:07:19.004183+00:00",
   "operational": {
-    "latest_complete_init": "2026122512",
+    "latest_complete_init": "2026122518",
     "runs": [
       {
         "available_windows": {
@@ -9,7 +9,7 @@
           "24": 0,
           "6": 1
         },
-        "init": "2026122706",
+        "init": "2026122712",
         "path": "operational/recent-1.json",
         "status": "PARTIAL"
       },
@@ -19,7 +19,7 @@
           "24": 5,
           "6": 8
         },
-        "init": "2026122512",
+        "init": "2026122518",
         "path": "operational/recent-2.json",
         "status": "COMPLETE"
       }
