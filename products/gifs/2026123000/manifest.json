@@ -1,0 +1,1492 @@
+{
+  "title": "HRRR ANN-CSGD CONUS Forecast GIFs",
+  "init": "2026123000",
+  "created_utc": "2026-12-30 02:17 UTC",
+  "n_gifs": 22,
+  "gifs": [
+    {
+      "init": "2026123000",
+      "duration_hours": 6,
+      "variable": "expected_precip_mm",
+      "label": "Expected precipitation",
+      "units": "inches",
+      "frame_count": 8,
+      "frame_duration_ms": 1400,
+      "final_frame_duration_ms": 2400,
+      "frame_durations_ms": [
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        2400
+      ],
+      "width_pixels": 1200,
+      "height_pixels": 728,
+      "size_bytes": 760518,
+      "path": "products/gifs/2026123000/6h/expected_precip_mm.gif",
+      "frame_sources": [
+        "products/maps/2026123000/6h/f00_f06/expected_precip_mm.png",
+        "products/maps/2026123000/6h/f06_f12/expected_precip_mm.png",
+        "products/maps/2026123000/6h/f12_f18/expected_precip_mm.png",
+        "products/maps/2026123000/6h/f18_f24/expected_precip_mm.png",
+        "products/maps/2026123000/6h/f24_f30/expected_precip_mm.png",
+        "products/maps/2026123000/6h/f30_f36/expected_precip_mm.png",
+        "products/maps/2026123000/6h/f36_f42/expected_precip_mm.png",
+        "products/maps/2026123000/6h/f42_f48/expected_precip_mm.png"
+      ],
+      "source_sha256": {
+        "products/maps/2026123000/6h/f00_f06/expected_precip_mm.png": "91c8afd87440b806fb736c0c454131ce38b141795cff4212f56034054d8fdd37",
+        "products/maps/2026123000/6h/f06_f12/expected_precip_mm.png": "228131fa1ed158065f9d10e88fc1492b63184c29b7942dda890a24ec740d5cf5",
+        "products/maps/2026123000/6h/f12_f18/expected_precip_mm.png": "351fc6aa14cb782b64fb8b028a29048f2634437490beeec5ff2ea70bad72163b",
+        "products/maps/2026123000/6h/f18_f24/expected_precip_mm.png": "1c3a5620a20a4c0826e3907073984b94a9ad7457df6ad6858fdd77491a01522c",
+        "products/maps/2026123000/6h/f24_f30/expected_precip_mm.png": "d19222d6ef9dc65ec533f44711d8342e73222cb34b42afbf654f64621a4d9898",
+        "products/maps/2026123000/6h/f30_f36/expected_precip_mm.png": "9a16371d7aaec538b4a8728e880bcef813dd62021f149c4ffcdcb8f64f67d01f",
+        "products/maps/2026123000/6h/f36_f42/expected_precip_mm.png": "bca983124c4e00fd1660d17e4c172e3a1a162da801f4e05d33068411beceb968",
+        "products/maps/2026123000/6h/f42_f48/expected_precip_mm.png": "b05be1d65733943af9bb3ee5d83da9b22d90d8e1b9342be0f7bb7fee79d4f8f3"
+      },
+      "sha256": "53c06fbe66e8905afac5e73fe37d9e50fa450bed0b8160afff739b8ea0fb7ede",
+      "decoded_rgb_sha256": [
+        "7c87df3c53efa37eb878417a5e16f66fd3698251f087f31fd1845737e63da2e2",
+        "8c6df344173ebba9aaef0b9762efe1c0cc4205b1f695ec36d4fa21d345fc93f8",
+        "e2ccb4e917b284f9561364ee169ca98b7f1e10b77024cbba780aa7b437cb74d2",
+        "5715961a7ab32a983fd785ede14f14dfdd1496f4c7cb3a514337ca4a9d213e50",
+        "9c9d46b42404c8b4bee2409f44e0735138de857c43b22194472c27c4830f2b9b",
+        "e102ac62e97cba93331a8e3d120ab268f25fa7a3f702820e16b248a4303643ec",
+        "28aae854137fab355a231ed93396cbc6ee9e0c60bcec2e7d42e97474e940b861",
+        "5007c8bffb2b489dddb7c53534e22f012b9be3fb6e3b1f20746133055c64eb84"
+      ],
+      "encoder_version": "ann-wpc-fixed-palette-v2",
+      "palette_sha256": "a36f960f7f9f10b45adf1413e8228bdc112f6dbacb233b61e844d5e379ac3189",
+      "encoding_settings": {
+        "max_width": 1200,
+        "frame_ms": 1400,
+        "final_frame_ms": 2400,
+        "resampling": "LANCZOS",
+        "dither": "NONE",
+        "optimize": false,
+        "disposal": 2
+      },
+      "legend_box": [
+        1074,
+        127,
+        1104,
+        608
+      ],
+      "legend_invariant": true
+    },
+    {
+      "init": "2026123000",
+      "duration_hours": 6,
+      "variable": "prob_gt_0p25inch_percent",
+      "label": "Probability > 0.25 inch",
+      "units": "%",
+      "frame_count": 8,
+      "frame_duration_ms": 1400,
+      "final_frame_duration_ms": 2400,
+      "frame_durations_ms": [
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        2400
+      ],
+      "width_pixels": 1200,
+      "height_pixels": 734,
+      "size_bytes": 905757,
+      "path": "products/gifs/2026123000/6h/prob_gt_0p25inch_percent.gif",
+      "frame_sources": [
+        "products/maps/2026123000/6h/f00_f06/prob_gt_0p25inch_percent.png",
+        "products/maps/2026123000/6h/f06_f12/prob_gt_0p25inch_percent.png",
+        "products/maps/2026123000/6h/f12_f18/prob_gt_0p25inch_percent.png",
+        "products/maps/2026123000/6h/f18_f24/prob_gt_0p25inch_percent.png",
+        "products/maps/2026123000/6h/f24_f30/prob_gt_0p25inch_percent.png",
+        "products/maps/2026123000/6h/f30_f36/prob_gt_0p25inch_percent.png",
+        "products/maps/2026123000/6h/f36_f42/prob_gt_0p25inch_percent.png",
+        "products/maps/2026123000/6h/f42_f48/prob_gt_0p25inch_percent.png"
+      ],
+      "source_sha256": {
+        "products/maps/2026123000/6h/f00_f06/prob_gt_0p25inch_percent.png": "9c2f539e8cc7cd8e129588dc45b49827abf7444b08bfc859abb7e24c33dbceb8",
+        "products/maps/2026123000/6h/f06_f12/prob_gt_0p25inch_percent.png": "ff0242a30b6c5cc0051884c54c85d5889c9d7309483538dc1b91cbafc35c1cf1",
+        "products/maps/2026123000/6h/f12_f18/prob_gt_0p25inch_percent.png": "16a5b68298272b17867e56123839b9838a8b9a48339bc95a67202a52a2e85a5d",
+        "products/maps/2026123000/6h/f18_f24/prob_gt_0p25inch_percent.png": "be2b85e697adf8f4a1be9c0e8c962e2854aedb7d71a8707db26eb8db28b95566",
+        "products/maps/2026123000/6h/f24_f30/prob_gt_0p25inch_percent.png": "3d53edb71474b2ec5a5cf1fd56ade5236262146af4bc59a9684ec471aed7d11e",
+        "products/maps/2026123000/6h/f30_f36/prob_gt_0p25inch_percent.png": "72e065477347fb94c106fa64052a3a7220254d0faaf3d1e1139240662e74e4db",
+        "products/maps/2026123000/6h/f36_f42/prob_gt_0p25inch_percent.png": "34218e6a7598cabc742cf592a70f3b20bf1d17386b3ffb07e8ecfefe745fd92b",
+        "products/maps/2026123000/6h/f42_f48/prob_gt_0p25inch_percent.png": "f5905e59ba77e714a1111a7b32fd07d1dc58a83485e9285b230740615f95c44f"
+      },
+      "sha256": "4271ccc27ed83c4825d1a4b0681afa2c4aaa8caf3cc1ebc20c4c5538ec0460d3",
+      "decoded_rgb_sha256": [
+        "439ba22898d0f4aaaa9e25e6c1b2a66171bb427968dd96fd2ee7f698a3aea475",
+        "f916b3d815f46a98c6044034d0650aa9aaed20a62b055681bd6451f0e983d38a",
+        "cb146e736494938dadc248512d806677e05c3436bcecd5c09464e66d22d35300",
+        "21c9c178b2b0350c788f1e11910d7a76541001f15146a92a13d0834f4c808650",
+        "058dc245c221ef08c678b0f4a446624233f39f47dca16a6ff3100590af678cfa",
+        "a0f01b8c7315be55e57138c0afc17bb2f8ffa2a554e249c5b1399242fe9b63eb",
+        "622e4306072997073b2eb5d43c5431ee4c5de7c2fd4bcc476782ce9fe935dc93",
+        "17f4dd01003be8bec0f0c9fa20a0c8350d0f168b3e444d27ffc003db37406154"
+      ],
+      "encoder_version": "ann-wpc-fixed-palette-v2",
+      "palette_sha256": "a36f960f7f9f10b45adf1413e8228bdc112f6dbacb233b61e844d5e379ac3189",
+      "encoding_settings": {
+        "max_width": 1200,
+        "frame_ms": 1400,
+        "final_frame_ms": 2400,
+        "resampling": "LANCZOS",
+        "dither": "NONE",
+        "optimize": false,
+        "disposal": 2
+      },
+      "legend_box": [
+        1102,
+        128,
+        1128,
+        620
+      ],
+      "legend_invariant": true
+    },
+    {
+      "init": "2026123000",
+      "duration_hours": 6,
+      "variable": "prob_gt_0p5inch_percent",
+      "label": "Probability > 0.5 inch",
+      "units": "%",
+      "frame_count": 8,
+      "frame_duration_ms": 1400,
+      "final_frame_duration_ms": 2400,
+      "frame_durations_ms": [
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        2400
+      ],
+      "width_pixels": 1200,
+      "height_pixels": 734,
+      "size_bytes": 869298,
+      "path": "products/gifs/2026123000/6h/prob_gt_0p5inch_percent.gif",
+      "frame_sources": [
+        "products/maps/2026123000/6h/f00_f06/prob_gt_0p5inch_percent.png",
+        "products/maps/2026123000/6h/f06_f12/prob_gt_0p5inch_percent.png",
+        "products/maps/2026123000/6h/f12_f18/prob_gt_0p5inch_percent.png",
+        "products/maps/2026123000/6h/f18_f24/prob_gt_0p5inch_percent.png",
+        "products/maps/2026123000/6h/f24_f30/prob_gt_0p5inch_percent.png",
+        "products/maps/2026123000/6h/f30_f36/prob_gt_0p5inch_percent.png",
+        "products/maps/2026123000/6h/f36_f42/prob_gt_0p5inch_percent.png",
+        "products/maps/2026123000/6h/f42_f48/prob_gt_0p5inch_percent.png"
+      ],
+      "source_sha256": {
+        "products/maps/2026123000/6h/f00_f06/prob_gt_0p5inch_percent.png": "ba0a58e60f90b3ed509652f237e895942f65c9272f25cfc8eabe4de4d3dc4586",
+        "products/maps/2026123000/6h/f06_f12/prob_gt_0p5inch_percent.png": "4480bbefcf5ab3f612f6d705646a9a90fb8ffd717cac70692b14d0ef5660eff1",
+        "products/maps/2026123000/6h/f12_f18/prob_gt_0p5inch_percent.png": "c58bee975168e217ccd2b7014365875d4cb6cf46b2ab7c0392ad2cb6a736699a",
+        "products/maps/2026123000/6h/f18_f24/prob_gt_0p5inch_percent.png": "1f80a40fc5e6b3c424e9692d46a38d7b6e5a78afd0a009b59f28ce8a56b49d99",
+        "products/maps/2026123000/6h/f24_f30/prob_gt_0p5inch_percent.png": "9fe261475010c18e6981a162476a6911b5ffd8dac488acc7d6fec0e9b1a4b099",
+        "products/maps/2026123000/6h/f30_f36/prob_gt_0p5inch_percent.png": "015e21f028b70b24140605209cbde1dabee262ef7d791c6b546dc8d792fe1862",
+        "products/maps/2026123000/6h/f36_f42/prob_gt_0p5inch_percent.png": "81437069ede9e9d93230d015f69bae5c59a1de244abab94e6d3607982028b0ca",
+        "products/maps/2026123000/6h/f42_f48/prob_gt_0p5inch_percent.png": "fd848cfb11d34d2916eddf2f445c83849020e6475aff9b517e99e1216a02fa6d"
+      },
+      "sha256": "28c205ffd3e2fedfff981e8d19f185c960c33911034bf7d6fec24e739eedffbd",
+      "decoded_rgb_sha256": [
+        "8d53b0dc994420bc05a230601e01ac8881dfa7dec9ca91f698a4ef82b53a4a28",
+        "5a2b8c8099129fe0316ec4617e80c26c82adb97b335bc7a82577342f7035dd94",
+        "21d29b3223188cc87533371345419a09f0c5b2d8e97d5651782b7fc4e7e204a2",
+        "7e2fefb7bde51d16897ff14bc85d4e7312edbfd71c2c511c3f1908ad0fd30966",
+        "26d589c14796970d67e9351d3bc52f08db51275739aae71aee64e8881bd4a3c5",
+        "5174ab2fd4a7e794144c94e1d16a2d706dc164ac692ff7172c18e9ddd2668140",
+        "38ae7c76b7e0ed93097db8f7cb617c0bf9142fb2ef3d9395c45cd725e4a40c0c",
+        "6364cd58cf6058547ed7b9909cb9f0c6f2242e23711d2e4564b15bce39182b85"
+      ],
+      "encoder_version": "ann-wpc-fixed-palette-v2",
+      "palette_sha256": "a36f960f7f9f10b45adf1413e8228bdc112f6dbacb233b61e844d5e379ac3189",
+      "encoding_settings": {
+        "max_width": 1200,
+        "frame_ms": 1400,
+        "final_frame_ms": 2400,
+        "resampling": "LANCZOS",
+        "dither": "NONE",
+        "optimize": false,
+        "disposal": 2
+      },
+      "legend_box": [
+        1102,
+        128,
+        1128,
+        620
+      ],
+      "legend_invariant": true
+    },
+    {
+      "init": "2026123000",
+      "duration_hours": 6,
+      "variable": "prob_gt_1inch_percent",
+      "label": "Probability > 1 inch",
+      "units": "%",
+      "frame_count": 8,
+      "frame_duration_ms": 1400,
+      "final_frame_duration_ms": 2400,
+      "frame_durations_ms": [
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        2400
+      ],
+      "width_pixels": 1200,
+      "height_pixels": 734,
+      "size_bytes": 821958,
+      "path": "products/gifs/2026123000/6h/prob_gt_1inch_percent.gif",
+      "frame_sources": [
+        "products/maps/2026123000/6h/f00_f06/prob_gt_1inch_percent.png",
+        "products/maps/2026123000/6h/f06_f12/prob_gt_1inch_percent.png",
+        "products/maps/2026123000/6h/f12_f18/prob_gt_1inch_percent.png",
+        "products/maps/2026123000/6h/f18_f24/prob_gt_1inch_percent.png",
+        "products/maps/2026123000/6h/f24_f30/prob_gt_1inch_percent.png",
+        "products/maps/2026123000/6h/f30_f36/prob_gt_1inch_percent.png",
+        "products/maps/2026123000/6h/f36_f42/prob_gt_1inch_percent.png",
+        "products/maps/2026123000/6h/f42_f48/prob_gt_1inch_percent.png"
+      ],
+      "source_sha256": {
+        "products/maps/2026123000/6h/f00_f06/prob_gt_1inch_percent.png": "d8e09fffd1b9e3fefa794c85e58bfc48e0b23b4556434e1b67de2455c47e8af3",
+        "products/maps/2026123000/6h/f06_f12/prob_gt_1inch_percent.png": "633b395df490ba51711adbc7a96d98ee39ef99383f1dbd8d8106351b453e3339",
+        "products/maps/2026123000/6h/f12_f18/prob_gt_1inch_percent.png": "fe08ca7e64008e99898921f9a110fcd04d117ad1f71d071252cce440ff878786",
+        "products/maps/2026123000/6h/f18_f24/prob_gt_1inch_percent.png": "b091d61466ab48e6a60beca977f20740ae4311a16ee2e8ef49726a0a79d7fa75",
+        "products/maps/2026123000/6h/f24_f30/prob_gt_1inch_percent.png": "5c8c73aff1830161a995531d3dbe1e965bece7d64062eb1b38e8ce2b6785a522",
+        "products/maps/2026123000/6h/f30_f36/prob_gt_1inch_percent.png": "62bcdd907e6d4521da94404b9205964c72a9cb1621d50752fccb17c911d0bf18",
+        "products/maps/2026123000/6h/f36_f42/prob_gt_1inch_percent.png": "9c5f299bb4b2c68e2a6e9298093a9c6f75fe8ecabd362cab00452ecae1b05fe9",
+        "products/maps/2026123000/6h/f42_f48/prob_gt_1inch_percent.png": "5f34c53b6bab257e5fa7a2c850805edacdf1abb6b6f0ca5706f5f861fd66fc17"
+      },
+      "sha256": "4051e84a9bc7ee6101b0da4c369559798828451887c56866369bfccf1cb5ed48",
+      "decoded_rgb_sha256": [
+        "e9030d9da78b952ba9ce7ab31b4c082db607983c5463aaf8e3c020e138655259",
+        "c204c545c84dba833f4f08166b364bade0709b4367fc7ce8ea5b2f07fc9b937d",
+        "880e0502485572e2c0275968ab265e553e2d084553e001fa62125276037803c3",
+        "20aa09ac3002fd63eae0fe1e95a92252a8b30629af3f1a99a51f77a37aa78ae5",
+        "a431f5fdeeb99fa01bf46575342f5dd520f8d1a59ca8f6e99b61656850def16f",
+        "c8748b86e1da438bafba1542ad8a355f2dd3630d659ffc3195243bdf286a2a70",
+        "039ccfebb4026ac6e1e59e8fb4fbc3b10b72d6158e1af2808d272cfbc9fc3552",
+        "50d437c713c666a6acfff6ad98349ed5faf0f295a9f05941ad1fc87a1d948a40"
+      ],
+      "encoder_version": "ann-wpc-fixed-palette-v2",
+      "palette_sha256": "a36f960f7f9f10b45adf1413e8228bdc112f6dbacb233b61e844d5e379ac3189",
+      "encoding_settings": {
+        "max_width": 1200,
+        "frame_ms": 1400,
+        "final_frame_ms": 2400,
+        "resampling": "LANCZOS",
+        "dither": "NONE",
+        "optimize": false,
+        "disposal": 2
+      },
+      "legend_box": [
+        1102,
+        128,
+        1128,
+        620
+      ],
+      "legend_invariant": true
+    },
+    {
+      "init": "2026123000",
+      "duration_hours": 6,
+      "variable": "prob_gt_2inch_percent",
+      "label": "Probability > 2 inches",
+      "units": "%",
+      "frame_count": 8,
+      "frame_duration_ms": 1400,
+      "final_frame_duration_ms": 2400,
+      "frame_durations_ms": [
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        2400
+      ],
+      "width_pixels": 1200,
+      "height_pixels": 734,
+      "size_bytes": 794250,
+      "path": "products/gifs/2026123000/6h/prob_gt_2inch_percent.gif",
+      "frame_sources": [
+        "products/maps/2026123000/6h/f00_f06/prob_gt_2inch_percent.png",
+        "products/maps/2026123000/6h/f06_f12/prob_gt_2inch_percent.png",
+        "products/maps/2026123000/6h/f12_f18/prob_gt_2inch_percent.png",
+        "products/maps/2026123000/6h/f18_f24/prob_gt_2inch_percent.png",
+        "products/maps/2026123000/6h/f24_f30/prob_gt_2inch_percent.png",
+        "products/maps/2026123000/6h/f30_f36/prob_gt_2inch_percent.png",
+        "products/maps/2026123000/6h/f36_f42/prob_gt_2inch_percent.png",
+        "products/maps/2026123000/6h/f42_f48/prob_gt_2inch_percent.png"
+      ],
+      "source_sha256": {
+        "products/maps/2026123000/6h/f00_f06/prob_gt_2inch_percent.png": "d60120d803d6515c24a2c367b82eee6daf6d28cb03721782d5058e944fb8b704",
+        "products/maps/2026123000/6h/f06_f12/prob_gt_2inch_percent.png": "becd0e70859b4ece6af0dce2f3624835b525956fa2ef2d387b615267f6308fc7",
+        "products/maps/2026123000/6h/f12_f18/prob_gt_2inch_percent.png": "69df27aedb133fc92735a08e5fde63cd8b41bc726faed509e592ea09eaa6acc6",
+        "products/maps/2026123000/6h/f18_f24/prob_gt_2inch_percent.png": "0b9ab66f863f45cbf9258a1d9e580b20b48792f81fc1e6f0579f1daff4db3484",
+        "products/maps/2026123000/6h/f24_f30/prob_gt_2inch_percent.png": "bf5fdd75b28b43823da6802e5a5b6c1b8b1310bc09a1ec93fcd6acb6b39a72f3",
+        "products/maps/2026123000/6h/f30_f36/prob_gt_2inch_percent.png": "a93fd62143b105c2ffd22a310e50d42eab966c9d72c665b064d3e9514d5b9e77",
+        "products/maps/2026123000/6h/f36_f42/prob_gt_2inch_percent.png": "0e1ab94a54bc4c2e417c5bd17c6c697662b771446da8c47d22fb4cae9d4aae16",
+        "products/maps/2026123000/6h/f42_f48/prob_gt_2inch_percent.png": "8d8aad6aca5d28318756869dcb873eaf341e58599df2d84a09506f7af2b83737"
+      },
+      "sha256": "bf33b7a7840c8cc39716d29b29fdd0b8d4c571f5de16f0a10100df69336010e8",
+      "decoded_rgb_sha256": [
+        "a61ebf8e8601394ffd75bf2a089c790ab3d21c6b7ba1a1ec7763acfaa52ce994",
+        "21111a95ae76efeae530a20b540390f4ec8f2772bcd6617664c932a8521ede1f",
+        "069f216ba90259deecadece508873c4669c9cb13243585d79ff0e328ada5e5d3",
+        "a68f60a9d3da9163aa68ce9ddab25bea0b4325c61c3764302aa214b794e6e7a8",
+        "fd61c6022d7547f8f2501ae6c366bf7b774e57e2d6a9bc75993ad9b178abfa49",
+        "caa2e2e49fcfc277579a2a69f325475b3550e11ba9e5a011579d5212cfaf7dc7",
+        "f408fd6efc45d429830bd71ed0b03069f372b7f6534bab044c7d1b3e6fb4c593",
+        "c1eccd1997622dc3456f45a379c7fa222ab898c7d0a12991a0901ba669cda460"
+      ],
+      "encoder_version": "ann-wpc-fixed-palette-v2",
+      "palette_sha256": "a36f960f7f9f10b45adf1413e8228bdc112f6dbacb233b61e844d5e379ac3189",
+      "encoding_settings": {
+        "max_width": 1200,
+        "frame_ms": 1400,
+        "final_frame_ms": 2400,
+        "resampling": "LANCZOS",
+        "dither": "NONE",
+        "optimize": false,
+        "disposal": 2
+      },
+      "legend_box": [
+        1102,
+        128,
+        1128,
+        620
+      ],
+      "legend_invariant": true
+    },
+    {
+      "init": "2026123000",
+      "duration_hours": 6,
+      "variable": "prob_gt_2yr6h_ari_percent",
+      "label": "Probability > local 2-year ARI",
+      "units": "%",
+      "frame_count": 8,
+      "frame_duration_ms": 1400,
+      "final_frame_duration_ms": 2400,
+      "frame_durations_ms": [
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        2400
+      ],
+      "width_pixels": 1200,
+      "height_pixels": 734,
+      "size_bytes": 831067,
+      "path": "products/gifs/2026123000/6h/prob_gt_2yr6h_ari_percent.gif",
+      "frame_sources": [
+        "products/maps/2026123000/6h/f00_f06/prob_gt_2yr6h_ari_percent.png",
+        "products/maps/2026123000/6h/f06_f12/prob_gt_2yr6h_ari_percent.png",
+        "products/maps/2026123000/6h/f12_f18/prob_gt_2yr6h_ari_percent.png",
+        "products/maps/2026123000/6h/f18_f24/prob_gt_2yr6h_ari_percent.png",
+        "products/maps/2026123000/6h/f24_f30/prob_gt_2yr6h_ari_percent.png",
+        "products/maps/2026123000/6h/f30_f36/prob_gt_2yr6h_ari_percent.png",
+        "products/maps/2026123000/6h/f36_f42/prob_gt_2yr6h_ari_percent.png",
+        "products/maps/2026123000/6h/f42_f48/prob_gt_2yr6h_ari_percent.png"
+      ],
+      "source_sha256": {
+        "products/maps/2026123000/6h/f00_f06/prob_gt_2yr6h_ari_percent.png": "8d2c4dde7ae9132b6f73bf15eef9ea05451c449abb9bd639352c010ef392d86b",
+        "products/maps/2026123000/6h/f06_f12/prob_gt_2yr6h_ari_percent.png": "e92940752503ed3af13fbe57b5d1cf72a48aed432929e571449c8d41fd42e6f9",
+        "products/maps/2026123000/6h/f12_f18/prob_gt_2yr6h_ari_percent.png": "12eaa8f83a0e277ba73476a1d99364dd3330a75b7dfa5029db6d54c3f7b936a1",
+        "products/maps/2026123000/6h/f18_f24/prob_gt_2yr6h_ari_percent.png": "9b09b1f748e3dd792c7c1ea6f44ae4725b4e3c4af37bf3d5622979f9404f44a9",
+        "products/maps/2026123000/6h/f24_f30/prob_gt_2yr6h_ari_percent.png": "40547de66a9f9f2b39fb9c13a3f2e00995969a130f8589d006e9af5f03de1016",
+        "products/maps/2026123000/6h/f30_f36/prob_gt_2yr6h_ari_percent.png": "deca8a57aa3c32ce58de4a05c92b48446a272d1424a8903f82923b67293db00c",
+        "products/maps/2026123000/6h/f36_f42/prob_gt_2yr6h_ari_percent.png": "9cd6c7e09b5ebe0c2f9a51c10e910fda05a7083d06b05eb4450f5c83f2c32eae",
+        "products/maps/2026123000/6h/f42_f48/prob_gt_2yr6h_ari_percent.png": "1977fea276bf13173f5f5cde89e69d95516fee0e8245da3b0afc800a4555929a"
+      },
+      "sha256": "fcc84d99fa8d43ba97820798b1acaa4805238c7deace199c3c7910741b914089",
+      "decoded_rgb_sha256": [
+        "8cb544a14a1337296d7ecbf1b6b3c8aaf8738d5cf7d9bf447bb87906884e5d2c",
+        "040b0c269462b83c78a758d7627037ee40cc73b9a384884ffa778ee5689b83ff",
+        "a8a7bc1f440ad355cf612b9a13d54ff1841f25ede2bc2f69aeb58468f395a0ad",
+        "f09f9ab4802e3a3b9d090faa06c3d18bcd15ddc08fb6f27a2a9522eb763919cc",
+        "3c20d155934ccf66f85af8680211a2483e3733cf281871750e0f28759b48fde3",
+        "3ca9eeae248fcb37e4ac2c712fff528410b1c44fb40ab465060c7916031eb013",
+        "efb13b6c89b8164cfc7704dc88372008cceff8b63b037b9198969cc8240530c8",
+        "520eff52cf51e40de7ebf2dd7c64358ecee8918f5a0470cb81249cb26fe0dfa8"
+      ],
+      "encoder_version": "ann-wpc-fixed-palette-v2",
+      "palette_sha256": "a36f960f7f9f10b45adf1413e8228bdc112f6dbacb233b61e844d5e379ac3189",
+      "encoding_settings": {
+        "max_width": 1200,
+        "frame_ms": 1400,
+        "final_frame_ms": 2400,
+        "resampling": "LANCZOS",
+        "dither": "NONE",
+        "optimize": false,
+        "disposal": 2
+      },
+      "legend_box": [
+        1102,
+        128,
+        1128,
+        620
+      ],
+      "legend_invariant": true
+    },
+    {
+      "init": "2026123000",
+      "duration_hours": 6,
+      "variable": "prob_gt_5yr6h_ari_percent",
+      "label": "Probability > local 5-year ARI",
+      "units": "%",
+      "frame_count": 8,
+      "frame_duration_ms": 1400,
+      "final_frame_duration_ms": 2400,
+      "frame_durations_ms": [
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        2400
+      ],
+      "width_pixels": 1200,
+      "height_pixels": 734,
+      "size_bytes": 813745,
+      "path": "products/gifs/2026123000/6h/prob_gt_5yr6h_ari_percent.gif",
+      "frame_sources": [
+        "products/maps/2026123000/6h/f00_f06/prob_gt_5yr6h_ari_percent.png",
+        "products/maps/2026123000/6h/f06_f12/prob_gt_5yr6h_ari_percent.png",
+        "products/maps/2026123000/6h/f12_f18/prob_gt_5yr6h_ari_percent.png",
+        "products/maps/2026123000/6h/f18_f24/prob_gt_5yr6h_ari_percent.png",
+        "products/maps/2026123000/6h/f24_f30/prob_gt_5yr6h_ari_percent.png",
+        "products/maps/2026123000/6h/f30_f36/prob_gt_5yr6h_ari_percent.png",
+        "products/maps/2026123000/6h/f36_f42/prob_gt_5yr6h_ari_percent.png",
+        "products/maps/2026123000/6h/f42_f48/prob_gt_5yr6h_ari_percent.png"
+      ],
+      "source_sha256": {
+        "products/maps/2026123000/6h/f00_f06/prob_gt_5yr6h_ari_percent.png": "09c9f01c763c61b2faddb12ae41cd60f19b7f9efabb33e324e71fba1d0508083",
+        "products/maps/2026123000/6h/f06_f12/prob_gt_5yr6h_ari_percent.png": "10c452fce7d95581decf579ea11d63131c80ef28c32c5f4775f9b62c34b5862b",
+        "products/maps/2026123000/6h/f12_f18/prob_gt_5yr6h_ari_percent.png": "0725e6ef636e05071877add254683bf81e7149574279bcfdeeadb0e67d629abc",
+        "products/maps/2026123000/6h/f18_f24/prob_gt_5yr6h_ari_percent.png": "b6be8e849a5f49ee3b35024d5947787a0854a66152bb39d9b47e111fa71e1049",
+        "products/maps/2026123000/6h/f24_f30/prob_gt_5yr6h_ari_percent.png": "34d7a044b2ebe11909defbdd8909d772414de1ae233296ed90e26cae46c252d2",
+        "products/maps/2026123000/6h/f30_f36/prob_gt_5yr6h_ari_percent.png": "dc0edde8ba65f305f4f5337c9dc7ee27e7ae6398c712a48a49d9e15c6b4e66e2",
+        "products/maps/2026123000/6h/f36_f42/prob_gt_5yr6h_ari_percent.png": "5b531be737e70818569756177257db6055144a933bbb956ad107dc7ed6826b93",
+        "products/maps/2026123000/6h/f42_f48/prob_gt_5yr6h_ari_percent.png": "79c51a2429e5e1d8dc3fb1eb71767fa67347561d94f198486c6fc66a23120eae"
+      },
+      "sha256": "9ca3a97e8f57391822dc5cf173989e79939b3864185517d6e2fc73e56636d2bd",
+      "decoded_rgb_sha256": [
+        "b8f0915d2484722c403bc12bcafff98aa9bb75d873fa208897175616dd758353",
+        "87c0a05e996c251ede38140270e5da6a299cce999aec3d7093fe3cac90be0d32",
+        "c97efb733e39b513332bf95de677fe6c64fed1c9adbf936bbe7cfb5769b58f14",
+        "57cec9d113a2ebeb86bd392cdd1783de4b050303fd7e239f78e87a297ce87272",
+        "f9dbc375481e696a3eaca895e2176f9faf76d005240fe7c9496be30da66bf212",
+        "99bf5b9b138a23c8bd9f18998af183955d89e50c864a1d314f95679589f64c00",
+        "1e10e18c99172e0fe7a3d206ac4f29a5e498a114f1c2dd1a36e9640838556659",
+        "5f3b479e06d6437d768f37724cc34ca3772443678f651a1c8f6f368e4aaaf3a1"
+      ],
+      "encoder_version": "ann-wpc-fixed-palette-v2",
+      "palette_sha256": "a36f960f7f9f10b45adf1413e8228bdc112f6dbacb233b61e844d5e379ac3189",
+      "encoding_settings": {
+        "max_width": 1200,
+        "frame_ms": 1400,
+        "final_frame_ms": 2400,
+        "resampling": "LANCZOS",
+        "dither": "NONE",
+        "optimize": false,
+        "disposal": 2
+      },
+      "legend_box": [
+        1102,
+        128,
+        1128,
+        620
+      ],
+      "legend_invariant": true
+    },
+    {
+      "init": "2026123000",
+      "duration_hours": 12,
+      "variable": "expected_precip_mm",
+      "label": "Expected precipitation",
+      "units": "inches",
+      "frame_count": 7,
+      "frame_duration_ms": 1400,
+      "final_frame_duration_ms": 2400,
+      "frame_durations_ms": [
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        2400
+      ],
+      "width_pixels": 1200,
+      "height_pixels": 728,
+      "size_bytes": 681457,
+      "path": "products/gifs/2026123000/12h/expected_precip_mm.gif",
+      "frame_sources": [
+        "products/maps/2026123000/12h/f00_f12/expected_precip_mm.png",
+        "products/maps/2026123000/12h/f06_f18/expected_precip_mm.png",
+        "products/maps/2026123000/12h/f12_f24/expected_precip_mm.png",
+        "products/maps/2026123000/12h/f18_f30/expected_precip_mm.png",
+        "products/maps/2026123000/12h/f24_f36/expected_precip_mm.png",
+        "products/maps/2026123000/12h/f30_f42/expected_precip_mm.png",
+        "products/maps/2026123000/12h/f36_f48/expected_precip_mm.png"
+      ],
+      "source_sha256": {
+        "products/maps/2026123000/12h/f00_f12/expected_precip_mm.png": "a6c88f69084b066eec102a8563d601dc7acd05f50809df7b1f64ebd9dfc22039",
+        "products/maps/2026123000/12h/f06_f18/expected_precip_mm.png": "5c2b3a45f0b59ed1bd8f95fa57227a20cc851dbdbd8c0ec80f5987812714ddff",
+        "products/maps/2026123000/12h/f12_f24/expected_precip_mm.png": "4f3b6d8f1adc21cde5308454ccb4e97443721ab7b966313f2c1bcc5d6a6a79f4",
+        "products/maps/2026123000/12h/f18_f30/expected_precip_mm.png": "6cb01ad5088ccc3eac52e5e7443653d9d84fe9d768518ceb6f0921fdef4379e5",
+        "products/maps/2026123000/12h/f24_f36/expected_precip_mm.png": "fd7b434d3704338b16a268ea2ca1680fbeb111ef1b319f6edf7dd5b61b393d09",
+        "products/maps/2026123000/12h/f30_f42/expected_precip_mm.png": "a89c52ab8a13fd48852cf87017de197951c0eb6b235fb56463b33894d1a1384c",
+        "products/maps/2026123000/12h/f36_f48/expected_precip_mm.png": "5b3c2eaeab556ff9479ef4923018c63a8e6274aedf3a105f83db78af8fff3376"
+      },
+      "sha256": "91f1e08342837016b74f6eb8a66d016c72d0eb27f915b2ddba8e462690344409",
+      "decoded_rgb_sha256": [
+        "82f1fb601afbc946d1a17c7d5817990635b10be877a8c1e60b1df2c875be2487",
+        "d58584b89a7b4bc659095bfdbad359df1161add6bfaecdd70a92e14b35d15706",
+        "bcf4f7c361fd9f837118df068cf3d549b8a46e3ec6de377a70173a602c21ba2e",
+        "61a14bc4649ac07beecde034bb5801b72ece4f77bc6504be2f5e7444f8b1357e",
+        "aa88c137d40081d0c655a4b96f9b7f0265f2a60c0931dbf7aec45523c6994c3f",
+        "c9f3834bf8cacaa2a5466faf8dace84a68ee6f7a183b356303613aa3bb742463",
+        "070a86a91c75b302675f33db6b3615ab13512c97b04db6c52f45a2c427b5c296"
+      ],
+      "encoder_version": "ann-wpc-fixed-palette-v2",
+      "palette_sha256": "a36f960f7f9f10b45adf1413e8228bdc112f6dbacb233b61e844d5e379ac3189",
+      "encoding_settings": {
+        "max_width": 1200,
+        "frame_ms": 1400,
+        "final_frame_ms": 2400,
+        "resampling": "LANCZOS",
+        "dither": "NONE",
+        "optimize": false,
+        "disposal": 2
+      },
+      "legend_box": [
+        1074,
+        127,
+        1104,
+        608
+      ],
+      "legend_invariant": true
+    },
+    {
+      "init": "2026123000",
+      "duration_hours": 12,
+      "variable": "prob_gt_0p5inch_percent",
+      "label": "Probability > 0.5 inch",
+      "units": "%",
+      "frame_count": 7,
+      "frame_duration_ms": 1400,
+      "final_frame_duration_ms": 2400,
+      "frame_durations_ms": [
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        2400
+      ],
+      "width_pixels": 1200,
+      "height_pixels": 734,
+      "size_bytes": 791238,
+      "path": "products/gifs/2026123000/12h/prob_gt_0p5inch_percent.gif",
+      "frame_sources": [
+        "products/maps/2026123000/12h/f00_f12/prob_gt_0p5inch_percent.png",
+        "products/maps/2026123000/12h/f06_f18/prob_gt_0p5inch_percent.png",
+        "products/maps/2026123000/12h/f12_f24/prob_gt_0p5inch_percent.png",
+        "products/maps/2026123000/12h/f18_f30/prob_gt_0p5inch_percent.png",
+        "products/maps/2026123000/12h/f24_f36/prob_gt_0p5inch_percent.png",
+        "products/maps/2026123000/12h/f30_f42/prob_gt_0p5inch_percent.png",
+        "products/maps/2026123000/12h/f36_f48/prob_gt_0p5inch_percent.png"
+      ],
+      "source_sha256": {
+        "products/maps/2026123000/12h/f00_f12/prob_gt_0p5inch_percent.png": "eb13222c08ffd42659ea6a1310a63698ad086956557065b4685a15e49c728ec8",
+        "products/maps/2026123000/12h/f06_f18/prob_gt_0p5inch_percent.png": "78a7965852ea04a2b6734e146736b63a79a85ac9a6e6ee18eda58e080b4870fa",
+        "products/maps/2026123000/12h/f12_f24/prob_gt_0p5inch_percent.png": "20c68b2e2814b38d8e605d74d467284706fdd4029446ea4e5953ebd01deee17e",
+        "products/maps/2026123000/12h/f18_f30/prob_gt_0p5inch_percent.png": "ba66079eb4a1aa6bf1a513174dee6177f4f234831bcf36f7439709bf5ba3eddf",
+        "products/maps/2026123000/12h/f24_f36/prob_gt_0p5inch_percent.png": "e3ba6eeaab66034113402fa64cca0a7979a19d6ce8ad835f3a6ba0e498572a42",
+        "products/maps/2026123000/12h/f30_f42/prob_gt_0p5inch_percent.png": "b8c4041f15dc2f6617b400ed750f67a27a928fd2e94fc89ea82c373f9c789c3a",
+        "products/maps/2026123000/12h/f36_f48/prob_gt_0p5inch_percent.png": "930e19dbf16c070e33288fff16e3d72f681b653503a82b9e76e9e50e2243d849"
+      },
+      "sha256": "91bf411e97b205d43cb6c8d9a1ba20333535cdf89382399a4e7ddeae0cbc6778",
+      "decoded_rgb_sha256": [
+        "09414cedd49b850256381e88d21881421141082d06b8cf6e5bdfa10258044e3a",
+        "5904265f8637f44b1bd295112830264669a31986a049900c1e7a0817b38b6ad2",
+        "f61e53e166699aea4351e141a9cef0b9c77154477db33239e19b596b04995a43",
+        "952f4c751f281641c2d7edf8c407e08386685e7ddd7c9a046a886fb4f24fea23",
+        "65eff0a3d425d6d937d66be236e5055b7e449f40ca124cc0ecfb12153e92cf41",
+        "174fb0146c5c5f3150ed4f8c8a9ec1a5f7a19dcc6b4681b4c91bb41fd3d8020f",
+        "6667ace5fa383b432f3b52936c602295022657d4a216daf147c5a519049a2cc1"
+      ],
+      "encoder_version": "ann-wpc-fixed-palette-v2",
+      "palette_sha256": "a36f960f7f9f10b45adf1413e8228bdc112f6dbacb233b61e844d5e379ac3189",
+      "encoding_settings": {
+        "max_width": 1200,
+        "frame_ms": 1400,
+        "final_frame_ms": 2400,
+        "resampling": "LANCZOS",
+        "dither": "NONE",
+        "optimize": false,
+        "disposal": 2
+      },
+      "legend_box": [
+        1102,
+        128,
+        1128,
+        620
+      ],
+      "legend_invariant": true
+    },
+    {
+      "init": "2026123000",
+      "duration_hours": 12,
+      "variable": "prob_gt_1inch_percent",
+      "label": "Probability > 1 inch",
+      "units": "%",
+      "frame_count": 7,
+      "frame_duration_ms": 1400,
+      "final_frame_duration_ms": 2400,
+      "frame_durations_ms": [
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        2400
+      ],
+      "width_pixels": 1200,
+      "height_pixels": 734,
+      "size_bytes": 753264,
+      "path": "products/gifs/2026123000/12h/prob_gt_1inch_percent.gif",
+      "frame_sources": [
+        "products/maps/2026123000/12h/f00_f12/prob_gt_1inch_percent.png",
+        "products/maps/2026123000/12h/f06_f18/prob_gt_1inch_percent.png",
+        "products/maps/2026123000/12h/f12_f24/prob_gt_1inch_percent.png",
+        "products/maps/2026123000/12h/f18_f30/prob_gt_1inch_percent.png",
+        "products/maps/2026123000/12h/f24_f36/prob_gt_1inch_percent.png",
+        "products/maps/2026123000/12h/f30_f42/prob_gt_1inch_percent.png",
+        "products/maps/2026123000/12h/f36_f48/prob_gt_1inch_percent.png"
+      ],
+      "source_sha256": {
+        "products/maps/2026123000/12h/f00_f12/prob_gt_1inch_percent.png": "ac6d680171e8c30dfb39804f9d885b25dd890c7f2e9f28cc2bf00d6fe38b3947",
+        "products/maps/2026123000/12h/f06_f18/prob_gt_1inch_percent.png": "eb7e96323f2a377fbbab290c68cd25a1b51736837714733dccceb2ab88893089",
+        "products/maps/2026123000/12h/f12_f24/prob_gt_1inch_percent.png": "c797fe0cc29ebe6ed7a7a45b9c63723643102142130a503a95412685bc7a4ae9",
+        "products/maps/2026123000/12h/f18_f30/prob_gt_1inch_percent.png": "dc7206c859377f8cf303336a68a4b4587f118439117453cf6a4321f8324aa457",
+        "products/maps/2026123000/12h/f24_f36/prob_gt_1inch_percent.png": "aeae5d29259bd913537b71decb575b029736c571f38a91522d73e56f3bd34e06",
+        "products/maps/2026123000/12h/f30_f42/prob_gt_1inch_percent.png": "7919aac869aa7ac3b191e621b89b0b1476393a547d6be9738c75ae60e4d310f7",
+        "products/maps/2026123000/12h/f36_f48/prob_gt_1inch_percent.png": "4131482c65f98f69ae7bc4d150cf4ff814f310a18ecb879b60898313c3e0b655"
+      },
+      "sha256": "33f38605178d039aa450746dda8e0d003287f9464ad3128660ca0a42e20ad61a",
+      "decoded_rgb_sha256": [
+        "e2378b08531965e4b2cf376cd87f7b291d8bc1a22d7027f029daa2b5df54948e",
+        "725cfcd5b1c6c30e561e229f567368412b7cf94a3af4bd6a4987efe3dd0c972d",
+        "b5842bc3478db0f4d8ea5521f375493a7296346a0dae3787df05f1f087db91a6",
+        "2ed9db336ed09f79163d058b7ccef6c0e1172d21560a2f560039b259861271c0",
+        "7af28b2a212ad9b5b87289a7f48cdf346ad0388feffd71bf9e546d125e7e8593",
+        "17939d20fa042c730bbbcd440723504502227cdcb60cc799b9eab3c30f033af1",
+        "468f500ed9b1b82d688d2fe1dbbc3b7f485a811b6e8a3e101224dc9677b957af"
+      ],
+      "encoder_version": "ann-wpc-fixed-palette-v2",
+      "palette_sha256": "a36f960f7f9f10b45adf1413e8228bdc112f6dbacb233b61e844d5e379ac3189",
+      "encoding_settings": {
+        "max_width": 1200,
+        "frame_ms": 1400,
+        "final_frame_ms": 2400,
+        "resampling": "LANCZOS",
+        "dither": "NONE",
+        "optimize": false,
+        "disposal": 2
+      },
+      "legend_box": [
+        1102,
+        128,
+        1128,
+        620
+      ],
+      "legend_invariant": true
+    },
+    {
+      "init": "2026123000",
+      "duration_hours": 12,
+      "variable": "prob_gt_2inch_percent",
+      "label": "Probability > 2 inches",
+      "units": "%",
+      "frame_count": 7,
+      "frame_duration_ms": 1400,
+      "final_frame_duration_ms": 2400,
+      "frame_durations_ms": [
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        2400
+      ],
+      "width_pixels": 1200,
+      "height_pixels": 734,
+      "size_bytes": 711616,
+      "path": "products/gifs/2026123000/12h/prob_gt_2inch_percent.gif",
+      "frame_sources": [
+        "products/maps/2026123000/12h/f00_f12/prob_gt_2inch_percent.png",
+        "products/maps/2026123000/12h/f06_f18/prob_gt_2inch_percent.png",
+        "products/maps/2026123000/12h/f12_f24/prob_gt_2inch_percent.png",
+        "products/maps/2026123000/12h/f18_f30/prob_gt_2inch_percent.png",
+        "products/maps/2026123000/12h/f24_f36/prob_gt_2inch_percent.png",
+        "products/maps/2026123000/12h/f30_f42/prob_gt_2inch_percent.png",
+        "products/maps/2026123000/12h/f36_f48/prob_gt_2inch_percent.png"
+      ],
+      "source_sha256": {
+        "products/maps/2026123000/12h/f00_f12/prob_gt_2inch_percent.png": "8a303950d8d336560503ec4d9955f45bfe462cd7243ce190c6a216522cbbcbe8",
+        "products/maps/2026123000/12h/f06_f18/prob_gt_2inch_percent.png": "45f0fb4158cf4d029b4c8374354b58f1451f813ae10479c52496f6e50b3040b1",
+        "products/maps/2026123000/12h/f12_f24/prob_gt_2inch_percent.png": "bc7aada95aec4aa27c7ae87213e171c2c055d2edf6585adf7a1f4d9881691caa",
+        "products/maps/2026123000/12h/f18_f30/prob_gt_2inch_percent.png": "aaa27278d6fec1fdcbe72adf18698ddc6f33dd0f37b5ba7a8cd2167ec9b1e2ed",
+        "products/maps/2026123000/12h/f24_f36/prob_gt_2inch_percent.png": "aaaccb4037e2fcc4fc8cca39bfd6e4bd993bbc1ed5a9b37432aeef5fee365d5c",
+        "products/maps/2026123000/12h/f30_f42/prob_gt_2inch_percent.png": "a4ceed95b6e59ca25ef9073009ca2167f4f5ee471d9ee196966b8a3af0b41bc5",
+        "products/maps/2026123000/12h/f36_f48/prob_gt_2inch_percent.png": "8b8a6cc9b625840ef5e43576c44311fa257c058c49dcfb679516aedeabf76eed"
+      },
+      "sha256": "8f4d56d4652af01068698bf19e2da1390193638998fb8addfb1702207e3bf820",
+      "decoded_rgb_sha256": [
+        "197356a865f5f498ce8c40cc75969be9bdd1dee65ce9b2bbf60edc64d335bd14",
+        "fd733ddabb576544b6cb6abe6aadc847cfe4f5dcfee75011ba1ed94b55b7a197",
+        "e7c27bbc889aa7f02a8a0cb85427951cd343202b758150d7e8a9a7f739f14f81",
+        "fc920f5da698890689add12884303ed7a3568e6f6c4327dc93cbcbb83046e19f",
+        "95996de76297070672bce7715b32e523392fd3df8508255d286177f59c12e16b",
+        "124aea9e35bd2497286250a26e5868e92df791025489266ff895b97a234f11aa",
+        "fe3c5dc42ec0cb6a45a962074cc2581871cebf14b5b7079685a0d1ca17358786"
+      ],
+      "encoder_version": "ann-wpc-fixed-palette-v2",
+      "palette_sha256": "a36f960f7f9f10b45adf1413e8228bdc112f6dbacb233b61e844d5e379ac3189",
+      "encoding_settings": {
+        "max_width": 1200,
+        "frame_ms": 1400,
+        "final_frame_ms": 2400,
+        "resampling": "LANCZOS",
+        "dither": "NONE",
+        "optimize": false,
+        "disposal": 2
+      },
+      "legend_box": [
+        1102,
+        128,
+        1128,
+        620
+      ],
+      "legend_invariant": true
+    },
+    {
+      "init": "2026123000",
+      "duration_hours": 12,
+      "variable": "prob_gt_2yr12h_ari_percent",
+      "label": "Probability > local 2-year ARI",
+      "units": "%",
+      "frame_count": 7,
+      "frame_duration_ms": 1400,
+      "final_frame_duration_ms": 2400,
+      "frame_durations_ms": [
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        2400
+      ],
+      "width_pixels": 1200,
+      "height_pixels": 734,
+      "size_bytes": 737144,
+      "path": "products/gifs/2026123000/12h/prob_gt_2yr12h_ari_percent.gif",
+      "frame_sources": [
+        "products/maps/2026123000/12h/f00_f12/prob_gt_2yr12h_ari_percent.png",
+        "products/maps/2026123000/12h/f06_f18/prob_gt_2yr12h_ari_percent.png",
+        "products/maps/2026123000/12h/f12_f24/prob_gt_2yr12h_ari_percent.png",
+        "products/maps/2026123000/12h/f18_f30/prob_gt_2yr12h_ari_percent.png",
+        "products/maps/2026123000/12h/f24_f36/prob_gt_2yr12h_ari_percent.png",
+        "products/maps/2026123000/12h/f30_f42/prob_gt_2yr12h_ari_percent.png",
+        "products/maps/2026123000/12h/f36_f48/prob_gt_2yr12h_ari_percent.png"
+      ],
+      "source_sha256": {
+        "products/maps/2026123000/12h/f00_f12/prob_gt_2yr12h_ari_percent.png": "93a40e4e8df5fa1e4ee7c0541758d7eb216059b742a75faaf75804446231df71",
+        "products/maps/2026123000/12h/f06_f18/prob_gt_2yr12h_ari_percent.png": "e2403fb1b0e53707e7a6abe14ade429790c3e782186e3cf56acc08cc9fc71e8e",
+        "products/maps/2026123000/12h/f12_f24/prob_gt_2yr12h_ari_percent.png": "8416226b1919ab96b83df585b4496ae4d4653a5ce03d0751e909fde08e88bc4a",
+        "products/maps/2026123000/12h/f18_f30/prob_gt_2yr12h_ari_percent.png": "19377a60c28f742bff3039dc61f276b2a863d20e5c803c1529c9cacac150d629",
+        "products/maps/2026123000/12h/f24_f36/prob_gt_2yr12h_ari_percent.png": "f8de244c7f77a58c35946c43c2614f34d20ab73fa4104690fe586d5e4b948226",
+        "products/maps/2026123000/12h/f30_f42/prob_gt_2yr12h_ari_percent.png": "3abc4e2e12fe8f71f8555832b61a0f6651df72f8e4c0c2f1837623858b4b200c",
+        "products/maps/2026123000/12h/f36_f48/prob_gt_2yr12h_ari_percent.png": "4026dbdb54efd8bede401471aa350f31a271fb7210d967b0abe505d6c5a2eeba"
+      },
+      "sha256": "06f93c4950217e629dc3ca1aa5f7bb32a0e5a7328921a8cbf6b73e26eb786bc2",
+      "decoded_rgb_sha256": [
+        "4ebe69848d67a552bb86f7f86f1bd53375ad228646a76bf39e761b61baa0ab77",
+        "1e49b1268e9c921b446ef15cd380670f2b038c198e2c63792b9e4181d27775e9",
+        "bef3523a4c8660c070e1930c08143bfab983e91f4d35511eb101af6ea83643f4",
+        "28507612749e9d7bdf69316d4190cecf37ded7c2444e5613d075b3384f0376e2",
+        "72f4f30219ca5d7b0275a8a4332a675a08a16ceda63bccf2e76f71634c71bc03",
+        "64e2a9d51fac06dcf57f61e602e32c90eb04042dd79be141f4068394abe14d30",
+        "f2dddd15ded2ffdd223b27402effd6b5b2b7bfe50b62748942cf90b9767642f9"
+      ],
+      "encoder_version": "ann-wpc-fixed-palette-v2",
+      "palette_sha256": "a36f960f7f9f10b45adf1413e8228bdc112f6dbacb233b61e844d5e379ac3189",
+      "encoding_settings": {
+        "max_width": 1200,
+        "frame_ms": 1400,
+        "final_frame_ms": 2400,
+        "resampling": "LANCZOS",
+        "dither": "NONE",
+        "optimize": false,
+        "disposal": 2
+      },
+      "legend_box": [
+        1102,
+        128,
+        1128,
+        620
+      ],
+      "legend_invariant": true
+    },
+    {
+      "init": "2026123000",
+      "duration_hours": 12,
+      "variable": "prob_gt_3inch_percent",
+      "label": "Probability > 3 inches",
+      "units": "%",
+      "frame_count": 7,
+      "frame_duration_ms": 1400,
+      "final_frame_duration_ms": 2400,
+      "frame_durations_ms": [
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        2400
+      ],
+      "width_pixels": 1200,
+      "height_pixels": 734,
+      "size_bytes": 697804,
+      "path": "products/gifs/2026123000/12h/prob_gt_3inch_percent.gif",
+      "frame_sources": [
+        "products/maps/2026123000/12h/f00_f12/prob_gt_3inch_percent.png",
+        "products/maps/2026123000/12h/f06_f18/prob_gt_3inch_percent.png",
+        "products/maps/2026123000/12h/f12_f24/prob_gt_3inch_percent.png",
+        "products/maps/2026123000/12h/f18_f30/prob_gt_3inch_percent.png",
+        "products/maps/2026123000/12h/f24_f36/prob_gt_3inch_percent.png",
+        "products/maps/2026123000/12h/f30_f42/prob_gt_3inch_percent.png",
+        "products/maps/2026123000/12h/f36_f48/prob_gt_3inch_percent.png"
+      ],
+      "source_sha256": {
+        "products/maps/2026123000/12h/f00_f12/prob_gt_3inch_percent.png": "4fd97c51e209be522fcc6e457888c248915416aa93d5112bf581abbe907e5765",
+        "products/maps/2026123000/12h/f06_f18/prob_gt_3inch_percent.png": "39cd1ab99129ab2e12b1196a0e05df85d346d8171c5dcbd5f12d4c528210742c",
+        "products/maps/2026123000/12h/f12_f24/prob_gt_3inch_percent.png": "6203525029310de744395788a0f894a115986ca2093d32ac11e308cf81aa4468",
+        "products/maps/2026123000/12h/f18_f30/prob_gt_3inch_percent.png": "1176dfe39dec79a3d66065edcf11893fe1130bd3b2b7a471a997c1b749320033",
+        "products/maps/2026123000/12h/f24_f36/prob_gt_3inch_percent.png": "2510a677cb601a2d92c62acc15f7bbc81f104365c24d81f62eec6cf2e40631a3",
+        "products/maps/2026123000/12h/f30_f42/prob_gt_3inch_percent.png": "6ad1da7048f403a9cb163cb4d91d5f799ab2508ca42a9e511eedf890f9655ec4",
+        "products/maps/2026123000/12h/f36_f48/prob_gt_3inch_percent.png": "963d09e2a9501a641def23c84443116c9b41da3066a9aed8c885a4151b3c3019"
+      },
+      "sha256": "c7ca82ec02e03a923aa6ba39b520e3a2201cbb0084dca01b7de780820b80bb03",
+      "decoded_rgb_sha256": [
+        "da23d58745bd44e6f703ca8f2ea3d0f6312f655f75ecc2226d64174febd7c767",
+        "5ca682c1dfe7650e8dc688625cbf69dbcd1c90a2af1085bca53c63920c404e16",
+        "9cfcabd94ec3d018b4bf9764ad979010d5a90f52f62fab5e9628d63939501b59",
+        "7a06e0bbbb58032114580cfb18cf6a6d1fd488ccadd27c160f5358b573d576cd",
+        "e2f46ca06d011b33ae351fd8cb5fcac660dc80223ffe781ce688544e73b7b112",
+        "32ac3f69439995c914a0d4ca62c50f389fd0ef99114589860399e71d008c3e16",
+        "a68223fd177c984d745b1d833ceb106b171f3526fa1cd2bbb6b6b2da01c6edb1"
+      ],
+      "encoder_version": "ann-wpc-fixed-palette-v2",
+      "palette_sha256": "a36f960f7f9f10b45adf1413e8228bdc112f6dbacb233b61e844d5e379ac3189",
+      "encoding_settings": {
+        "max_width": 1200,
+        "frame_ms": 1400,
+        "final_frame_ms": 2400,
+        "resampling": "LANCZOS",
+        "dither": "NONE",
+        "optimize": false,
+        "disposal": 2
+      },
+      "legend_box": [
+        1102,
+        128,
+        1128,
+        620
+      ],
+      "legend_invariant": true
+    },
+    {
+      "init": "2026123000",
+      "duration_hours": 12,
+      "variable": "prob_gt_5yr12h_ari_percent",
+      "label": "Probability > local 5-year ARI",
+      "units": "%",
+      "frame_count": 7,
+      "frame_duration_ms": 1400,
+      "final_frame_duration_ms": 2400,
+      "frame_durations_ms": [
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        1400,
+        2400
+      ],
+      "width_pixels": 1200,
+      "height_pixels": 734,
+      "size_bytes": 724045,
+      "path": "products/gifs/2026123000/12h/prob_gt_5yr12h_ari_percent.gif",
+      "frame_sources": [
+        "products/maps/2026123000/12h/f00_f12/prob_gt_5yr12h_ari_percent.png",
+        "products/maps/2026123000/12h/f06_f18/prob_gt_5yr12h_ari_percent.png",
+        "products/maps/2026123000/12h/f12_f24/prob_gt_5yr12h_ari_percent.png",
+        "products/maps/2026123000/12h/f18_f30/prob_gt_5yr12h_ari_percent.png",
+        "products/maps/2026123000/12h/f24_f36/prob_gt_5yr12h_ari_percent.png",
+        "products/maps/2026123000/12h/f30_f42/prob_gt_5yr12h_ari_percent.png",
+        "products/maps/2026123000/12h/f36_f48/prob_gt_5yr12h_ari_percent.png"
+      ],
+      "source_sha256": {
+        "products/maps/2026123000/12h/f00_f12/prob_gt_5yr12h_ari_percent.png": "4b40c5b555a115a939b8de57cc30636e2c07368a6fedaa6151e26fdc4ef634fd",
+        "products/maps/2026123000/12h/f06_f18/prob_gt_5yr12h_ari_percent.png": "970d62c47bdc2b311c82eba6761da5156b328da1d85a0e00f1f354ef9d9080e0",
+        "products/maps/2026123000/12h/f12_f24/prob_gt_5yr12h_ari_percent.png": "550644385156efa5f9ec3b9c472679c7d0e299258686e3fb2c9bd258bb35d5f3",
+        "products/maps/2026123000/12h/f18_f30/prob_gt_5yr12h_ari_percent.png": "8a47142680372daf7c0b509e9f874aade12b8a5b1a86205704a94e3b211359ec",
+        "products/maps/2026123000/12h/f24_f36/prob_gt_5yr12h_ari_percent.png": "d39b496afcc7e6d49148bf8d7719b43910e1a0fbec7b8e60d347cc81836bc1ea",
+        "products/maps/2026123000/12h/f30_f42/prob_gt_5yr12h_ari_percent.png": "8615d75602b141afdc36b3e8021805d7b94b3ccf25ffedf00d1b2e642c76bc7c",
+        "products/maps/2026123000/12h/f36_f48/prob_gt_5yr12h_ari_percent.png": "cbc6269ca5c78f97c450d475fadf77719cd63e18f2c2b1a185e598ad2390c0f1"
+      },
+      "sha256": "2a2c84b98fa11573b5a8469058c89d50a8b476c73dc4066d145fbac0cc461dd4",
+      "decoded_rgb_sha256": [
+        "7f6ba2875862544782aa7889f324a3dc6726bfc36b5f2e324be020d350f0f991",
+        "f268bae191e0caaa300f25374f8beb5740172f6f2591fa271e8da5fe9e6e75e7",
+        "c7b7074b53a850177b9acae3dcc316040cb38b39bad3c7d44cab3255c647b7d0",
+        "4457e9cb537cdc56915e3abb38e19bc984e337764e1f232e6b30220785d93729",
+        "7bb19a6a6924d37573154d940e45880c1dabd7ae8ce2c52b0814094c443534dd",
+        "698586dd88ebe7417a1e6acd938bc118eee9ff753109a64ffe68d1a68629ef6d",
+        "99258a067737bc2f8532c0a0947fecba5e82e28515b59b7ff59c3a5c217e6874"
+      ],
+      "encoder_version": "ann-wpc-fixed-palette-v2",
+      "palette_sha256": "a36f960f7f9f10b45adf1413e8228bdc112f6dbacb233b61e844d5e379ac3189",
+      "encoding_settings": {
+        "max_width": 1200,
+        "frame_ms": 1400,
+        "final_frame_ms": 2400,
+        "resampling": "LANCZOS",
+        "dither": "NONE",
+        "optimize": false,
+        "disposal": 2
+      },
+      "legend_box": [
+        1102,
+        128,
+        1128,
+        620
+      ],
+      "legend_invariant": true
+    },
+    {
+      "init": "2026123000",
+      "duration_hours": 24,
+      "variable": "expected_precip_mm",
+      "label": "Expected precipitation",
+      "units": "inches",
+      "frame_count": 5,
+      "frame_duration_ms": 1400,
+      "final_frame_duration_ms": 2400,
+      "frame_durations_ms": [
+        1400,
+        1400,
+        1400,
+        1400,
+        2400
+      ],
+      "width_pixels": 1200,
+      "height_pixels": 728,
+      "size_bytes": 503542,
+      "path": "products/gifs/2026123000/24h/expected_precip_mm.gif",
+      "frame_sources": [
+        "products/maps/2026123000/24h/f00_f24/expected_precip_mm.png",
+        "products/maps/2026123000/24h/f06_f30/expected_precip_mm.png",
+        "products/maps/2026123000/24h/f12_f36/expected_precip_mm.png",
+        "products/maps/2026123000/24h/f18_f42/expected_precip_mm.png",
+        "products/maps/2026123000/24h/f24_f48/expected_precip_mm.png"
+      ],
+      "source_sha256": {
+        "products/maps/2026123000/24h/f00_f24/expected_precip_mm.png": "a0e7b0e2e98940b44294ac96bee6787437165118b012db8f162e10eb443c4485",
+        "products/maps/2026123000/24h/f06_f30/expected_precip_mm.png": "905e06d0752e7b9e09395459a705f08655238c9eaadb7b91b9df4abb916a6322",
+        "products/maps/2026123000/24h/f12_f36/expected_precip_mm.png": "0bc4011c9d59dddfc6987c30a4cd443f6a7bfb359d6db5f0a027d983eb891ed6",
+        "products/maps/2026123000/24h/f18_f42/expected_precip_mm.png": "a8a2586d5a928af805457c4c37d2a179aa0520ed64b7146b10318016bba2d504",
+        "products/maps/2026123000/24h/f24_f48/expected_precip_mm.png": "3961be5b225ff9b642ab2669f97a5bf57d3265974cd305420f3de73fe6544ec7"
+      },
+      "sha256": "06cc42395307618d0f79e4e1458f2f79fbef7f17ae939bfac0016f0ce4061992",
+      "decoded_rgb_sha256": [
+        "da6704df7f18d0ae18b9ed381a3388ac667625ef4128e4f579130a2817415d8d",
+        "17514ab197d6a097d698cb33d7399ba27ae3890d5fbde47007cb9f4fabf2df01",
+        "51fe04aea15846d99d7a43a2d625d8fbf4b58fba2df9976c7ef2b5bc7572ea92",
+        "c947d931e56cf971d717e27aa2235d4e2d62c28f17540fbf64a47532fb82bcc2",
+        "2da9bd71a104bb7a50296363b4774cfab878920abc7c410e9e87a850e6702986"
+      ],
+      "encoder_version": "ann-wpc-fixed-palette-v2",
+      "palette_sha256": "a36f960f7f9f10b45adf1413e8228bdc112f6dbacb233b61e844d5e379ac3189",
+      "encoding_settings": {
+        "max_width": 1200,
+        "frame_ms": 1400,
+        "final_frame_ms": 2400,
+        "resampling": "LANCZOS",
+        "dither": "NONE",
+        "optimize": false,
+        "disposal": 2
+      },
+      "legend_box": [
+        1074,
+        127,
+        1104,
+        608
+      ],
+      "legend_invariant": true
+    },
+    {
+      "init": "2026123000",
+      "duration_hours": 24,
+      "variable": "prob_gt_0p5inch_percent",
+      "label": "Probability > 0.5 inch",
+      "units": "%",
+      "frame_count": 5,
+      "frame_duration_ms": 1400,
+      "final_frame_duration_ms": 2400,
+      "frame_durations_ms": [
+        1400,
+        1400,
+        1400,
+        1400,
+        2400
+      ],
+      "width_pixels": 1200,
+      "height_pixels": 734,
+      "size_bytes": 588664,
+      "path": "products/gifs/2026123000/24h/prob_gt_0p5inch_percent.gif",
+      "frame_sources": [
+        "products/maps/2026123000/24h/f00_f24/prob_gt_0p5inch_percent.png",
+        "products/maps/2026123000/24h/f06_f30/prob_gt_0p5inch_percent.png",
+        "products/maps/2026123000/24h/f12_f36/prob_gt_0p5inch_percent.png",
+        "products/maps/2026123000/24h/f18_f42/prob_gt_0p5inch_percent.png",
+        "products/maps/2026123000/24h/f24_f48/prob_gt_0p5inch_percent.png"
+      ],
+      "source_sha256": {
+        "products/maps/2026123000/24h/f00_f24/prob_gt_0p5inch_percent.png": "07e91f9dc8ba69040a69b9059db5d9bd3fc8753e3f07569324801cc39995fe3d",
+        "products/maps/2026123000/24h/f06_f30/prob_gt_0p5inch_percent.png": "c0386401a228919d36980b441aa1dd769d1b24c1fbeafb59a7e1f026229bedf6",
+        "products/maps/2026123000/24h/f12_f36/prob_gt_0p5inch_percent.png": "102d31dde6e6178a6c9ed42c73b6122af3fc62ef0e8af1baba8c236abbdbfe31",
+        "products/maps/2026123000/24h/f18_f42/prob_gt_0p5inch_percent.png": "012fd8b2e0449f4b70b5e6aeffeedce4df61186a5c2eca7793899146f06bbdf0",
+        "products/maps/2026123000/24h/f24_f48/prob_gt_0p5inch_percent.png": "5b3eb40c8ed9371d3fda12c5ddad496b9e34d37a6c35ae775589c82e84ab1762"
+      },
+      "sha256": "574b94ea452d1dfe7747189d416370c547d89f1b89c73f66a1f0b3f3252f86f7",
+      "decoded_rgb_sha256": [
+        "adfe6042947ebd3eb9f81aa4fe903f955e5a712b8c928bd4bca0f73ab673f6a4",
+        "4efb3033d3db34c26efb63d4e47e4fcaed5bd0d7c3b5210aa503a6e3819fe86c",
+        "fc8271de1f09bd061458cae27e4d4980dd611125bd5655c18ab8a2adf5b18451",
+        "98d71590868e77e3f7f8744aa30aab894bb732156c0df223f35c8a73b967683a",
+        "b0e3028bf606f288204c32f1fc88902c79fe2c11d5c601cb728628a0f22f7da6"
+      ],
+      "encoder_version": "ann-wpc-fixed-palette-v2",
+      "palette_sha256": "a36f960f7f9f10b45adf1413e8228bdc112f6dbacb233b61e844d5e379ac3189",
+      "encoding_settings": {
+        "max_width": 1200,
+        "frame_ms": 1400,
+        "final_frame_ms": 2400,
+        "resampling": "LANCZOS",
+        "dither": "NONE",
+        "optimize": false,
+        "disposal": 2
+      },
+      "legend_box": [
+        1102,
+        128,
+        1128,
+        620
+      ],
+      "legend_invariant": true
+    },
+    {
+      "init": "2026123000",
+      "duration_hours": 24,
+      "variable": "prob_gt_1inch_percent",
+      "label": "Probability > 1 inch",
+      "units": "%",
+      "frame_count": 5,
+      "frame_duration_ms": 1400,
+      "final_frame_duration_ms": 2400,
+      "frame_durations_ms": [
+        1400,
+        1400,
+        1400,
+        1400,
+        2400
+      ],
+      "width_pixels": 1200,
+      "height_pixels": 734,
+      "size_bytes": 564630,
+      "path": "products/gifs/2026123000/24h/prob_gt_1inch_percent.gif",
+      "frame_sources": [
+        "products/maps/2026123000/24h/f00_f24/prob_gt_1inch_percent.png",
+        "products/maps/2026123000/24h/f06_f30/prob_gt_1inch_percent.png",
+        "products/maps/2026123000/24h/f12_f36/prob_gt_1inch_percent.png",
+        "products/maps/2026123000/24h/f18_f42/prob_gt_1inch_percent.png",
+        "products/maps/2026123000/24h/f24_f48/prob_gt_1inch_percent.png"
+      ],
+      "source_sha256": {
+        "products/maps/2026123000/24h/f00_f24/prob_gt_1inch_percent.png": "77b6f427aeb3c12c62538419fada09780324da84e2ff9df73f7fcea432a48a02",
+        "products/maps/2026123000/24h/f06_f30/prob_gt_1inch_percent.png": "39d155788a34f02a53e8e495276621d4250a25522dbc197d4ba324b469fd1f6a",
+        "products/maps/2026123000/24h/f12_f36/prob_gt_1inch_percent.png": "ae6ee24baae419d28e5b8be96575a3401ceae7ec5c2e14fd9b156935f2696849",
+        "products/maps/2026123000/24h/f18_f42/prob_gt_1inch_percent.png": "68ab1615a6aadc5ed67a2dd850a3bac2d0639d937fa9c7a186f9453518f2448f",
+        "products/maps/2026123000/24h/f24_f48/prob_gt_1inch_percent.png": "1142cc626813625ce9bbfc85d81c911bef2c3b34677cf89d4fcda7ebda3126a7"
+      },
+      "sha256": "2fb2ed7839a3469b87181da50fb526aca05c88f9bed4e5a244fd66a220029665",
+      "decoded_rgb_sha256": [
+        "c1615a91ae1bf46c1ab18ae9e6542be54fed2c6372b4649cd39d47327462f1b8",
+        "9809b3c9fa7b754b269fc34a8a605759b3e9b06fd38ed457f0ae8b830f86e974",
+        "4c6b4d1f5797466bc09a36446e854e7415ed227e54f9f62401ae0bc30dc1d20a",
+        "75dc79e17d6b2518714f44476e42c943611e892d2a3340e305efbda195023218",
+        "1663765564920ac3e0b784686b0e7a47bc5aecb81418c223ad374f59da4b58e9"
+      ],
+      "encoder_version": "ann-wpc-fixed-palette-v2",
+      "palette_sha256": "a36f960f7f9f10b45adf1413e8228bdc112f6dbacb233b61e844d5e379ac3189",
+      "encoding_settings": {
+        "max_width": 1200,
+        "frame_ms": 1400,
+        "final_frame_ms": 2400,
+        "resampling": "LANCZOS",
+        "dither": "NONE",
+        "optimize": false,
+        "disposal": 2
+      },
+      "legend_box": [
+        1102,
+        128,
+        1128,
+        620
+      ],
+      "legend_invariant": true
+    },
+    {
+      "init": "2026123000",
+      "duration_hours": 24,
+      "variable": "prob_gt_2inch_percent",
+      "label": "Probability > 2 inches",
+      "units": "%",
+      "frame_count": 5,
+      "frame_duration_ms": 1400,
+      "final_frame_duration_ms": 2400,
+      "frame_durations_ms": [
+        1400,
+        1400,
+        1400,
+        1400,
+        2400
+      ],
+      "width_pixels": 1200,
+      "height_pixels": 734,
+      "size_bytes": 533297,
+      "path": "products/gifs/2026123000/24h/prob_gt_2inch_percent.gif",
+      "frame_sources": [
+        "products/maps/2026123000/24h/f00_f24/prob_gt_2inch_percent.png",
+        "products/maps/2026123000/24h/f06_f30/prob_gt_2inch_percent.png",
+        "products/maps/2026123000/24h/f12_f36/prob_gt_2inch_percent.png",
+        "products/maps/2026123000/24h/f18_f42/prob_gt_2inch_percent.png",
+        "products/maps/2026123000/24h/f24_f48/prob_gt_2inch_percent.png"
+      ],
+      "source_sha256": {
+        "products/maps/2026123000/24h/f00_f24/prob_gt_2inch_percent.png": "9f2385fd20d8012448aea11152bab286bd73af684e0540d54a99f32856c5c941",
+        "products/maps/2026123000/24h/f06_f30/prob_gt_2inch_percent.png": "3ccf60f55273e234b288f891d85e5cb934f00267170f9a8e9889297fd3b91c45",
+        "products/maps/2026123000/24h/f12_f36/prob_gt_2inch_percent.png": "14b5338d48aaaca8979f684d3bc5525eec284caf00d6f57fc0bf1bca4ca64c52",
+        "products/maps/2026123000/24h/f18_f42/prob_gt_2inch_percent.png": "5e3931e9504dfb9e6ddae5d65f6ca6782d6ba20441b045a265436f37793bd836",
+        "products/maps/2026123000/24h/f24_f48/prob_gt_2inch_percent.png": "49d99a1f145396c846b2cbde6b2f352682fd4fd4f03da3caebebe7df18c080f8"
+      },
+      "sha256": "a31f10f7204432e3de1347b77fb5056ca239bffff3088592847c37cf60dc68c4",
+      "decoded_rgb_sha256": [
+        "1c1a673cee3c38af69826bd2b21741412dc94c1592d7172434a503b092618da3",
+        "23e65cbfe9df905109c1ec807e1bef18a3298819962f9d22baadc51e0af8dee2",
+        "e036d5d4da88cbe73dbd6a0b05f0daa63f03c4b3b53004a96b78197a28218316",
+        "532755d70bec156caeb8258b41c582f127b4ffb8450a0ff98ba32cc87ce188d7",
+        "56d3985c83227eb33422cfbb655398abe5d03a18645a9143a03f2dfd87e84c8a"
+      ],
+      "encoder_version": "ann-wpc-fixed-palette-v2",
+      "palette_sha256": "a36f960f7f9f10b45adf1413e8228bdc112f6dbacb233b61e844d5e379ac3189",
+      "encoding_settings": {
+        "max_width": 1200,
+        "frame_ms": 1400,
+        "final_frame_ms": 2400,
+        "resampling": "LANCZOS",
+        "dither": "NONE",
+        "optimize": false,
+        "disposal": 2
+      },
+      "legend_box": [
+        1102,
+        128,
+        1128,
+        620
+      ],
+      "legend_invariant": true
+    },
+    {
+      "init": "2026123000",
+      "duration_hours": 24,
+      "variable": "prob_gt_2yr24h_ari_percent",
+      "label": "Probability > local 2-year ARI",
+      "units": "%",
+      "frame_count": 5,
+      "frame_duration_ms": 1400,
+      "final_frame_duration_ms": 2400,
+      "frame_durations_ms": [
+        1400,
+        1400,
+        1400,
+        1400,
+        2400
+      ],
+      "width_pixels": 1200,
+      "height_pixels": 734,
+      "size_bytes": 537359,
+      "path": "products/gifs/2026123000/24h/prob_gt_2yr24h_ari_percent.gif",
+      "frame_sources": [
+        "products/maps/2026123000/24h/f00_f24/prob_gt_2yr24h_ari_percent.png",
+        "products/maps/2026123000/24h/f06_f30/prob_gt_2yr24h_ari_percent.png",
+        "products/maps/2026123000/24h/f12_f36/prob_gt_2yr24h_ari_percent.png",
+        "products/maps/2026123000/24h/f18_f42/prob_gt_2yr24h_ari_percent.png",
+        "products/maps/2026123000/24h/f24_f48/prob_gt_2yr24h_ari_percent.png"
+      ],
+      "source_sha256": {
+        "products/maps/2026123000/24h/f00_f24/prob_gt_2yr24h_ari_percent.png": "6d615124a7522c48a4941f94fcb6d30f75a6cc49aaab26e69bf5a0b123d57eab",
+        "products/maps/2026123000/24h/f06_f30/prob_gt_2yr24h_ari_percent.png": "2b621fa8c6afebfdc341099df49659f372ca438c1d9c448993127ee42af4e7a6",
+        "products/maps/2026123000/24h/f12_f36/prob_gt_2yr24h_ari_percent.png": "c3620fcd45b1cfae5a6090014eb7f565098db2af607fe52569991371aef9af69",
+        "products/maps/2026123000/24h/f18_f42/prob_gt_2yr24h_ari_percent.png": "956dbf547cd6302d8b12059e22a04b73a730cac38552efaafee94686da9e2db6",
+        "products/maps/2026123000/24h/f24_f48/prob_gt_2yr24h_ari_percent.png": "c259d2bc31a87461207bbc0e80caf717819254d2c06dc7f5bbdbfdc3eb11c7fe"
+      },
+      "sha256": "e62319a05b1d9dbbf46d1375f56e6f882216797db19fbda117f38596a13f543c",
+      "decoded_rgb_sha256": [
+        "a418ba9758b3068cb167eb2d1042beb0c1b32226ea70cf865c3bdc4b257299a6",
+        "296a74bb88629a98a96155fc86f8df0edc04120633ef36f2f62b629b73b4a37c",
+        "9f74b017ec7067f653e584ecb6a6c20e7b2713b60844936b3c5f714ee95c0423",
+        "efc77e0c7e4fc45e382216dc42ccefce4f91e613ea509f2a53f1bd2440a85c6b",
+        "1288e56baba72ddaaa4b81eaf042494fd0dff93a8e183ad226810f2069431ca2"
+      ],
+      "encoder_version": "ann-wpc-fixed-palette-v2",
+      "palette_sha256": "a36f960f7f9f10b45adf1413e8228bdc112f6dbacb233b61e844d5e379ac3189",
+      "encoding_settings": {
+        "max_width": 1200,
+        "frame_ms": 1400,
+        "final_frame_ms": 2400,
+        "resampling": "LANCZOS",
+        "dither": "NONE",
+        "optimize": false,
+        "disposal": 2
+      },
+      "legend_box": [
+        1102,
+        128,
+        1128,
+        620
+      ],
+      "legend_invariant": true
+    },
+    {
+      "init": "2026123000",
+      "duration_hours": 24,
+      "variable": "prob_gt_3inch_percent",
+      "label": "Probability > 3 inches",
+      "units": "%",
+      "frame_count": 5,
+      "frame_duration_ms": 1400,
+      "final_frame_duration_ms": 2400,
+      "frame_durations_ms": [
+        1400,
+        1400,
+        1400,
+        1400,
+        2400
+      ],
+      "width_pixels": 1200,
+      "height_pixels": 734,
+      "size_bytes": 512723,
+      "path": "products/gifs/2026123000/24h/prob_gt_3inch_percent.gif",
+      "frame_sources": [
+        "products/maps/2026123000/24h/f00_f24/prob_gt_3inch_percent.png",
+        "products/maps/2026123000/24h/f06_f30/prob_gt_3inch_percent.png",
+        "products/maps/2026123000/24h/f12_f36/prob_gt_3inch_percent.png",
+        "products/maps/2026123000/24h/f18_f42/prob_gt_3inch_percent.png",
+        "products/maps/2026123000/24h/f24_f48/prob_gt_3inch_percent.png"
+      ],
+      "source_sha256": {
+        "products/maps/2026123000/24h/f00_f24/prob_gt_3inch_percent.png": "1ef434870b3cbf6dfedb16933ea8261142b2aa2823c14a550952514e030d0a1d",
+        "products/maps/2026123000/24h/f06_f30/prob_gt_3inch_percent.png": "3f8c6100715891d0fbd6b18b3ea38646b113c85d4dd13167ce8bc2f7f98f3889",
+        "products/maps/2026123000/24h/f12_f36/prob_gt_3inch_percent.png": "af9ef9f9861e90148770e6c33f57c66f6dd43b147d2633030ba325427775eb39",
+        "products/maps/2026123000/24h/f18_f42/prob_gt_3inch_percent.png": "68b606cd1d3a891c78e4363f752f3b29bd3dbc776292d337dec7688f8cd10900",
+        "products/maps/2026123000/24h/f24_f48/prob_gt_3inch_percent.png": "0345fb3bfc7a564f9745887187ef6226f79dad030254b026c9571fc2592ec30b"
+      },
+      "sha256": "cfba1f7c0c008fe5ad2a80d020601bfd2f42d3098abc93b304dbee95e9b9efe1",
+      "decoded_rgb_sha256": [
+        "0a53075394ab296c6bf10dc4f6cf40b03f5ba8d71be6762727e0fc3f000fe9e0",
+        "4cd87cc6283f204a42121a34d908cee9870977a85062d64453ede483f133c72a",
+        "bb0338af66c8945262d9391dc08fcf7d0b741da1f49ac787886aa0b1a731e187",
+        "b83d0e33d06649ade2596dad60720268a7c7d0e67004c1f681a3f25fd9f269d4",
+        "1345f4302565cdd5361ddd3d3b8a626d303519a9c4de66519b7b4de6e1db23bb"
+      ],
+      "encoder_version": "ann-wpc-fixed-palette-v2",
+      "palette_sha256": "a36f960f7f9f10b45adf1413e8228bdc112f6dbacb233b61e844d5e379ac3189",
+      "encoding_settings": {
+        "max_width": 1200,
+        "frame_ms": 1400,
+        "final_frame_ms": 2400,
+        "resampling": "LANCZOS",
+        "dither": "NONE",
+        "optimize": false,
+        "disposal": 2
+      },
+      "legend_box": [
+        1102,
+        128,
+        1128,
+        620
+      ],
+      "legend_invariant": true
+    },
+    {
+      "init": "2026123000",
+      "duration_hours": 24,
+      "variable": "prob_gt_5inch_percent",
+      "label": "Probability > 5 inches",
+      "units": "%",
+      "frame_count": 5,
+      "frame_duration_ms": 1400,
+      "final_frame_duration_ms": 2400,
+      "frame_durations_ms": [
+        1400,
+        1400,
+        1400,
+        1400,
+        2400
+      ],
+      "width_pixels": 1200,
+      "height_pixels": 734,
+      "size_bytes": 499016,
+      "path": "products/gifs/2026123000/24h/prob_gt_5inch_percent.gif",
+      "frame_sources": [
+        "products/maps/2026123000/24h/f00_f24/prob_gt_5inch_percent.png",
+        "products/maps/2026123000/24h/f06_f30/prob_gt_5inch_percent.png",
+        "products/maps/2026123000/24h/f12_f36/prob_gt_5inch_percent.png",
+        "products/maps/2026123000/24h/f18_f42/prob_gt_5inch_percent.png",
+        "products/maps/2026123000/24h/f24_f48/prob_gt_5inch_percent.png"
+      ],
+      "source_sha256": {
+        "products/maps/2026123000/24h/f00_f24/prob_gt_5inch_percent.png": "99adfcfcadbac22c99756bff95121a3f4826fdc60aaa892622148f0d585cd656",
+        "products/maps/2026123000/24h/f06_f30/prob_gt_5inch_percent.png": "24d685905cca726aa2d2e37a902db9f63ac543394ade7ac9c7c05eb2f481e715",
+        "products/maps/2026123000/24h/f12_f36/prob_gt_5inch_percent.png": "ec9fbdedd7afb6777ffc83d6bcd9e159fb242d5cb8b7624c2efe292b5f71369f",
+        "products/maps/2026123000/24h/f18_f42/prob_gt_5inch_percent.png": "c319d777dad61bf6540e7a16f67ba56f5dacd9a70b0e017b51e145b106be149e",
+        "products/maps/2026123000/24h/f24_f48/prob_gt_5inch_percent.png": "51cb35053a7b7694653f85600b2c65a6a7e9b553ba9391096ccca58438161de6"
+      },
+      "sha256": "cf56c87fc3aea72f154c395fda9c1f008adfcd816b75f6bf5bd3e9691e4feb6c",
+      "decoded_rgb_sha256": [
+        "00b96ab98e95344a93d214b526a1287cc2d136b50762e9e8568cf0d39b195f87",
+        "8c72189c253f5f71d87abec47c2ee5f4361a91f52392ac9bf78804d913c2682b",
+        "1e64de62d7f2ea9d8065476294ba68d6f3b3ba073e5fdf70283a7e577a86c819",
+        "4b9225eb49d5909920ce4852a830d4442dcca3b56b643e9c327d1f34827d3051",
+        "33d9ef4288df88ca7676b15630ac9ac3ceaabdeb92b00967bb16a31fff5c3710"
+      ],
+      "encoder_version": "ann-wpc-fixed-palette-v2",
+      "palette_sha256": "a36f960f7f9f10b45adf1413e8228bdc112f6dbacb233b61e844d5e379ac3189",
+      "encoding_settings": {
+        "max_width": 1200,
+        "frame_ms": 1400,
+        "final_frame_ms": 2400,
+        "resampling": "LANCZOS",
+        "dither": "NONE",
+        "optimize": false,
+        "disposal": 2
+      },
+      "legend_box": [
+        1102,
+        128,
+        1128,
+        620
+      ],
+      "legend_invariant": true
+    },
+    {
+      "init": "2026123000",
+      "duration_hours": 24,
+      "variable": "prob_gt_5yr24h_ari_percent",
+      "label": "Probability > local 5-year ARI",
+      "units": "%",
+      "frame_count": 5,
+      "frame_duration_ms": 1400,
+      "final_frame_duration_ms": 2400,
+      "frame_durations_ms": [
+        1400,
+        1400,
+        1400,
+        1400,
+        2400
+      ],
+      "width_pixels": 1200,
+      "height_pixels": 734,
+      "size_bytes": 526584,
+      "path": "products/gifs/2026123000/24h/prob_gt_5yr24h_ari_percent.gif",
+      "frame_sources": [
+        "products/maps/2026123000/24h/f00_f24/prob_gt_5yr24h_ari_percent.png",
+        "products/maps/2026123000/24h/f06_f30/prob_gt_5yr24h_ari_percent.png",
+        "products/maps/2026123000/24h/f12_f36/prob_gt_5yr24h_ari_percent.png",
+        "products/maps/2026123000/24h/f18_f42/prob_gt_5yr24h_ari_percent.png",
+        "products/maps/2026123000/24h/f24_f48/prob_gt_5yr24h_ari_percent.png"
+      ],
+      "source_sha256": {
+        "products/maps/2026123000/24h/f00_f24/prob_gt_5yr24h_ari_percent.png": "e22ea777be2b535f9e6849f8d6aec210741fc07b620698dde3ff7a5fa58415d8",
+        "products/maps/2026123000/24h/f06_f30/prob_gt_5yr24h_ari_percent.png": "19b74c9301fe00a07290124706011303d4cf0ad9d63768b24e1400277f1497aa",
+        "products/maps/2026123000/24h/f12_f36/prob_gt_5yr24h_ari_percent.png": "848078d2854847e429e6d8196432302c9a90af4625f8a630e9db3827e8876325",
+        "products/maps/2026123000/24h/f18_f42/prob_gt_5yr24h_ari_percent.png": "9a3547ba3bfa95e60e86928c29e7e5bc08d485c6379d7e38e88d35085004c48e",
+        "products/maps/2026123000/24h/f24_f48/prob_gt_5yr24h_ari_percent.png": "fa2d9691b1267acbe88cb928f62860df3f3676b0a74e08f06782db1069aef87b"
+      },
+      "sha256": "79ec46f9c0a0484c3518534fef22d8e5f87a8128e7d7d155c2e741497f318224",
+      "decoded_rgb_sha256": [
+        "6b64136a37d7bbcab932286bed405e7181888e05f2f021501e0c17348e1d20da",
+        "48f30ac87de885a4ae222831c07da8208df09255a4fa9d3ca18c4dac5a38910e",
+        "52358a6caa2b41308f251f8aed50d73bf71e565cc65f0f70375e5677a0c9680d",
+        "1bff57517f786827a3618cc3924598e4b5a2dc00d1be74308f1b3ee6e3e20653",
+        "1eb0cf80ece2b5a4ae9eccbb4afac7a93a291632288c79331c905ae25c41312f"
+      ],
+      "encoder_version": "ann-wpc-fixed-palette-v2",
+      "palette_sha256": "a36f960f7f9f10b45adf1413e8228bdc112f6dbacb233b61e844d5e379ac3189",
+      "encoding_settings": {
+        "max_width": 1200,
+        "frame_ms": 1400,
+        "final_frame_ms": 2400,
+        "resampling": "LANCZOS",
+        "dither": "NONE",
+        "optimize": false,
+        "disposal": 2
+      },
+      "legend_box": [
+        1102,
+        128,
+        1128,
+        620
+      ],
+      "legend_invariant": true
+    }
+  ],
+  "encoder_version": "ann-wpc-fixed-palette-v2",
+  "palette_sha256": "a36f960f7f9f10b45adf1413e8228bdc112f6dbacb233b61e844d5e379ac3189"
+}
