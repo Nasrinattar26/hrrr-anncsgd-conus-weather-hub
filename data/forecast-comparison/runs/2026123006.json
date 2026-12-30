@@ -1,12 +1,1418 @@
 {
-  "schema_version": 3,
-  "status": "waiting",
+  "schema_version": 4,
+  "status": "ready",
   "hrrr_init": "2026123006",
   "gefs_init": "2026123006",
   "matching_policy": "same_initialization",
   "initialization_offset_hours": 0,
-  "generated_utc": "2026-12-30T08:16:44.094955+00:00",
-  "render_version": "forecast-comparison-v5-same-initialization",
-  "message": "Waiting for complete GEFS and HRRR products from the same initialization. No older GEFS cycle is substituted.",
-  "durations": {}
+  "generated_utc": "2026-12-30T12:10:50.706476+00:00",
+  "render_version": "gefs-duration-direct-v1",
+  "grid": {
+    "spacing_degrees": 0.25,
+    "shape": [
+      117,
+      253
+    ],
+    "regridding_performed": false
+  },
+  "matching": "Same initialization, forecast leads, valid start/end, duration, threshold and common finite land cells.",
+  "durations": {
+    "6h": {
+      "duration_hours": 6,
+      "status": "ready",
+      "method_note": "Both panels use directly predicted 6-hour CSGD distributions from separately trained duration-specific models.",
+      "construction": {
+        "gefs": {
+          "method": "direct_csgd",
+          "model_duration_hours": 6,
+          "model_sha256": "127a8600793cb8b14349839589b69b0a36f46ab5ef841b3fe46ace8b28305846"
+        },
+        "hrrr": {
+          "method": "direct_csgd",
+          "model_duration_hours": 6
+        }
+      },
+      "products": [
+        {
+          "id": "expected_precip",
+          "label": "Expected 6-hour rainfall",
+          "units": "inches",
+          "threshold_inch": null
+        },
+        {
+          "id": "prob_gt_0p5inch",
+          "label": "Probability of exceeding 0.5 inch in 6 hours",
+          "units": "%",
+          "threshold_inch": 0.5
+        },
+        {
+          "id": "prob_gt_1inch",
+          "label": "Probability of exceeding 1 inch in 6 hours",
+          "units": "%",
+          "threshold_inch": 1.0
+        },
+        {
+          "id": "prob_gt_2inch",
+          "label": "Probability of exceeding 2 inch in 6 hours",
+          "units": "%",
+          "threshold_inch": 2.0
+        }
+      ],
+      "windows": [
+        {
+          "id": "f00_f06",
+          "hrrr_init": "2026123006",
+          "gefs_init": "2026123006",
+          "duration_hours": 6,
+          "hrrr_end_fhr": 6,
+          "gefs_end_fhr": 6,
+          "valid_start": "2026-12-30T06:00:00Z",
+          "valid_end": "2026-12-30T12:00:00Z",
+          "hrrr_source_sha256": "e405dc4b0dc1879c994288778bd75b5a3f3de74acf7d21f0cf68b1d79399112a",
+          "gefs_source_sha256": "8f7727ddf8f26be7fd3cd7856a83733d26dc948aaa656ccc0e5acd239e9df3c9",
+          "method_note": "Both panels use directly predicted 6-hour CSGD distributions from separately trained duration-specific models.",
+          "products": [
+            {
+              "id": "expected_precip",
+              "label": "Expected 6-hour rainfall",
+              "units": "inches",
+              "threshold_inch": null,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f00_f06_expected_precip_13f493cf62d2_52408d45d07584f8.webp",
+              "sha256": "c526b3376c1c1533a64a8a74f10a3c564033e0de1a176ebd823be1fe3c1300a8",
+              "size_bytes": 183784,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "064243c06f16114ed1bba7ba2764944a969dd079539b4ef4faa7cdd406d74eb4"
+            },
+            {
+              "id": "prob_gt_0p5inch",
+              "label": "Probability of exceeding 0.5 inch in 6 hours",
+              "units": "%",
+              "threshold_inch": 0.5,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f00_f06_prob_gt_0p5inch_ca7d7ceabe10_52408d45d07584f8.webp",
+              "sha256": "75f9eb401eaf6f5e5827ee32b9ce0febb7a18329aa5fca4ec78ed9da75a0a998",
+              "size_bytes": 208168,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "96c3d3ce5de6236cd519d1c32ea221ad5900e083ce48cd9a9684782fb8d3ff5c"
+            },
+            {
+              "id": "prob_gt_1inch",
+              "label": "Probability of exceeding 1 inch in 6 hours",
+              "units": "%",
+              "threshold_inch": 1.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f00_f06_prob_gt_1inch_9eb5c31f00fc_52408d45d07584f8.webp",
+              "sha256": "1950ab2fcf73468ae130ea77cd3325457e30c2b0e70403ea4c892b9cc838bcf2",
+              "size_bytes": 166466,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "46e276cf570d9f31f9d558f9bfae3bb334e381446bf4b0060917f7050b7c10ba"
+            },
+            {
+              "id": "prob_gt_2inch",
+              "label": "Probability of exceeding 2 inch in 6 hours",
+              "units": "%",
+              "threshold_inch": 2.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f00_f06_prob_gt_2inch_02130ed3f8a7_52408d45d07584f8.webp",
+              "sha256": "70808e0a0a1fc18761e8d306e519813fb456224610d27ad4295ff23009da066f",
+              "size_bytes": 146882,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "250a3d45644240dd635d66163a1b1abeb0e8066895281fc81b8b87d9820d44f6"
+            }
+          ]
+        },
+        {
+          "id": "f06_f12",
+          "hrrr_init": "2026123006",
+          "gefs_init": "2026123006",
+          "duration_hours": 6,
+          "hrrr_end_fhr": 12,
+          "gefs_end_fhr": 12,
+          "valid_start": "2026-12-30T12:00:00Z",
+          "valid_end": "2026-12-30T18:00:00Z",
+          "hrrr_source_sha256": "c29aeea6dc37e7c9b2ab7fd883ff376dc2c60b998b35ad809777a3da4f9cea3f",
+          "gefs_source_sha256": "b4aefff6afbd140a23e6df5a3db6d1efe17288385dd7986dd4ae5010f2cff4f8",
+          "method_note": "Both panels use directly predicted 6-hour CSGD distributions from separately trained duration-specific models.",
+          "products": [
+            {
+              "id": "expected_precip",
+              "label": "Expected 6-hour rainfall",
+              "units": "inches",
+              "threshold_inch": null,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f06_f12_expected_precip_9f33289ab39f_52408d45d07584f8.webp",
+              "sha256": "090d3660dbbf23778a87e2200c6f9faad8de706bc2880c1be211c0dc2e6b32e5",
+              "size_bytes": 190172,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "436af783cf8d99b9e52c695df781f107d8069a4012415820f33a44fb48822d93"
+            },
+            {
+              "id": "prob_gt_0p5inch",
+              "label": "Probability of exceeding 0.5 inch in 6 hours",
+              "units": "%",
+              "threshold_inch": 0.5,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f06_f12_prob_gt_0p5inch_155f1b16c66b_52408d45d07584f8.webp",
+              "sha256": "82ec6b55eefa6673107c56e9830bf6855714ea632fa8c053ffd5099a337825ce",
+              "size_bytes": 223478,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "9db9045cfb9082aec86126051a22b1d06a5c62bb62a5aa05e115bf3e14d0f75a"
+            },
+            {
+              "id": "prob_gt_1inch",
+              "label": "Probability of exceeding 1 inch in 6 hours",
+              "units": "%",
+              "threshold_inch": 1.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f06_f12_prob_gt_1inch_1cd83e699ac1_52408d45d07584f8.webp",
+              "sha256": "d5ebc111078405c4fd3ae9b72316ee7093c235b898b059146aada1f2d2b103fb",
+              "size_bytes": 176684,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "7a15eac66d7a5e8e143b2a812d6a04cc1bc8b630a6282c3fe2b6343db9329ef3"
+            },
+            {
+              "id": "prob_gt_2inch",
+              "label": "Probability of exceeding 2 inch in 6 hours",
+              "units": "%",
+              "threshold_inch": 2.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f06_f12_prob_gt_2inch_10bc70f0a108_52408d45d07584f8.webp",
+              "sha256": "1e175c0bcdd9aa3f4be17cbf18e64cc54cc57a6829ffa2533090136f01446c69",
+              "size_bytes": 149490,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "99891ba8b725bb4bb23e8477ee10b6589188ac9c6e4b6f55583442f5c96dcfcd"
+            }
+          ]
+        },
+        {
+          "id": "f12_f18",
+          "hrrr_init": "2026123006",
+          "gefs_init": "2026123006",
+          "duration_hours": 6,
+          "hrrr_end_fhr": 18,
+          "gefs_end_fhr": 18,
+          "valid_start": "2026-12-30T18:00:00Z",
+          "valid_end": "2026-12-31T00:00:00Z",
+          "hrrr_source_sha256": "57cd7e6264da716bcac35bced4e7ab2e4bc8a128adfaa16a896b995414579e3e",
+          "gefs_source_sha256": "b0ac8cd4b18844e7e03b2903dd062d7aa4219d9067d3d5d44bcd71323618cd0e",
+          "method_note": "Both panels use directly predicted 6-hour CSGD distributions from separately trained duration-specific models.",
+          "products": [
+            {
+              "id": "expected_precip",
+              "label": "Expected 6-hour rainfall",
+              "units": "inches",
+              "threshold_inch": null,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f12_f18_expected_precip_7b95f270a7e0_52408d45d07584f8.webp",
+              "sha256": "d920243ea4b4ebda36ab8393abec70c103417c9544e36710a9603e428d391198",
+              "size_bytes": 188168,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "bc2bfb81100ba279614180b8ee00c67738cacec5f81950a5e39b715e958fefcd"
+            },
+            {
+              "id": "prob_gt_0p5inch",
+              "label": "Probability of exceeding 0.5 inch in 6 hours",
+              "units": "%",
+              "threshold_inch": 0.5,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f12_f18_prob_gt_0p5inch_9d20e0ff4afc_52408d45d07584f8.webp",
+              "sha256": "45d50db2cda3f906b87949650a489f82bb980b501851100e81f33547ecce4aa0",
+              "size_bytes": 238728,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "2e03bde045dd4665bb4b8d38b9ac865c79d20fb6a4ad6ab2680fcce2448aacb0"
+            },
+            {
+              "id": "prob_gt_1inch",
+              "label": "Probability of exceeding 1 inch in 6 hours",
+              "units": "%",
+              "threshold_inch": 1.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f12_f18_prob_gt_1inch_c5d754b1d748_52408d45d07584f8.webp",
+              "sha256": "81ba4c6df456c51d2699a08598975f67683e6a7b413085f56c1948f8dfa28106",
+              "size_bytes": 175746,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "c70c0ab32114c9bf39c7eb6cdd2e3f6e294a6060cacb3eb9cd6383e603a28355"
+            },
+            {
+              "id": "prob_gt_2inch",
+              "label": "Probability of exceeding 2 inch in 6 hours",
+              "units": "%",
+              "threshold_inch": 2.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f12_f18_prob_gt_2inch_4bdc27eb497b_52408d45d07584f8.webp",
+              "sha256": "c0fa35c28a36c19c3025eac4ad459bb4a7995312fe14a0654219b38eb82c7638",
+              "size_bytes": 151390,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "569d13cca3fcd584143560bec884ae6cf516b497f7a7376062f2eae84e7107f2"
+            }
+          ]
+        },
+        {
+          "id": "f18_f24",
+          "hrrr_init": "2026123006",
+          "gefs_init": "2026123006",
+          "duration_hours": 6,
+          "hrrr_end_fhr": 24,
+          "gefs_end_fhr": 24,
+          "valid_start": "2026-12-31T00:00:00Z",
+          "valid_end": "2026-12-31T06:00:00Z",
+          "hrrr_source_sha256": "c17ec1a90ed85c56eb9368de501ad75e0359056864cef5bcb2a9f8118f5a0eb0",
+          "gefs_source_sha256": "892d467bebe2426b4aad2e48d6d31eef66d8408957763d03fb30203ad1ee75a6",
+          "method_note": "Both panels use directly predicted 6-hour CSGD distributions from separately trained duration-specific models.",
+          "products": [
+            {
+              "id": "expected_precip",
+              "label": "Expected 6-hour rainfall",
+              "units": "inches",
+              "threshold_inch": null,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f18_f24_expected_precip_94c87704c37c_52408d45d07584f8.webp",
+              "sha256": "7929fb9b6364cec6b2f2e83c63a2a82767bd90af561f87a866aea95b698eb6e3",
+              "size_bytes": 186390,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "967eff56545f315d761c6d28ef57af81d668d611d210ba466594e01911bde9bc"
+            },
+            {
+              "id": "prob_gt_0p5inch",
+              "label": "Probability of exceeding 0.5 inch in 6 hours",
+              "units": "%",
+              "threshold_inch": 0.5,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f18_f24_prob_gt_0p5inch_aef5cb09df30_52408d45d07584f8.webp",
+              "sha256": "fb3d79af304176be0843a7b19f6e89b01f2f8bd6a9c34c631191fdab85ba76cc",
+              "size_bytes": 243554,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "84517e6be73ab345c4b08b003c33c520769038e016324520500e3264bdc29174"
+            },
+            {
+              "id": "prob_gt_1inch",
+              "label": "Probability of exceeding 1 inch in 6 hours",
+              "units": "%",
+              "threshold_inch": 1.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f18_f24_prob_gt_1inch_e36e6da0aaf4_52408d45d07584f8.webp",
+              "sha256": "08ebc5ac6c945a949ca2141c641efff501ec59c9c6b35e0705a942fe27f8adb3",
+              "size_bytes": 170982,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "b4c4b465eda7899c2cde288d2f8b412e02649dcb88a178b40bb950bd7dd0b1f2"
+            },
+            {
+              "id": "prob_gt_2inch",
+              "label": "Probability of exceeding 2 inch in 6 hours",
+              "units": "%",
+              "threshold_inch": 2.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f18_f24_prob_gt_2inch_dd4860e55c08_52408d45d07584f8.webp",
+              "sha256": "7dee43db8926c168cbff0183e962615bb055fffa309bb5563e00a9823ae661a8",
+              "size_bytes": 147294,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "95a9f258c0a962cbe8aa0798e0079ad5d78d5807062aed4875a3f9916bea6976"
+            }
+          ]
+        },
+        {
+          "id": "f24_f30",
+          "hrrr_init": "2026123006",
+          "gefs_init": "2026123006",
+          "duration_hours": 6,
+          "hrrr_end_fhr": 30,
+          "gefs_end_fhr": 30,
+          "valid_start": "2026-12-31T06:00:00Z",
+          "valid_end": "2026-12-31T12:00:00Z",
+          "hrrr_source_sha256": "3f379ac4093d3b573cf6d0ecd3e851f54da69b7254e4e5375331018a8f4c5336",
+          "gefs_source_sha256": "d26a71eb860396b6f6cc5812ab2bc5529eb1c6f1eeb5251bad7e9e4f9246b6f6",
+          "method_note": "Both panels use directly predicted 6-hour CSGD distributions from separately trained duration-specific models.",
+          "products": [
+            {
+              "id": "expected_precip",
+              "label": "Expected 6-hour rainfall",
+              "units": "inches",
+              "threshold_inch": null,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f24_f30_expected_precip_1882da4b5467_52408d45d07584f8.webp",
+              "sha256": "e4684652ce706e37bcdbf30286b832bac235d506bf1b80bc9ce5140e233d57b4",
+              "size_bytes": 183154,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "b52ed680420748c0e23d9715619c34563b858b344ef084b2766cbd822a39b03e"
+            },
+            {
+              "id": "prob_gt_0p5inch",
+              "label": "Probability of exceeding 0.5 inch in 6 hours",
+              "units": "%",
+              "threshold_inch": 0.5,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f24_f30_prob_gt_0p5inch_3684927a2771_52408d45d07584f8.webp",
+              "sha256": "3a0b145376b42a71aa3b93c40822b6c10da72bc3eaba887c4f6cf3e560f0d050",
+              "size_bytes": 238054,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "6d4337d530e0faff2bd412d6534443204303d78511bc5b459871581df74439a1"
+            },
+            {
+              "id": "prob_gt_1inch",
+              "label": "Probability of exceeding 1 inch in 6 hours",
+              "units": "%",
+              "threshold_inch": 1.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f24_f30_prob_gt_1inch_9f0144ed402c_52408d45d07584f8.webp",
+              "sha256": "1267510e56311794daf10592ce64697677628cf8c0350d2043a0ddcf8095d2db",
+              "size_bytes": 170254,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "f12e7d7205aa4dce3a87a381b1e8252d3b19688ee44c19028b7580d32dc91dc4"
+            },
+            {
+              "id": "prob_gt_2inch",
+              "label": "Probability of exceeding 2 inch in 6 hours",
+              "units": "%",
+              "threshold_inch": 2.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f24_f30_prob_gt_2inch_7c4735f0fc3e_52408d45d07584f8.webp",
+              "sha256": "760376eae2e2aa5c78df5de6c3550914c454835cdb1dc5f0dd7ec654ba07c1b4",
+              "size_bytes": 145800,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "7b71b39c7915fd2dbcbc04327af462653d3e1aff7cf50e1c6db44154b69ca19b"
+            }
+          ]
+        },
+        {
+          "id": "f30_f36",
+          "hrrr_init": "2026123006",
+          "gefs_init": "2026123006",
+          "duration_hours": 6,
+          "hrrr_end_fhr": 36,
+          "gefs_end_fhr": 36,
+          "valid_start": "2026-12-31T12:00:00Z",
+          "valid_end": "2026-12-31T18:00:00Z",
+          "hrrr_source_sha256": "fdc8edc9d0434d15eedfe52be30558522eba4bff0c3fa2642ef324abf27d2374",
+          "gefs_source_sha256": "ab22efe897afb641c6a5a34119e2865a8b38894649b9b3a87e926e84076befae",
+          "method_note": "Both panels use directly predicted 6-hour CSGD distributions from separately trained duration-specific models.",
+          "products": [
+            {
+              "id": "expected_precip",
+              "label": "Expected 6-hour rainfall",
+              "units": "inches",
+              "threshold_inch": null,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f30_f36_expected_precip_959306692165_52408d45d07584f8.webp",
+              "sha256": "207d3ce68c028370a9cc83e131a8112d45578e6771b72b0926c705d671e52d0f",
+              "size_bytes": 177758,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "88c9bbda7d57705f5699751d56536dffdbf3f5483134e3d528741f2a1dcb86e5"
+            },
+            {
+              "id": "prob_gt_0p5inch",
+              "label": "Probability of exceeding 0.5 inch in 6 hours",
+              "units": "%",
+              "threshold_inch": 0.5,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f30_f36_prob_gt_0p5inch_6bced639c626_52408d45d07584f8.webp",
+              "sha256": "58db0410250a59d8d88f77c7031bfa6eb43ea0c23db1b32e8230afeb80597e17",
+              "size_bytes": 229884,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "b6aae3f982f36f6d4f776b793d1ba108a098dfb86cfc21eb4d03386c1068c071"
+            },
+            {
+              "id": "prob_gt_1inch",
+              "label": "Probability of exceeding 1 inch in 6 hours",
+              "units": "%",
+              "threshold_inch": 1.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f30_f36_prob_gt_1inch_70d3da0a837a_52408d45d07584f8.webp",
+              "sha256": "54ba9b8e46407d659a1e54608b0ea765b4bfbfb50a926aa6901a59fc2f8e2abb",
+              "size_bytes": 170646,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "217e505df2b7fc87ea6f3428e6ed728b28bdadbc04167080883f93688b70f4f3"
+            },
+            {
+              "id": "prob_gt_2inch",
+              "label": "Probability of exceeding 2 inch in 6 hours",
+              "units": "%",
+              "threshold_inch": 2.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f30_f36_prob_gt_2inch_5ba911003a95_52408d45d07584f8.webp",
+              "sha256": "dceb59ed059caf6457f2556999d991cfea6828594599063c4c5753350ed2c43d",
+              "size_bytes": 146236,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "5009d037199a4477ee64e49af9ebe0dcf9fae5c3a37466895d3162de9a935cdf"
+            }
+          ]
+        },
+        {
+          "id": "f36_f42",
+          "hrrr_init": "2026123006",
+          "gefs_init": "2026123006",
+          "duration_hours": 6,
+          "hrrr_end_fhr": 42,
+          "gefs_end_fhr": 42,
+          "valid_start": "2026-12-31T18:00:00Z",
+          "valid_end": "2027-01-01T00:00:00Z",
+          "hrrr_source_sha256": "5d7f489e91ca7efcaeaf4c78c28f788fd6a006af9933b14d50446c92d336c37b",
+          "gefs_source_sha256": "75777d186b13ad89ee396ed5f4d928304403448fe902c8cd0704e14cc1c1e500",
+          "method_note": "Both panels use directly predicted 6-hour CSGD distributions from separately trained duration-specific models.",
+          "products": [
+            {
+              "id": "expected_precip",
+              "label": "Expected 6-hour rainfall",
+              "units": "inches",
+              "threshold_inch": null,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f36_f42_expected_precip_704288c57cdf_52408d45d07584f8.webp",
+              "sha256": "3a2f08fe4db3aca3adfc520299514dd99cb7d6ea0d1bf63bab5adaa5fa7eb6bc",
+              "size_bytes": 176770,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "f3902e5f393f2e0d38544566c940d3ec6744f8eafb75f392971d17e0104bba44"
+            },
+            {
+              "id": "prob_gt_0p5inch",
+              "label": "Probability of exceeding 0.5 inch in 6 hours",
+              "units": "%",
+              "threshold_inch": 0.5,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f36_f42_prob_gt_0p5inch_63fda501086d_52408d45d07584f8.webp",
+              "sha256": "f2c3a959252b7e5a7c929a06c2abcdc893e92887b7bd126cd6404b5027df3740",
+              "size_bytes": 220822,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "7e5e23e2c2ff753b3e843a9edb853ccae104f182933b14615d5d73b0acab7cfd"
+            },
+            {
+              "id": "prob_gt_1inch",
+              "label": "Probability of exceeding 1 inch in 6 hours",
+              "units": "%",
+              "threshold_inch": 1.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f36_f42_prob_gt_1inch_e438c28df2a6_52408d45d07584f8.webp",
+              "sha256": "c3f4e9632d594ed3cd20a8905c205748c69e5c2ac9525a0453dbc9718645a1e3",
+              "size_bytes": 167410,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "aec8789d0e00c838ee4baace9b1a7301434be8ba0e98132847735e08c8aa701d"
+            },
+            {
+              "id": "prob_gt_2inch",
+              "label": "Probability of exceeding 2 inch in 6 hours",
+              "units": "%",
+              "threshold_inch": 2.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f36_f42_prob_gt_2inch_ac848afe1507_52408d45d07584f8.webp",
+              "sha256": "8da736e76a7a5268f773418c4a339bfe958561869d531968a3590298f3f52c5a",
+              "size_bytes": 146962,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "5fd93e5c2e6eff4739d270e91657b083cfc4b0c5cd22c0ca0ea20d9eec3eb9bc"
+            }
+          ]
+        },
+        {
+          "id": "f42_f48",
+          "hrrr_init": "2026123006",
+          "gefs_init": "2026123006",
+          "duration_hours": 6,
+          "hrrr_end_fhr": 48,
+          "gefs_end_fhr": 48,
+          "valid_start": "2027-01-01T00:00:00Z",
+          "valid_end": "2027-01-01T06:00:00Z",
+          "hrrr_source_sha256": "ba5d25ff97054106171948477a002fc0f34245c826dd9b4f1f6d565fc2d2632c",
+          "gefs_source_sha256": "1b54902b4458837addad6a35bd0bc053c4fbf6eb407a16fe5f0b1b0ef1b18738",
+          "method_note": "Both panels use directly predicted 6-hour CSGD distributions from separately trained duration-specific models.",
+          "products": [
+            {
+              "id": "expected_precip",
+              "label": "Expected 6-hour rainfall",
+              "units": "inches",
+              "threshold_inch": null,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f42_f48_expected_precip_f9108baf79ff_52408d45d07584f8.webp",
+              "sha256": "b3e1a3812bd5d6fccb3ae46a5e05f4119aa1c56002d7e6e5e4b8867858466f79",
+              "size_bytes": 176708,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "7922d049546a467350ab3591327b66883f9a19073e36595ca6c79a4dbc197d5c"
+            },
+            {
+              "id": "prob_gt_0p5inch",
+              "label": "Probability of exceeding 0.5 inch in 6 hours",
+              "units": "%",
+              "threshold_inch": 0.5,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f42_f48_prob_gt_0p5inch_57e55a561296_52408d45d07584f8.webp",
+              "sha256": "a1c21d2fce405e9fd6d0a27c5ca1ca1f18e083a95d5956e97893ecd6738e32c1",
+              "size_bytes": 224526,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "e46b6b425dfbc7e8df52d741c3a1e0bc7c4c8d5c5cc1822857c42282c2647b43"
+            },
+            {
+              "id": "prob_gt_1inch",
+              "label": "Probability of exceeding 1 inch in 6 hours",
+              "units": "%",
+              "threshold_inch": 1.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f42_f48_prob_gt_1inch_47bab40d0bba_52408d45d07584f8.webp",
+              "sha256": "66e98643dcecc15608eeb34a1034f9b4c6c5096b3f2ed2baf15e93a1c72208b0",
+              "size_bytes": 165332,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "d9f986b9bae92999521445c009135ad95bb2dcfc75d4d56ff7ea1cbc0f1be396"
+            },
+            {
+              "id": "prob_gt_2inch",
+              "label": "Probability of exceeding 2 inch in 6 hours",
+              "units": "%",
+              "threshold_inch": 2.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/6h_f42_f48_prob_gt_2inch_f865ec8ec7cf_52408d45d07584f8.webp",
+              "sha256": "3ebf3d04f8a8e46853ff92105745c24f434e555ad2867175c63c94ccc059af54",
+              "size_bytes": 145306,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "dcc6a219ddc4c97e189527451d22c5546254e591e943bff2d6ba725b0b1c7138"
+            }
+          ]
+        }
+      ],
+      "gefs_source_sha256": "127a8600793cb8b14349839589b69b0a36f46ab5ef841b3fe46ace8b28305846"
+    },
+    "12h": {
+      "duration_hours": 12,
+      "status": "ready",
+      "method_note": "Both panels use directly predicted 12-hour CSGD distributions from separately trained duration-specific models.",
+      "construction": {
+        "gefs": {
+          "method": "direct_csgd",
+          "model_duration_hours": 12,
+          "model_sha256": "5e6c745994021a86a54d4c273aad655007a469685b4473edb037073f046c1092"
+        },
+        "hrrr": {
+          "method": "direct_csgd",
+          "model_duration_hours": 12
+        }
+      },
+      "products": [
+        {
+          "id": "expected_precip",
+          "label": "Expected 12-hour rainfall",
+          "units": "inches",
+          "threshold_inch": null
+        },
+        {
+          "id": "prob_gt_0p5inch",
+          "label": "Probability of exceeding 0.5 inch in 12 hours",
+          "units": "%",
+          "threshold_inch": 0.5
+        },
+        {
+          "id": "prob_gt_1inch",
+          "label": "Probability of exceeding 1 inch in 12 hours",
+          "units": "%",
+          "threshold_inch": 1.0
+        },
+        {
+          "id": "prob_gt_2inch",
+          "label": "Probability of exceeding 2 inch in 12 hours",
+          "units": "%",
+          "threshold_inch": 2.0
+        }
+      ],
+      "windows": [
+        {
+          "id": "f00_f12",
+          "hrrr_init": "2026123006",
+          "gefs_init": "2026123006",
+          "duration_hours": 12,
+          "hrrr_end_fhr": 12,
+          "gefs_end_fhr": 12,
+          "valid_start": "2026-12-30T06:00:00Z",
+          "valid_end": "2026-12-30T18:00:00Z",
+          "hrrr_source_sha256": "fccecfb4a7c57ab401db88aa958509bbd01143cc3224a50afbf239df16dfdba8",
+          "gefs_source_sha256": "7c72ffcd099ca50abf8ba7e9e6fdf8a653616e6c5aac75be12f036c94e2d152b",
+          "method_note": "Both panels use directly predicted 12-hour CSGD distributions from separately trained duration-specific models.",
+          "products": [
+            {
+              "id": "expected_precip",
+              "label": "Expected 12-hour rainfall",
+              "units": "inches",
+              "threshold_inch": null,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f00_f12_expected_precip_1c5fdc96279e_52408d45d07584f8.webp",
+              "sha256": "21b334fdfe0de6b03803fbb1fa82affb493e89753844502697d928a9473da360",
+              "size_bytes": 214736,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "fe02ebb939ff3a66b58dfa790a85c164e99a068bebdec43549f61d7439a71fa2"
+            },
+            {
+              "id": "prob_gt_0p5inch",
+              "label": "Probability of exceeding 0.5 inch in 12 hours",
+              "units": "%",
+              "threshold_inch": 0.5,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f00_f12_prob_gt_0p5inch_8d066c6b6afb_52408d45d07584f8.webp",
+              "sha256": "d91cf2dd87831261bf8fba1abb155f42b6cac7e344e0c480962a1d72584ac1a2",
+              "size_bytes": 244408,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "a53ecafebee2593a99a7b60b564a8f95e54e51474bd454e2bedf1003630a1bc0"
+            },
+            {
+              "id": "prob_gt_1inch",
+              "label": "Probability of exceeding 1 inch in 12 hours",
+              "units": "%",
+              "threshold_inch": 1.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f00_f12_prob_gt_1inch_15708c26e4f1_52408d45d07584f8.webp",
+              "sha256": "b3bf10610e22e128b7ad2848b925c61e4128224ad011c21d8da126673c4a5006",
+              "size_bytes": 206734,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "77f5e188be4525be7eb3c4f6d496309c33e57242b8e1794e31c11bf8a97075a1"
+            },
+            {
+              "id": "prob_gt_2inch",
+              "label": "Probability of exceeding 2 inch in 12 hours",
+              "units": "%",
+              "threshold_inch": 2.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f00_f12_prob_gt_2inch_5dbe4a3c5f2d_52408d45d07584f8.webp",
+              "sha256": "84a672536d4ced8fe4c13e9106afc8a8ebc3b38a69f25bc19c5a0391ff46a757",
+              "size_bytes": 166028,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "e4f8a4c716bcde57c7d180b6f4678cb0bb053addfbecd00d3c44b7a8c7bc6d6d"
+            }
+          ]
+        },
+        {
+          "id": "f06_f18",
+          "hrrr_init": "2026123006",
+          "gefs_init": "2026123006",
+          "duration_hours": 12,
+          "hrrr_end_fhr": 18,
+          "gefs_end_fhr": 18,
+          "valid_start": "2026-12-30T12:00:00Z",
+          "valid_end": "2026-12-31T00:00:00Z",
+          "hrrr_source_sha256": "96b5020a12eb39817e1ef5ee783eed287e7e704f69698bc7dbcfdf6513b56dcd",
+          "gefs_source_sha256": "6381679a635390bd6ba98504586333635ea85133a494e947b7848165dcc4cc5d",
+          "method_note": "Both panels use directly predicted 12-hour CSGD distributions from separately trained duration-specific models.",
+          "products": [
+            {
+              "id": "expected_precip",
+              "label": "Expected 12-hour rainfall",
+              "units": "inches",
+              "threshold_inch": null,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f06_f18_expected_precip_8e40d84ae127_52408d45d07584f8.webp",
+              "sha256": "70faaae7503d56ad66bfef6247743cbc0b5abb462dc100816591c80b3c857b1b",
+              "size_bytes": 221682,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "2352567d5ff438b74082f1de937fe4e06dfb8dc7c1d195142f6a21fa50a51152"
+            },
+            {
+              "id": "prob_gt_0p5inch",
+              "label": "Probability of exceeding 0.5 inch in 12 hours",
+              "units": "%",
+              "threshold_inch": 0.5,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f06_f18_prob_gt_0p5inch_ea9d8dc0ef41_52408d45d07584f8.webp",
+              "sha256": "2d5c58f6916f7cb2b0c0d8181c0ae52d7638dc8d9e73460f539eafe8a67c057e",
+              "size_bytes": 258796,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "004a2d32baf402774c3f05bde8c36de0aefd2b6f37a3a620ff3f86a75b28f61d"
+            },
+            {
+              "id": "prob_gt_1inch",
+              "label": "Probability of exceeding 1 inch in 12 hours",
+              "units": "%",
+              "threshold_inch": 1.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f06_f18_prob_gt_1inch_d8184eadf867_52408d45d07584f8.webp",
+              "sha256": "7e815d88ba7052a3ab705d4442dddc75402b189759206eea8c488b376a8d387b",
+              "size_bytes": 217220,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "e1bec11d5a31c73534e0d396f7aef3acf6333ee20fe22aee8f821a1b7673ae63"
+            },
+            {
+              "id": "prob_gt_2inch",
+              "label": "Probability of exceeding 2 inch in 12 hours",
+              "units": "%",
+              "threshold_inch": 2.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f06_f18_prob_gt_2inch_cc5449e86323_52408d45d07584f8.webp",
+              "sha256": "18b19fff6449694e24ac07d12efedfeb4f7fb982e264f679e8baeff96f31b085",
+              "size_bytes": 170828,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "40e7c474d0edec69cd9aaf69fbd6c90fd0a5fc9db575c4f32dba002562dacd78"
+            }
+          ]
+        },
+        {
+          "id": "f12_f24",
+          "hrrr_init": "2026123006",
+          "gefs_init": "2026123006",
+          "duration_hours": 12,
+          "hrrr_end_fhr": 24,
+          "gefs_end_fhr": 24,
+          "valid_start": "2026-12-30T18:00:00Z",
+          "valid_end": "2026-12-31T06:00:00Z",
+          "hrrr_source_sha256": "a87b394e867f5acf2bec18b06611da2bb376685c4bf6068d338814f2eac59fa9",
+          "gefs_source_sha256": "c600a7111b4a21c619c38a32f74bbff02fc0fc3d909bdd159df40edb12c3e20a",
+          "method_note": "Both panels use directly predicted 12-hour CSGD distributions from separately trained duration-specific models.",
+          "products": [
+            {
+              "id": "expected_precip",
+              "label": "Expected 12-hour rainfall",
+              "units": "inches",
+              "threshold_inch": null,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f12_f24_expected_precip_11ff5c151727_52408d45d07584f8.webp",
+              "sha256": "e9ab56f803dbc63c8bcf3fe6d9060be711dffaa3e846cba66ec38c2e610b4437",
+              "size_bytes": 216802,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "69f659ac57813beab4fc5e478197bb11c6482fa0b24537c76e03370f3cf8452f"
+            },
+            {
+              "id": "prob_gt_0p5inch",
+              "label": "Probability of exceeding 0.5 inch in 12 hours",
+              "units": "%",
+              "threshold_inch": 0.5,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f12_f24_prob_gt_0p5inch_53663d7da544_52408d45d07584f8.webp",
+              "sha256": "8b14363228f7ae97cf37ddfe20973e1a9c7e148c346172307660938fdb0b04e9",
+              "size_bytes": 274500,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "6fad31545af3a1a6289d9f74c93ac70162dfdd908ddc5955ac9954854528b792"
+            },
+            {
+              "id": "prob_gt_1inch",
+              "label": "Probability of exceeding 1 inch in 12 hours",
+              "units": "%",
+              "threshold_inch": 1.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f12_f24_prob_gt_1inch_e4ce7605b6dd_52408d45d07584f8.webp",
+              "sha256": "1db297dea75ec9eeb726205d43e74d94be28a8e3d0e98f912578f47600d67a7f",
+              "size_bytes": 224560,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "3cccc92d8853dcb5ebfaf637ee0fe6d8c1a325d952fe49240060146289f03e47"
+            },
+            {
+              "id": "prob_gt_2inch",
+              "label": "Probability of exceeding 2 inch in 12 hours",
+              "units": "%",
+              "threshold_inch": 2.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f12_f24_prob_gt_2inch_fb47fa3d9528_52408d45d07584f8.webp",
+              "sha256": "9bae213ca5e1f4c239e13aad278e1684312fe9c0ba51bab18c9dec3899dfd993",
+              "size_bytes": 164342,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "f4fddafdc4b7b22e1e3c36ed60582aecc0fe13d938723e02a80b81d7ebc1390a"
+            }
+          ]
+        },
+        {
+          "id": "f18_f30",
+          "hrrr_init": "2026123006",
+          "gefs_init": "2026123006",
+          "duration_hours": 12,
+          "hrrr_end_fhr": 30,
+          "gefs_end_fhr": 30,
+          "valid_start": "2026-12-31T00:00:00Z",
+          "valid_end": "2026-12-31T12:00:00Z",
+          "hrrr_source_sha256": "7c865999ec1cf72402c125a255ac4c97c8ca7d4b34b6846e877c92841e5328b6",
+          "gefs_source_sha256": "04283802ac0658b7fc271d79e4555058609dcabbab83670b655f2d9b68d7b692",
+          "method_note": "Both panels use directly predicted 12-hour CSGD distributions from separately trained duration-specific models.",
+          "products": [
+            {
+              "id": "expected_precip",
+              "label": "Expected 12-hour rainfall",
+              "units": "inches",
+              "threshold_inch": null,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f18_f30_expected_precip_a947da1b4451_52408d45d07584f8.webp",
+              "sha256": "c3d1772c32058e768beaefd3026c110d9f2f3bb782e89cc595f89d1c0f6ba41c",
+              "size_bytes": 207890,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "603c01b1dab07c35e41cb4cd365075b9e4bd54dc97be4af2f8a29a47b43e7dc6"
+            },
+            {
+              "id": "prob_gt_0p5inch",
+              "label": "Probability of exceeding 0.5 inch in 12 hours",
+              "units": "%",
+              "threshold_inch": 0.5,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f18_f30_prob_gt_0p5inch_1780f10a4828_52408d45d07584f8.webp",
+              "sha256": "ac8cb24be38315005f5bb750b55785fb88927812311bd767325d6940f8b7ba49",
+              "size_bytes": 278406,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "cabb59fcf17c85c98205288efaa81240517b6cc995401a6ad0434899a09b4d9c"
+            },
+            {
+              "id": "prob_gt_1inch",
+              "label": "Probability of exceeding 1 inch in 12 hours",
+              "units": "%",
+              "threshold_inch": 1.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f18_f30_prob_gt_1inch_81998342bd7d_52408d45d07584f8.webp",
+              "sha256": "559dd06f02cd5a82d16a4f441cd9430ccaeff8f10d8c9e7a370062dbaa541e38",
+              "size_bytes": 223128,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "f947f86946de29107aad9f8ff6fba32e3de9984dd98d1280750e162f943fc57b"
+            },
+            {
+              "id": "prob_gt_2inch",
+              "label": "Probability of exceeding 2 inch in 12 hours",
+              "units": "%",
+              "threshold_inch": 2.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f18_f30_prob_gt_2inch_ea6ef4f8e7d5_52408d45d07584f8.webp",
+              "sha256": "3a2cb16ffe085a876cb49bca8f071dc154ba8d27d95c9e7caf304a621b424c2a",
+              "size_bytes": 159904,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "e56cc321afdea8abd4196919175a271e516965839588208a1864638fe6b1c783"
+            }
+          ]
+        },
+        {
+          "id": "f24_f36",
+          "hrrr_init": "2026123006",
+          "gefs_init": "2026123006",
+          "duration_hours": 12,
+          "hrrr_end_fhr": 36,
+          "gefs_end_fhr": 36,
+          "valid_start": "2026-12-31T06:00:00Z",
+          "valid_end": "2026-12-31T18:00:00Z",
+          "hrrr_source_sha256": "bc8347b8671790ada178a0c10b920914a0b4c599c2f930b13cdcdffc68f1a30f",
+          "gefs_source_sha256": "e5e6ea35cfd5fefc51e61eb527e60785bd926e0767a46cba347d30df6f6c8dad",
+          "method_note": "Both panels use directly predicted 12-hour CSGD distributions from separately trained duration-specific models.",
+          "products": [
+            {
+              "id": "expected_precip",
+              "label": "Expected 12-hour rainfall",
+              "units": "inches",
+              "threshold_inch": null,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f24_f36_expected_precip_16a91a304046_52408d45d07584f8.webp",
+              "sha256": "8989d81d6fb69cd36c224dc99413ac975e7f0c18453c79433b527d442e9cf114",
+              "size_bytes": 202340,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "000a29c4888f26d3bb2d50048eaa90883532c23c0bcd29be5cf5ecfd291ed08a"
+            },
+            {
+              "id": "prob_gt_0p5inch",
+              "label": "Probability of exceeding 0.5 inch in 12 hours",
+              "units": "%",
+              "threshold_inch": 0.5,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f24_f36_prob_gt_0p5inch_f7631323d018_52408d45d07584f8.webp",
+              "sha256": "e294529d2ddacf1906ee272832e5339e8dc33ac4a00688fa6ad0af5d12c6336a",
+              "size_bytes": 266526,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "5c7fc34f43d1141a8ada48dbff7d098e4594f6e77a330a653772e17707dc290b"
+            },
+            {
+              "id": "prob_gt_1inch",
+              "label": "Probability of exceeding 1 inch in 12 hours",
+              "units": "%",
+              "threshold_inch": 1.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f24_f36_prob_gt_1inch_916e8d7522e3_52408d45d07584f8.webp",
+              "sha256": "a4b71c46df539c36896e43ce5e9fa377653cbb80474b6a2cb10d460477f228bd",
+              "size_bytes": 223064,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "a8d7edcb5916b60398243656ecbc54715a35766874550c857a956f2b881388ff"
+            },
+            {
+              "id": "prob_gt_2inch",
+              "label": "Probability of exceeding 2 inch in 12 hours",
+              "units": "%",
+              "threshold_inch": 2.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f24_f36_prob_gt_2inch_16ec5ba104ac_52408d45d07584f8.webp",
+              "sha256": "b7baa76fe1a850d002c4c08e031f6065844710760d813ae8c015a8662a4c4928",
+              "size_bytes": 159862,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "8444a1629cb6ee74bc1a42be18c304efc86c980cfaa352c41464b98136bb23f7"
+            }
+          ]
+        },
+        {
+          "id": "f30_f42",
+          "hrrr_init": "2026123006",
+          "gefs_init": "2026123006",
+          "duration_hours": 12,
+          "hrrr_end_fhr": 42,
+          "gefs_end_fhr": 42,
+          "valid_start": "2026-12-31T12:00:00Z",
+          "valid_end": "2027-01-01T00:00:00Z",
+          "hrrr_source_sha256": "2a326b1863ce21925271b3726ae28b925ebf9b125790f42804a30f3895b1ce9f",
+          "gefs_source_sha256": "c43fd73bb8f6ab1aed63718b7e6e14e43a7b6bfbc81cbc521ca9c04cd95dcf2c",
+          "method_note": "Both panels use directly predicted 12-hour CSGD distributions from separately trained duration-specific models.",
+          "products": [
+            {
+              "id": "expected_precip",
+              "label": "Expected 12-hour rainfall",
+              "units": "inches",
+              "threshold_inch": null,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f30_f42_expected_precip_5e3f07158c55_52408d45d07584f8.webp",
+              "sha256": "c4fa1774d7ba6ca14515019455adc379005cdc5b97ffd33e860d68f9d2a0856b",
+              "size_bytes": 199604,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "a0d7c0cdc3d5a5702e0ae6b31d8faff1a9e1371f77022ab076797c7f530ba0cd"
+            },
+            {
+              "id": "prob_gt_0p5inch",
+              "label": "Probability of exceeding 0.5 inch in 12 hours",
+              "units": "%",
+              "threshold_inch": 0.5,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f30_f42_prob_gt_0p5inch_c3504d993d0c_52408d45d07584f8.webp",
+              "sha256": "de7e38e56b1beabb6c96984d0d21bd016383732d3580d043995551d8cea0d097",
+              "size_bytes": 254944,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "c916c35fd5bec067bf06c0d455ad1bc2319f20683915a0c9af0e16acd24050d2"
+            },
+            {
+              "id": "prob_gt_1inch",
+              "label": "Probability of exceeding 1 inch in 12 hours",
+              "units": "%",
+              "threshold_inch": 1.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f30_f42_prob_gt_1inch_543d3df1da2c_52408d45d07584f8.webp",
+              "sha256": "57cd3a8ff3555d41c0041133702f133711b25944f41ddc3dd137c15534e3d8bc",
+              "size_bytes": 216144,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "b78d11696ce7175acd0e566c14db0ff64734c9af7fb6bf3d51a2221667c01caa"
+            },
+            {
+              "id": "prob_gt_2inch",
+              "label": "Probability of exceeding 2 inch in 12 hours",
+              "units": "%",
+              "threshold_inch": 2.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f30_f42_prob_gt_2inch_6ecf40b6167c_52408d45d07584f8.webp",
+              "sha256": "eb945e07022408ac62547f76fd49ffb2c7714b7f51c46717f346486520c2b5b0",
+              "size_bytes": 158278,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "3b639242a83d1a66f2303cf311429c3c17f8f1f06f715d36f264ab7e674ea41f"
+            }
+          ]
+        },
+        {
+          "id": "f36_f48",
+          "hrrr_init": "2026123006",
+          "gefs_init": "2026123006",
+          "duration_hours": 12,
+          "hrrr_end_fhr": 48,
+          "gefs_end_fhr": 48,
+          "valid_start": "2026-12-31T18:00:00Z",
+          "valid_end": "2027-01-01T06:00:00Z",
+          "hrrr_source_sha256": "71b848016a50dedcc94984f2a271049682d2c39816357056c77f5c8d93bdaee9",
+          "gefs_source_sha256": "2ae6612f50130f7de94938c3c2950996adb16fa79a65c687873fc99b3ea9d4f8",
+          "method_note": "Both panels use directly predicted 12-hour CSGD distributions from separately trained duration-specific models.",
+          "products": [
+            {
+              "id": "expected_precip",
+              "label": "Expected 12-hour rainfall",
+              "units": "inches",
+              "threshold_inch": null,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f36_f48_expected_precip_89c3cd09d18a_52408d45d07584f8.webp",
+              "sha256": "5d9b3314e11a2f9f3ce8c1672bbb69afbce2f1441a89de853ba5e14231cfa1b0",
+              "size_bytes": 193270,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "cd7d64c7f58c75227a4b820bdf167d9b611c5316cc8110db6c17e6b43b987fb0"
+            },
+            {
+              "id": "prob_gt_0p5inch",
+              "label": "Probability of exceeding 0.5 inch in 12 hours",
+              "units": "%",
+              "threshold_inch": 0.5,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f36_f48_prob_gt_0p5inch_07f0cc62fa44_52408d45d07584f8.webp",
+              "sha256": "2f501d3ec02842f0ddf22e0f788a657641193558ec407ec1527ff626617e5793",
+              "size_bytes": 253518,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "54ba1bbcb9b21027ecdfcf2410df0e211a2d0a66e8bde0ecb5b77c37fc85cd01"
+            },
+            {
+              "id": "prob_gt_1inch",
+              "label": "Probability of exceeding 1 inch in 12 hours",
+              "units": "%",
+              "threshold_inch": 1.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f36_f48_prob_gt_1inch_609cf815b8c7_52408d45d07584f8.webp",
+              "sha256": "d2e5e6f18753492e01a169813ff73bdda2af4ed14a8d594a279771e3931c266b",
+              "size_bytes": 208658,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "afa707f5dbc95d7d132b9043a65d3704fbaeb8f38720629c1f8b1fa625af2022"
+            },
+            {
+              "id": "prob_gt_2inch",
+              "label": "Probability of exceeding 2 inch in 12 hours",
+              "units": "%",
+              "threshold_inch": 2.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/12h_f36_f48_prob_gt_2inch_83b5e758bf4f_52408d45d07584f8.webp",
+              "sha256": "4eee9c706108c5e08ddd362e2d3072425879e30015cb4ca84fdd7af1df50f8ee",
+              "size_bytes": 155048,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "04c2c14d0e032d5daaa7d3065b06ac6d3f369da3b6e56eae9095ac9b9ce34dca"
+            }
+          ]
+        }
+      ],
+      "gefs_source_sha256": "5e6c745994021a86a54d4c273aad655007a469685b4473edb037073f046c1092"
+    },
+    "24h": {
+      "duration_hours": 24,
+      "status": "ready",
+      "method_note": "Both panels use directly predicted 24-hour CSGD distributions from separately trained duration-specific models.",
+      "construction": {
+        "gefs": {
+          "method": "direct_csgd",
+          "model_duration_hours": 24,
+          "model_sha256": "1b45888abe5b0b69c65784d619e5d460acf706bd6c4b5329816db7afba3564a4"
+        },
+        "hrrr": {
+          "method": "direct_csgd",
+          "model_duration_hours": 24
+        }
+      },
+      "products": [
+        {
+          "id": "expected_precip",
+          "label": "Expected 24-hour rainfall",
+          "units": "inches",
+          "threshold_inch": null
+        },
+        {
+          "id": "prob_gt_0p5inch",
+          "label": "Probability of exceeding 0.5 inch in 24 hours",
+          "units": "%",
+          "threshold_inch": 0.5
+        },
+        {
+          "id": "prob_gt_1inch",
+          "label": "Probability of exceeding 1 inch in 24 hours",
+          "units": "%",
+          "threshold_inch": 1.0
+        },
+        {
+          "id": "prob_gt_2inch",
+          "label": "Probability of exceeding 2 inch in 24 hours",
+          "units": "%",
+          "threshold_inch": 2.0
+        }
+      ],
+      "windows": [
+        {
+          "id": "f00_f24",
+          "hrrr_init": "2026123006",
+          "gefs_init": "2026123006",
+          "duration_hours": 24,
+          "hrrr_end_fhr": 24,
+          "gefs_end_fhr": 24,
+          "valid_start": "2026-12-30T06:00:00Z",
+          "valid_end": "2026-12-31T06:00:00Z",
+          "hrrr_source_sha256": "74c04014758a655538d5fa22a3ac8c977bd617e489fe184d1aad5c9765a3cee4",
+          "gefs_source_sha256": "78d8413de4ccd74fe3bfaf9265adc7e007d680a69e6f335a4c0e08a42418cd57",
+          "method_note": "Both panels use directly predicted 24-hour CSGD distributions from separately trained duration-specific models.",
+          "products": [
+            {
+              "id": "expected_precip",
+              "label": "Expected 24-hour rainfall",
+              "units": "inches",
+              "threshold_inch": null,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/24h_f00_f24_expected_precip_0fae5f99481d_52408d45d07584f8.webp",
+              "sha256": "44c4a3f5ccaffe5ee08abc60ea7b2157bf4ab657f59b8ae162f346f5da1dc8ec",
+              "size_bytes": 251172,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "544ece3170ffb1b80c78cab53c7a80f53d47fecfa4e81261ec88c993f25c8d0f"
+            },
+            {
+              "id": "prob_gt_0p5inch",
+              "label": "Probability of exceeding 0.5 inch in 24 hours",
+              "units": "%",
+              "threshold_inch": 0.5,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/24h_f00_f24_prob_gt_0p5inch_222b82f73e1a_52408d45d07584f8.webp",
+              "sha256": "738924ab18eb9751484786237b5c85c70eae2205e99ab86ab30715eed97352e2",
+              "size_bytes": 288622,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "7b715b0e6e51aa19c40ab00a6e8ca0833a4a9bacd62f758c8209f6e3cf6ac59f"
+            },
+            {
+              "id": "prob_gt_1inch",
+              "label": "Probability of exceeding 1 inch in 24 hours",
+              "units": "%",
+              "threshold_inch": 1.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/24h_f00_f24_prob_gt_1inch_b75a3d80c015_52408d45d07584f8.webp",
+              "sha256": "217778bff643e6fc5d973bfc961c88bd8e43e1f40d840495f75896b4e1e13761",
+              "size_bytes": 251792,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "6ca677cf6933ea8b52a6c85c91b4dc345ea8fbe893e9439074bcb380921a346e"
+            },
+            {
+              "id": "prob_gt_2inch",
+              "label": "Probability of exceeding 2 inch in 24 hours",
+              "units": "%",
+              "threshold_inch": 2.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/24h_f00_f24_prob_gt_2inch_73ccb8cf0338_52408d45d07584f8.webp",
+              "sha256": "2471a378e48ca7d4d008450c87d55d6e70bf7bbe1f75b9fb353e6f496f948fa2",
+              "size_bytes": 193892,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "a548650f94a281049895069e3bf2c75715f87c955a193ff53fb726370b86faac"
+            }
+          ]
+        },
+        {
+          "id": "f06_f30",
+          "hrrr_init": "2026123006",
+          "gefs_init": "2026123006",
+          "duration_hours": 24,
+          "hrrr_end_fhr": 30,
+          "gefs_end_fhr": 30,
+          "valid_start": "2026-12-30T12:00:00Z",
+          "valid_end": "2026-12-31T12:00:00Z",
+          "hrrr_source_sha256": "fbd7363eb74fece07210d2324b4fd0b857a0c335adfe78bf170defa9b8dfaafc",
+          "gefs_source_sha256": "6db6997d08d12881ba66260b0e7834052270ec40f8c55ca7b4958657b9233695",
+          "method_note": "Both panels use directly predicted 24-hour CSGD distributions from separately trained duration-specific models.",
+          "products": [
+            {
+              "id": "expected_precip",
+              "label": "Expected 24-hour rainfall",
+              "units": "inches",
+              "threshold_inch": null,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/24h_f06_f30_expected_precip_28522b0c8fe1_52408d45d07584f8.webp",
+              "sha256": "fe591b1a23e1bc49aaf0066921d53e0f9771fb85ab4f99289815ece24346fa20",
+              "size_bytes": 245730,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "c197c5bf4dd179899b5db7bda8a9ead42d1da0c1e267440b48355548d28c821a"
+            },
+            {
+              "id": "prob_gt_0p5inch",
+              "label": "Probability of exceeding 0.5 inch in 24 hours",
+              "units": "%",
+              "threshold_inch": 0.5,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/24h_f06_f30_prob_gt_0p5inch_b8e63061b7fc_52408d45d07584f8.webp",
+              "sha256": "9ed71c05955f443f4e23fd96881b2bc92e569c43474d5bc5a96bd04aa6e082ce",
+              "size_bytes": 296914,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "e6451a2c9c2e31c51d7cc75fe8b0ba8047c53c027c994a1b794b0c7f993a526f"
+            },
+            {
+              "id": "prob_gt_1inch",
+              "label": "Probability of exceeding 1 inch in 24 hours",
+              "units": "%",
+              "threshold_inch": 1.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/24h_f06_f30_prob_gt_1inch_aaf312b6f98e_52408d45d07584f8.webp",
+              "sha256": "0378775462de4b4dbfa5d5e408c56ffc51f1360a518e189a0c5943c61ebe946f",
+              "size_bytes": 259354,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "69c9c84615423f132147e15f7d46b37afdbc7c24cfbaa6f908f9dc905805a443"
+            },
+            {
+              "id": "prob_gt_2inch",
+              "label": "Probability of exceeding 2 inch in 24 hours",
+              "units": "%",
+              "threshold_inch": 2.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/24h_f06_f30_prob_gt_2inch_9bbb10ca1f57_52408d45d07584f8.webp",
+              "sha256": "9a9eebd0b825690607d8377ad3583853cfcd56b7bee750129d63b996de70815a",
+              "size_bytes": 195660,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "1d1b9c062f61e874d6359597e2dd20ae5f40589ee4c8d2a78fdc9f1a205fbb1b"
+            }
+          ]
+        },
+        {
+          "id": "f12_f36",
+          "hrrr_init": "2026123006",
+          "gefs_init": "2026123006",
+          "duration_hours": 24,
+          "hrrr_end_fhr": 36,
+          "gefs_end_fhr": 36,
+          "valid_start": "2026-12-30T18:00:00Z",
+          "valid_end": "2026-12-31T18:00:00Z",
+          "hrrr_source_sha256": "ba9608f8fda3154c172c670cfc5753b4f5c1072f8ac4c9c6c64de79e43868c6c",
+          "gefs_source_sha256": "946057c087323d806a176caf512f63f687c47ae785ebd619c92925b3ec9dcb12",
+          "method_note": "Both panels use directly predicted 24-hour CSGD distributions from separately trained duration-specific models.",
+          "products": [
+            {
+              "id": "expected_precip",
+              "label": "Expected 24-hour rainfall",
+              "units": "inches",
+              "threshold_inch": null,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/24h_f12_f36_expected_precip_648bdc66c8ba_52408d45d07584f8.webp",
+              "sha256": "5ceb10b72ba5a03d084d989d5a2a3e4b3c1b72df2813f56edd42823bcb49218a",
+              "size_bytes": 238752,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "b691d435c417c9f784ee63d9af8ef9fab0ce4be1325a7e64934cb86d361e0965"
+            },
+            {
+              "id": "prob_gt_0p5inch",
+              "label": "Probability of exceeding 0.5 inch in 24 hours",
+              "units": "%",
+              "threshold_inch": 0.5,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/24h_f12_f36_prob_gt_0p5inch_929acdd367ca_52408d45d07584f8.webp",
+              "sha256": "e9d26065f47b11bb0bc84f6f9c71fe0a1a25c9a1dfc8a1b5f42ca38c51a91a5f",
+              "size_bytes": 301376,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "233b5bd27dc666ab59eb6227480a4bdf427494445f8d3c7c450ed2a12a270e5c"
+            },
+            {
+              "id": "prob_gt_1inch",
+              "label": "Probability of exceeding 1 inch in 24 hours",
+              "units": "%",
+              "threshold_inch": 1.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/24h_f12_f36_prob_gt_1inch_270546cb4685_52408d45d07584f8.webp",
+              "sha256": "5fa102a42a1ec94b2f83c8ab95e4fa681f4fb5afe88ca92b39ff215aa88e47cd",
+              "size_bytes": 262418,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "303ccbfe8f805f242d6cdea87a3b845e96fa291b8b8d43683c9d4ff24ffc9973"
+            },
+            {
+              "id": "prob_gt_2inch",
+              "label": "Probability of exceeding 2 inch in 24 hours",
+              "units": "%",
+              "threshold_inch": 2.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/24h_f12_f36_prob_gt_2inch_d3547a5867bf_52408d45d07584f8.webp",
+              "sha256": "ec8de2bf5aeabd0c8c5d60a23e9efdf53d4787a352e1849296ee75a4689e649f",
+              "size_bytes": 193596,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "96d64c0d09538e5eb6f7590090c1af124b138b36e2b3e4fefa81b8016fa8528d"
+            }
+          ]
+        },
+        {
+          "id": "f18_f42",
+          "hrrr_init": "2026123006",
+          "gefs_init": "2026123006",
+          "duration_hours": 24,
+          "hrrr_end_fhr": 42,
+          "gefs_end_fhr": 42,
+          "valid_start": "2026-12-31T00:00:00Z",
+          "valid_end": "2027-01-01T00:00:00Z",
+          "hrrr_source_sha256": "41eb5b2de7cf06bebdf26b67e65d3d6a8177ad139c95773c97686d1942cd9298",
+          "gefs_source_sha256": "7a1e5d1e960c4e8e1a105f416c110518411ec97ecec408a0d24df266eae2aa6f",
+          "method_note": "Both panels use directly predicted 24-hour CSGD distributions from separately trained duration-specific models.",
+          "products": [
+            {
+              "id": "expected_precip",
+              "label": "Expected 24-hour rainfall",
+              "units": "inches",
+              "threshold_inch": null,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/24h_f18_f42_expected_precip_c90c5d75e6c0_52408d45d07584f8.webp",
+              "sha256": "276cbecb94d5efd65f1c8703085bd8bc41ae77e43813cb489e38964a7fb99681",
+              "size_bytes": 234576,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "061ac71fc31b05f4c426c63eca1023d9b3e135e0d27c678f5690223e6729d7d5"
+            },
+            {
+              "id": "prob_gt_0p5inch",
+              "label": "Probability of exceeding 0.5 inch in 24 hours",
+              "units": "%",
+              "threshold_inch": 0.5,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/24h_f18_f42_prob_gt_0p5inch_7f31390d9a42_52408d45d07584f8.webp",
+              "sha256": "a8f2caa601675c47798ce80dd50936afc249283336a6d568911a3853b79c19c1",
+              "size_bytes": 298730,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "5bbbb3c0d3849fb6514525ccddc8e6cbeebf2074b0f1e30d15fc64edefb8ae65"
+            },
+            {
+              "id": "prob_gt_1inch",
+              "label": "Probability of exceeding 1 inch in 24 hours",
+              "units": "%",
+              "threshold_inch": 1.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/24h_f18_f42_prob_gt_1inch_ff32ad056da0_52408d45d07584f8.webp",
+              "sha256": "f7463544735db4709df6ff19da3801746b910330288e18da28fac8ec27ae2cf8",
+              "size_bytes": 254708,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "591c48c02b082f28f038b07acd3a5668909510839ad4569a1590c5747791fb99"
+            },
+            {
+              "id": "prob_gt_2inch",
+              "label": "Probability of exceeding 2 inch in 24 hours",
+              "units": "%",
+              "threshold_inch": 2.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/24h_f18_f42_prob_gt_2inch_9045c53f18f0_52408d45d07584f8.webp",
+              "sha256": "12617fede9afd0245647af7cb0b0463a37fe282a8ce9f9e40a1d466a909ca9fa",
+              "size_bytes": 188918,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "4929900149e9bba801e839aba830188cf798c62061c98e3f20e230959a5facb3"
+            }
+          ]
+        },
+        {
+          "id": "f24_f48",
+          "hrrr_init": "2026123006",
+          "gefs_init": "2026123006",
+          "duration_hours": 24,
+          "hrrr_end_fhr": 48,
+          "gefs_end_fhr": 48,
+          "valid_start": "2026-12-31T06:00:00Z",
+          "valid_end": "2027-01-01T06:00:00Z",
+          "hrrr_source_sha256": "ddeeade67c813f2a5f01a233ed2dece72501d810c8fbb42e09e858ed1413fefa",
+          "gefs_source_sha256": "f316e1a43c257b4b5637cffa5f3924addce5105a7ecfa631b8b464128a799df9",
+          "method_note": "Both panels use directly predicted 24-hour CSGD distributions from separately trained duration-specific models.",
+          "products": [
+            {
+              "id": "expected_precip",
+              "label": "Expected 24-hour rainfall",
+              "units": "inches",
+              "threshold_inch": null,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/24h_f24_f48_expected_precip_eb6cfb4af642_52408d45d07584f8.webp",
+              "sha256": "d9a979a29ef7d63c7eaf75cfa552954a60638e8ddd2dc72d296cb657d2ae05dd",
+              "size_bytes": 229876,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "14fe0ea6c6327d30d15ff1a74a263d96ef0ece852176f61fb7f55985c71d04d1"
+            },
+            {
+              "id": "prob_gt_0p5inch",
+              "label": "Probability of exceeding 0.5 inch in 24 hours",
+              "units": "%",
+              "threshold_inch": 0.5,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/24h_f24_f48_prob_gt_0p5inch_0268c8e58f67_52408d45d07584f8.webp",
+              "sha256": "1395182b1ee159bf144f293d9136f04675beb29e503973029bd15d4d102e913c",
+              "size_bytes": 285040,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "6d86b4e0bfd6b0e7fa01cbc720336078557604a03ff511678076bebeef4130a4"
+            },
+            {
+              "id": "prob_gt_1inch",
+              "label": "Probability of exceeding 1 inch in 24 hours",
+              "units": "%",
+              "threshold_inch": 1.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/24h_f24_f48_prob_gt_1inch_9b7e72103630_52408d45d07584f8.webp",
+              "sha256": "333780c993efb501738b8f4a7853b326847116cf2e3b66587971a4125e6d2b1f",
+              "size_bytes": 248108,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "be6bbe34804e8efdc3ef6fab03a9d9cf65645d0eeb68aa2419d0a38587e9537a"
+            },
+            {
+              "id": "prob_gt_2inch",
+              "label": "Probability of exceeding 2 inch in 24 hours",
+              "units": "%",
+              "threshold_inch": 2.0,
+              "common_valid_cells": 13318,
+              "path": "products/forecast-comparison/2026123006/24h_f24_f48_prob_gt_2inch_04c2616b42c8_52408d45d07584f8.webp",
+              "sha256": "f6dc18a27563a38d8858a60564e6b24e07862a3a48d217f9d632d20023d372c2",
+              "size_bytes": 187696,
+              "image_encoding": "lossless-webp",
+              "decoded_rgb_sha256": "a5e2a8de111d0d4b13b003bff7ab44967a3322118b7030e9877f092a43628954"
+            }
+          ]
+        }
+      ],
+      "gefs_source_sha256": "1b45888abe5b0b69c65784d619e5d460acf706bd6c4b5329816db7afba3564a4"
+    }
+  },
+  "render_style_id": "52408d45d07584f8",
+  "render_style": "gefs-hrrr-map-style-v2"
 }
