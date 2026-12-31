@@ -1,0 +1,16 @@
+{
+  "contract_version": 1,
+  "initialization": "2026123000",
+  "files": [
+    {
+      "name": "comparison_run.json",
+      "bytes": 527802,
+      "sha256": "2f6224e8deafd02c6e498592604140196a7f8aa364f92c9e455ce26ca2d06c65"
+    },
+    {
+      "name": "comparison_run.js",
+      "bytes": 352768,
+      "sha256": "f3cb6c47b097b097619571c4bd83c007e8d359ee93f7c8bf996a5171697c3df2"
+    }
+  ]
+}
