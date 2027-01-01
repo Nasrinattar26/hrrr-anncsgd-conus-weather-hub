@@ -1,10 +1,19 @@
 {
   "contract_version": 1,
-  "latest_initialization": "2026123000",
+  "latest_initialization": "2026123100",
   "retained_run_count": 30,
   "maximum_retained_runs": 30,
-  "generated_utc": "2026-12-31T21:40:50.027673Z",
+  "generated_utc": "2027-01-01T21:40:51.532933Z",
   "runs": [
+    {
+      "initialization": "2026123100",
+      "status": "PASS",
+      "generated_utc": "2027-01-01T21:40:50Z",
+      "common_window_count": 4,
+      "total_amount_samples": 53272,
+      "data_json": "runs/2026123100/comparison_run.json",
+      "data_js": "runs/2026123100/comparison_run.js"
+    },
     {
       "initialization": "2026123000",
       "status": "PASS",
@@ -265,15 +274,6 @@
       "total_amount_samples": 53272,
       "data_json": "runs/2026120200/comparison_run.json",
       "data_js": "runs/2026120200/comparison_run.js"
-    },
-    {
-      "initialization": "2026120100",
-      "status": "PASS",
-      "generated_utc": "2026-12-02T21:40:58Z",
-      "common_window_count": 4,
-      "total_amount_samples": 53272,
-      "data_json": "runs/2026120100/comparison_run.json",
-      "data_js": "runs/2026120100/comparison_run.js"
     }
   ]
 }
