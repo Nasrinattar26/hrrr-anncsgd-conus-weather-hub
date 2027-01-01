@@ -1,8 +1,8 @@
 {
   "status": "READY_FOR_PUBLICATION",
-  "initialization": "2027010112",
-  "initialization_display": "2027-01-01 12 UTC",
-  "updated_utc": "2027-01-01 14:07 UTC",
+  "initialization": "2027010118",
+  "initialization_display": "2027-01-01 18 UTC",
+  "updated_utc": "2027-01-01 20:17 UTC",
   "endpoints": 8,
   "pqpf_products": 20,
   "forecast_maps": 145,
@@ -11,7 +11,7 @@
   "grib2_sidecars": 20,
   "grib2_messages": 145,
   "grib2_package_available": true,
-  "grib2_package": "products/grib2/2027010112/hrrr_anncsgd_2027010112_grib2_download_package.tar.gz",
+  "grib2_package": "products/grib2/2027010118/hrrr_anncsgd_2027010118_grib2_download_package.tar.gz",
   "durations_hours": [
     6,
     12,
@@ -19,6 +19,6 @@
   ],
   "catalog": "data/map_catalog.json",
   "map_catalog": "data/map_catalog.json",
-  "gif_manifest": "products/gifs/2027010112/manifest.json",
-  "grib2_manifest": "products/grib2/2027010112/manifest.json"
+  "gif_manifest": "products/gifs/2027010118/manifest.json",
+  "grib2_manifest": "products/grib2/2027010118/manifest.json"
 }
